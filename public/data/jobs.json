@@ -1,8 +1,8 @@
 {
-  "scannedAt": "2026-11-28T13:54:56.717Z",
+  "scannedAt": "2026-11-29T13:58:07.325Z",
   "profileHeadline": "Software developer open to remote and Kenya-based roles",
   "sourceErrors": [],
-  "count": 34,
+  "count": 29,
   "jobs": [
     {
       "id": "remoteok-1138202",
@@ -61,6 +61,54 @@
         "skill: react",
         "skill: git",
         "skill: node",
+        "posted this week"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-stuttgart-139110",
+      "source": "Arbeitnow",
+      "title": "Senior Frontend Developer React/TypeScript – Designsystem, Web Components, Barrierefreiheit (m/w/d)",
+      "company": "Rockstardevelopers GmbH",
+      "location": "Berlin · Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-stuttgart-139110",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-stuttgart-139110",
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "description": " Wer wir sind \n Rockstardevelopers, gegründet 2015 in Mannheim, weitere Büros in Stuttgart und München. Wir sind ein Software-Entwickler mit Erfahrung aus hunderten von individuellen Projekten für Enterprise- und Mittelstands-Kunden. \n Kurze Wege, ehrliches Feedback, keine politischen Spielchen. Keine Hierarchie-Ebenen zwischen dir und den Leuten, die Entscheidungen treffen. \n Das Projekt \n Du arbeitest im Projektteam eines großen Mobilitätsunternehmens an einem Designsystem aus barrierefreien Web-Komponenten. Viele Anwendungen des Unternehmens bauen auf diesen Komponenten auf. Das Team arbeitet nach Scrum, Projektsprache und Dokumentation sind Deutsch. \n Start ist im Januar 2027, das Projekt läuft das ganze Jahr in Vollzeit. Projektstandort ist Frankfurt am Main. Du arbeitest remote aus Deutschland, vor Ort bist du nur bei einzelnen Terminen. \n Deine Aufgaben \n \n Web-Komponenten für das Designsystem entwickeln mit React, TypeScript und modernem JavaScript \n Barrierefreiheit nach WCAG und BITV von Anfang an mitbauen und prüfen \n Technische Anforderungen mit den Fachbereichen aufnehmen, Risiken analysieren und bewerten \n Komponenten dokumentieren und testen, zum Beispiel mit Storybo",
+      "postedAt": 1795900651,
+      "score": 28,
+      "reasons": [
+        "title: frontend",
+        "title: react",
+        "title: javascript",
+        "skill: javascript",
+        "skill: react",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "remoteok-1138238",
+      "source": "RemoteOK",
+      "title": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate  - Brazil/Remote",
+      "company": "Truelogic Software",
+      "location": "Latin America",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
+      "tags": [
+        "exec"
+      ],
+      "description": "  About Truelogic   At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals.  Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference.  By applying for this position, youâre taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future.     Our Client   This company is far more than a traditional real estate brokerage â it is a tech-powered media company reinventing how real estate is bought, sold, and experienced, combining elite sales talent, cutting-edge technology, and world-class content creation to build a comp",
+      "postedAt": "2026-11-28T01:40:41+00:00",
+      "score": 27,
+      "reasons": [
+        "title: react",
+        "title: node",
+        "skill: react",
+        "skill: git",
+        "skill: node",
+        "location: Remote",
         "posted this week"
       ]
     },
@@ -229,26 +277,25 @@
       ]
     },
     {
-      "id": "arbeitnow-web-frontend-developer-all-genders-de-hamburg-44672",
+      "id": "arbeitnow-software-engineer-backend-security-und-infrastruktur-100-remote-berlin-432356",
       "source": "Arbeitnow",
-      "title": "Web Frontend Developer (all genders) DE",
-      "company": "BSI Software",
-      "location": "Hamburg, Hamburg, Deutschland",
-      "url": "https://www.arbeitnow.com/jobs/companies/bsi-software/web-frontend-developer-all-genders-de-hamburg-44672",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/bsi-software/web-frontend-developer-all-genders-de-hamburg-44672",
+      "title": "Software Engineer (m/w/d) Backend, Security und Infrastruktur, 100 % remote",
+      "company": "ALPHA Software GmbH",
+      "location": "Berlin · Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/alpha-software-gmbh/software-engineer-backend-security-und-infrastruktur-100-remote-berlin-432356",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/alpha-software-gmbh/software-engineer-backend-security-und-infrastruktur-100-remote-berlin-432356",
       "tags": [
-        "Produkt Entwicklung"
+        "Remote",
+        "Software Development"
       ],
-      "description": "  Alle reden von Digitalisierung – Wir machen es. Als Hersteller von Europas #1 CRM/CX-Plattform entwickeln wir innovative Softwareprodukte in den Bereichen Kundenbeziehungsmanagement, Marketing Automation und Machine Learning. Unternehmen bei der Digitalisierung und der konsequenten Kundenzentrierung zu begleiten, ist unsere Leidenschaft. Wir lieben modernste Technologie, Handwerk und Innovation. Du auch? Dann bist du bei BSI goldrichtig!       Standort    Hamburg 100 % Pensum        Deine Aufgaben     Du wirkst maßgeblich bei der Entwicklung unserer komponentenbasierten Libraries und Templates für Web &amp; E-Mail mit    Du unterstützt mit deiner offenen &amp; freundlichen Art unsere BSI Teams sowie Partner und Kunden bei der Nutzung und Individualisierung von Web-Komponenten    Du setzt kundenspezifische Anpassungen im Bereich Marketing Automation und Kundenportalen eigenständig um       Wir suchen Macher     Du hast einen abgeschlossenen Hochschulabschluss im Bereich Informatik, Medieninformatik oder verwandten Fächern    Erste relevante Berufserfahrung in passendem Umfeld (idealerweise 2-3 Jahre) Erfahrung in der Umsetzung von Frontends mit HTML, CSS, JavaScript, NPM, Webpack ",
-      "postedAt": 1795825893,
-      "score": 24,
+      "description": " Du entwickelst mit Claude und verstehst trotzdem jede Zeile, die du live bringst. Genau dich suchen wir.  Die ALPHA Software GmbH digitalisiert die Erstellung von Gebäudeunterlagen für Immobilienprofis. Über unsere Bestellplattform beauftragen Kunden bei uns Grundrisse, Wohnflächenberechnungen und weitere Unterlagen zu ihren Gebäuden. Schnell, genau und immer in der gleichen Qualität.  Unsere Plattform und alle internen Tools laufen auf Bubble.io, dort kommen auch fast alle Schnittstellen zusammen. Um Produkt, Frontend und neue Features kümmert sich Lennard Meder. Was wir jetzt brauchen, ist jemand für alles darunter. Backend, Datenbank, Infrastruktur und vor allem die Sicherheit unserer Software. Unser Ziel ist eine Plattform, die sicher ist und möglichst nie ausfällt.  Bei uns wird konsequent mit Claude entwickelt. Wichtig ist uns aber, dass du jede Zeile verstehst und erklären kannst, bevor sie live geht.  Deine Aufgaben    Du verantwortest die Sicherheit unserer Software, also Login, Rollen und Berechtigungen, Privacy Rules, den Umgang mit Zugangsdaten und den Datenschutz nach DSGVO.    Du planst und pflegst unsere Datenstrukturen so, dass sie sauber bleiben und mit uns wachse",
+      "postedAt": 1795887047,
+      "score": 19,
       "reasons": [
         "title: frontend",
-        "title: javascript",
-        "skill: javascript",
-        "skill: html",
-        "skill: css",
-        "skill: git"
+        "title: software engineer",
+        "skill: git",
+        "location: Remote"
       ]
     },
     {
@@ -320,123 +367,22 @@
       ]
     },
     {
-      "id": "remoteok-1138182",
-      "source": "RemoteOK",
-      "title": "Sr Dynamics 365 App Developer (remote)",
-      "company": "Protective Life",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-dynamics-365-app-developer-remote-protective-life-1138182",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-sr-dynamics-365-app-developer-remote-protective-life-1138182",
-      "tags": [
-        "programming"
-      ],
-      "description": "  The work we do has an impact on millions of lives, and you can be a part of it.    WeÂ help protect our customers against lifeâs uncertainties.Â Regardless ofÂ where you work within theÂ company, youâll beÂ helping provide protection and peace of mind when our customers need it most.    \n  Job Summary and Objective of the Position  \n  The Application Developer will work as part of the Enterprise Delivery team under the direction of the Director of Dynamics Application Development. The position relies on experience and judgment to build, enhance, and support Dynamics 365 solutions for multiple areas of the business, requiring a broad degree of independence, knowledge, and problem-solving skills. The Application Developer will be responsible for designing and developing new Enterprise web components in Dynamics 365 using C#, SQL, .Net, JavaScript, CRM Plugins, Azure Functions, Power Automate, Power Apps, as well as extending and supporting existing applications. \n Additional responsibilities include designing and developing new applications and automations as well as extending and supporting existing solutions using the Power Platform including any of the following: Power Apps,",
-      "postedAt": "2026-11-26T10:40:21+00:00",
-      "score": 15,
-      "reasons": [
-        "title: javascript",
-        "skill: javascript",
-        "location: Remote",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "arbeitnow-forward-deployed-engineer-munich-241073",
+      "id": "arbeitnow-mobile-frontend-engineering-paris-391279",
       "source": "Arbeitnow",
-      "title": "Forward Deployed Engineer",
-      "company": "Auterion",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/auterion/forward-deployed-engineer-munich-241073",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/auterion/forward-deployed-engineer-munich-241073",
+      "title": "Mobile frontend engineering",
+      "company": "Lucis",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/lucis/mobile-frontend-engineering-paris-391279",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/lucis/mobile-frontend-engineering-paris-391279",
       "tags": [
-        "Engineering"
+        "Product & tech"
       ],
-      "description": "&lt;p&gt;As a Forward Deployed Engineer at Auterion, you will build software that runs on real drones. You will take Auterion’s platform into a specific customer program and make it work on their hardware, for their mission, in the field.&lt;/p&gt;\n&lt;p&gt;This is a software engineering role. You will design, write, integrate and debug C++ and Python code on a Linux-based autonomy stack, working with AuterionOS, our operating system for autonomous vehicles, and Skynode, our flight and mission computer running PX4 and AuterionOS. Your work will span autonomy, computer vision, video streaming and long-range radio links, on partner platforms across aerial, maritime and ground vehicles. What sets this role apart is that your work isn’t finished when the code is merged; it’s finished when the system flies.&lt;/p&gt;\n&lt;p&gt;You will join a forward deployed team dedicated to a single customer program, which owns the outcome from first requirement to deployed system. You will work directly with partners and customers, as well as with Auterion’s core platform, hardware and flight test teams. Between trips, you will work from our Munich office, both at your desk and on the bench.&lt;/p&gt",
-      "postedAt": 1795848916,
+      "description": "  Making preventive health the default for every human in Europe       The mission   At  Lucis , we believe healthcare should be preventive, not reactive. We’re building the OS for human longevity to help people add more healthy years to their lives. You can read more about who we are and how we work  here .        The role   We’ve processed 200,000+ clinical tests across 4 countries with a team of 20. We’re growing 10% week over week. And we’re still early.  We’re looking for a mobile frontend engineer who treats the app as a craft, not a checklist. You care about the half-pixel, the spring curve on a transition, the way a screen feels in the hand, and you can build it. You own the mobile experience end-to-end in our monorepo, orchestrate AI to execute, and raise the bar for everyone around you.  You won’t spend your days writing boilerplate. You’ll write specs that agents execute, review AI-generated code with a critical eye, and make decisions that compound over time. This is what engineering looks like now. If that excites you, keep reading.     What we’re looking for: Mobile frontend, design engineering &amp; world-class craft   A confirmed mobile engineer (8+ years) with exce",
+      "postedAt": 1795880414,
       "score": 15,
       "reasons": [
-        "title: software engineer",
-        "title: node",
-        "skill: node"
-      ]
-    },
-    {
-      "id": "arbeitnow-founding-software-engineer-london-399959",
-      "source": "Arbeitnow",
-      "title": "Founding Software Engineer",
-      "company": "Odin",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/odin/founding-software-engineer-london-399959",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/odin/founding-software-engineer-london-399959",
-      "tags": [
-        "Engineering"
-      ],
-      "description": " Odin is building the investment infrastructure for the future of private markets. We believe capital is one of the most powerful tools for shaping the world - and more people should know how to put it to work. Our mission is to make it radically easier to raise and deploy capital, so that anyone, anywhere, can back the companies and ideas they believe in.  Our first product is a full-stack platform for launching and running private investment firms - think Shopify for VC and PE. We handle all the infrastructure: from legal structuring and investor onboarding to KYC/AML, payments, tax, reporting, and exits.  We’re already trusted by over 10,000 angels, VCs, and founders. We administer over $500m in assets, covering investments from pre-seed to series E. This includes household names like ElevenLabs, OpenAI, SpaceX, xAI, Anduril, etc. but also new companies creating everything from synthetic brains to small nuclear reactors.   Why we’re hiring     We're post-PMF and revenue generating, launching in the US ahead of a Series A. Early enough that you'll shape how engineering works here, late enough that you're not gambling on whether the product works.    You'll own significant parts o",
-      "postedAt": 1795858816,
-      "score": 15,
-      "reasons": [
+        "title: frontend",
         "title: react",
-        "title: software engineer",
-        "skill: react"
-      ]
-    },
-    {
-      "id": "arbeitnow-software-engineer-product-london-366174",
-      "source": "Arbeitnow",
-      "title": "Software Engineer (Product) - London",
-      "company": "Teton",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/teton/software-engineer-product-london-366174",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/teton/software-engineer-product-london-366174",
-      "tags": [
-        "Engineering"
-      ],
-      "description": " About Us  Teton is redefining the role of healthcare workers through cutting-edge AI technology and a great product experience. As populations get older and staff shortages grow, healthcare systems are under pressure. Our mission is to decrease the cost of healthcare while improving the quality of care.  Our product enables care teams to intervene, prevent and operate more efficiently. Our ambient sensors in resident rooms capture activity, sleep, respiration, gait and more. These signals are used both to react fast to risk events, like falls, and for long-term health analysis that care teams can act on.  Teton is scaling fast, operating in the Nordics, UK, DACH and US. We raised a $20M Series A. Expect travel to the US to meet users and team members.  We focus relentlessly on product excellence and user experience, deploying solutions at speed that make a tangible difference for carers. We are an aspiring meritocracy biased towards action, always striving to raise the bar. If you are driven by impact, speed and leveling up, this might be the place for you.  If you are looking for a 9-17 job, perform best with structure and struggle dealing with unknowns, this is not for you. We b",
-      "postedAt": 1795848012,
-      "score": 15,
-      "reasons": [
-        "title: react",
-        "title: software engineer",
-        "skill: react"
-      ]
-    },
-    {
-      "id": "arbeitnow-software-engineer-backend-london-168314",
-      "source": "Arbeitnow",
-      "title": "Software Engineer (Backend) - London",
-      "company": "Teton",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/teton/software-engineer-backend-london-168314",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/teton/software-engineer-backend-london-168314",
-      "tags": [
-        "Engineering"
-      ],
-      "description": "  About Us   Teton is redefining the role of healthcare workers through cutting-edge AI technology and a great product experience. As populations gets older and a shortage in staff, healthcare system is under pressure. Our missions is to decrease the cost of healthcare while improving the quality of care.  Our product enables careteams to intervene, prevent and operator more efficiently. Our ambient sensors in resident rooms captures activity, sleep, respiration, gait and more. These signal used for both react fast to risk events, like falls, and long term health analysis, for care teams to take actions.  Teton is scaling fast, operating in Nordics, UK, DACH and US. Recently raised 20M $$ series A. Expect travel to the US, to meet users and team members.  We focus relentless on product excellence and user experience, deploying solutions at speed that make a tangible difference for cares. We are an aspiring meritocracy biased towards action, striving to always raise the bar. If you are driven by impact, speed and leveling up, this might be the place for you.   If you are looking for a 9-17 job, perform best with structure and struggle dealing with unknowns, this is not for you.  We ",
-      "postedAt": 1795848012,
-      "score": 15,
-      "reasons": [
-        "title: react",
-        "title: software engineer",
-        "skill: react"
-      ]
-    },
-    {
-      "id": "arbeitnow-software-engineer-product-backend-london-377954",
-      "source": "Arbeitnow",
-      "title": "Software Engineer (Product Backend) - London",
-      "company": "Teton",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/teton/software-engineer-product-backend-london-377954",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/teton/software-engineer-product-backend-london-377954",
-      "tags": [
-        "Engineering"
-      ],
-      "description": " About Us  Teton is redefining the role of healthcare workers through cutting-edge AI technology and a great product experience. As populations get older and staff shortages grow, healthcare systems are under pressure. Our mission is to decrease the cost of healthcare while improving the quality of care.  Our product enables care teams to intervene, prevent and operate more efficiently. Our ambient sensors in resident rooms capture activity, sleep, respiration, gait and more. These signals are used both to react fast to risk events, like falls, and for long-term health analysis that care teams can act on.  Teton is scaling fast, operating in the Nordics, UK, DACH and US. We raised a $20M Series A. Expect travel to the US to meet users and team members.  We focus relentlessly on product excellence and user experience, deploying solutions at speed that make a tangible difference for carers. We are an aspiring meritocracy biased towards action, always striving to raise the bar. If you are driven by impact, speed and leveling up, this might be the place for you.  If you are looking for a 9-17 job, perform best with structure and struggle dealing with unknowns, this is not for you. We b",
-      "postedAt": 1795848012,
-      "score": 15,
-      "reasons": [
-        "title: react",
-        "title: software engineer",
         "skill: react"
       ]
     },
@@ -462,24 +408,64 @@
       ]
     },
     {
-      "id": "arbeitnow-remote-senior-devops-engineer-hamburg-216097",
-      "source": "Arbeitnow",
-      "title": "Senior DevOps Engineer (m/w/d)",
-      "company": "celebrate company GmbH",
-      "location": "Homeoffice · Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/celebrate-company-gmbh/remote-senior-devops-engineer-hamburg-216097",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/celebrate-company-gmbh/remote-senior-devops-engineer-hamburg-216097",
+      "id": "remoteok-1138182",
+      "source": "RemoteOK",
+      "title": "Sr Dynamics 365 App Developer (remote)",
+      "company": "Protective Life",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-dynamics-365-app-developer-remote-protective-life-1138182",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-sr-dynamics-365-app-developer-remote-protective-life-1138182",
       "tags": [
-        "DevOps",
-        "Remote"
+        "programming"
       ],
-      "description": "  Wir verwandeln bedeutende Momente in wunderschöne Erinnerungen.    celebrate ist eine Markengruppe mit der Mission, in ganz Europa schöne Momente in bleibende Erinnerungen zu verwandeln: mit hochwertigen Papierwaren, Fotoprodukten und besonderen Geschenkartikeln.  Zur Verstärkung unseres DevOps-Teams suchen wir dich als  Senior   DevOps Engineer (m/w/d)  – zur Übernahme unserer Observability-Plattform und für ein zuverlässiges, kosteneffizientes AWS- und Kubernetes-Setup hinter unseren Shops. Die Rolle ist remote-first in Deutschland, und du berichtest an unseren Head of DevOps innerhalb unserer Tech Foundations Unit.  Das jährliche Gehalt für diese Position liegt zwischen € 65.000 und € 85.000 (Senior).   Deine Rolle     Volle Verantwortung für unsere Observability-Plattform auf Grafana Cloud und Alloy/OpenTelemetry – von Alert-Regeln und Dashboards mit den Produktteams bis zur Einhaltung des Kostenrahmens    Zuverlässigkeit unserer Shops durch SLOs, Incident-Leitung und Postmortems, deine Woche in der On-Call-Rotation und Peak-Vorbereitung mit Lasttests, Node-Sizing und Pre-Scaling    Weiterentwicklung unserer EKS-Plattform mit Karpenter, ArgoCD und Helm, inklusive Cluster-Upgr",
-      "postedAt": 1795816282,
+      "description": "  The work we do has an impact on millions of lives, and you can be a part of it.    WeÂ help protect our customers against lifeâs uncertainties.Â Regardless ofÂ where you work within theÂ company, youâll beÂ helping provide protection and peace of mind when our customers need it most.    \n  Job Summary and Objective of the Position  \n  The Application Developer will work as part of the Enterprise Delivery team under the direction of the Director of Dynamics Application Development. The position relies on experience and judgment to build, enhance, and support Dynamics 365 solutions for multiple areas of the business, requiring a broad degree of independence, knowledge, and problem-solving skills. The Application Developer will be responsible for designing and developing new Enterprise web components in Dynamics 365 using C#, SQL, .Net, JavaScript, CRM Plugins, Azure Functions, Power Automate, Power Apps, as well as extending and supporting existing applications. \n Additional responsibilities include designing and developing new applications and automations as well as extending and supporting existing solutions using the Power Platform including any of the following: Power Apps,",
+      "postedAt": "2026-11-26T10:40:21+00:00",
       "score": 13,
       "reasons": [
-        "title: node",
-        "skill: node",
+        "title: javascript",
+        "skill: javascript",
         "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-remote-senior-ai-engineer-kunden-service-bern-487704",
+      "source": "Arbeitnow",
+      "title": "Senior AI Engineer Kunden-Service",
+      "company": "QuBit Consulting & Solutions AG",
+      "location": "Homeoffice · Remote",
+      "url": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-kunden-service-bern-487704",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-kunden-service-bern-487704",
+      "tags": [
+        "AI-Engineering & Adoption",
+        "Remote"
+      ],
+      "description": " Für ein anspruchsvolles, geschäftskritisches Umfeld bei einem führenden Schweizer Finanzdienstleister suchen wir einen erfahrenen  AI Engineer , der moderne Generative-AI-Lösungen nicht nur konzipiert, sondern erfolgreich produktiv entwickelt, integriert, qualitätsgesichert, deployed und betrieben hat.  Im Zentrum stehen intelligente  Chat- und Voicebots , die Weiterentwicklung des digitalen Kundenservice sowie die Automatisierung von Geschäftsprozessen durch LLM-basierte und agentische AI-Lösungen.  Gesucht wird ein ausgewiesener  Hands-on-Experte , der fundierte AI-Engineering-Kompetenz mit solidem Software Engineering verbindet und höchste Anforderungen an Qualität, Sicherheit, Stabilität und Skalierbarkeit erfüllt.     Wichtig:  Wir suchen keinen reinen AI-Prototypenentwickler oder Prompt Engineer, sondern einen erfahrenen  AI- und Software Engineer mit ausgewiesener Produktionskompetenz , der moderne Generative AI und Conversational AI in geschäftskritischen Unternehmensumgebungen zuverlässig zum Einsatz bringt.       Architektur, Konzeption und Hands-on-Entwicklung produktiver  Generative-AI-Lösungen  in einem anspruchsvollen Enterprise-Umfeld mit Fokus auf Kundenservice und",
+      "postedAt": 1795933881,
+      "score": 13,
+      "reasons": [
+        "title: software engineer",
+        "skill: git",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "remoteok-1138239",
+      "source": "RemoteOK",
+      "title": "Senior Software Engineer, Cloud Networking",
+      "company": "Vultr",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239",
+      "tags": [
+        "devops"
+      ],
+      "description": " Who We Are  Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the worldâs largest privately-held cloud infrastructure company.   Vultr Cares     Excellent Medical Benefits w/ 100% company paid premiums for employee only plan + 100% company paid dental &amp; vision premiums    401(k) plan that matches 100% up to 4% with immediate vesting    Professional Development Reimbursement of $2,500 each year    11 Holidays + Paid Time Off Accrual + Rollover Plan     Commitment matters to Vultr! Increased PTO at 3 year &amp; 10 year anniversary + 1 month paid sabbatical every 5 years + Anniversary Bonus each year    $500 first year remote office setup + $400 each following year for n",
+      "postedAt": "2026-11-28T02:00:47+00:00",
+      "score": 12,
+      "reasons": [
+        "title: software engineer",
+        "location: Remote",
+        "posted this week"
       ]
     },
     {
@@ -503,6 +489,64 @@
       ]
     },
     {
+      "id": "arbeitnow-product-engineer-all-genders-munich-92316",
+      "source": "Arbeitnow",
+      "title": "Product Engineer (all genders)",
+      "company": "Lio",
+      "location": "Munich Office",
+      "url": "https://www.arbeitnow.com/jobs/companies/lio/product-engineer-all-genders-munich-92316",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/lio/product-engineer-all-genders-munich-92316",
+      "tags": [
+        "Engineering"
+      ],
+      "description": " You’re not just writing code; you’re building the foundation of Lio’s enterprise AI platform. Your work will power our SaaS and Agent products, making them scalable, reliable, and impactful for global customers. You’ll help translate real-world customer needs into robust technical solutions that drive measurable value.     What You'll Do  In this role, you will:    Design and implement agent-based architectures and workflows    Build and scale high-performance cloud SaaS systems across backend and frontend    Turn product and customer requirements into production-ready solutions    Own initiatives end-to-end, from architecture to deployment    Occasionally interact with customers to clarify needs and ensure successful delivery    Continuously improve code quality and engineering standards       Your Profile  You’re a good fit for this role if you:     Have 5+ years of experience as a Software Engineer in cloud SaaS applications, with strong expertise in Python, TypeScript, Java, or similar languages OR are a recent Master’s graduate from a top university (TUM, Oxford, Ivy League, ETH, KIT, etc.) with hands-on development experience through internships, working student positions, o",
+      "postedAt": 1795880411,
+      "score": 12,
+      "reasons": [
+        "title: frontend",
+        "title: software engineer"
+      ]
+    },
+    {
+      "id": "arbeitnow-full-stack-engineer-london-84277",
+      "source": "Arbeitnow",
+      "title": "Full Stack Engineer",
+      "company": "Lindus",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/lindus/full-stack-engineer-london-84277",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/lindus/full-stack-engineer-london-84277",
+      "tags": [
+        "Product and Engineering"
+      ],
+      "description": "  🍊Our mission   Great science regularly stalls in the clinic,  not because the science is wrong, but because the company behind it lacks the capital, infrastructure, or focus to take it all the way through. Today’s clinical-stage biopharma model is broken, and as a result promising treatments never reach patients.  Our mission is to fix this: we’re building the next generation of biopharma by in-licensing clinical-stage therapeutic assets and developing them through Lindus Health’s integrated, technology-first clinical trial infrastructure. We’re a new initiative, but we’re building on a proven foundation - the same infrastructure that has delivered 82% of Lindus Health’s sponsor trials on or ahead of timeline, across 40+ completed trials across the US and Europe.  We’re in-licensing 5-7 clinical-stage, typically Phase-2-ready assets, funded directly from Lindus Health’s balance sheet. We’re targeting deal close on our first assets through 2026, with first trials launching in H1 2027.     🍊About the role   We are looking for a software engineer to help build the platform powering the next generation of clinical trials. Join our fast-moving team and help us scale the product to m",
+      "postedAt": 1795934427,
+      "score": 12,
+      "reasons": [
+        "title: software engineer",
+        "title: full stack"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-account-executive-life-sciences-pharma-paris-130661",
+      "source": "Arbeitnow",
+      "title": "Senior Account Executive Life Sciences & Pharma",
+      "company": "celonis",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/celonis/senior-account-executive-life-sciences-pharma-paris-130661",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/celonis/senior-account-executive-life-sciences-pharma-paris-130661",
+      "tags": [
+        "Sales"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI&#39;s operational blind spots into operational clarity. World&#39;s leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there&#39;s a massive opportunity to unlock global productivity and sustainability by giving AI the context to understand how every business process really works. Join our mission to make processes work for people, companies, and the planet.&lt;/p&gt;&lt;/div&gt;&lt;div id=&quot;model-response-message-contentr_15655c76a7864633&quot; class=&quot;markdown markdown-main-panel md-content enable-luminous-fast-follows enable-updated-hr-color&quot;&gt;\n&lt;div class=&quot;first-token&quot;&gt;&lt;strong class=&quot;&quot; data-path-to-node=&quot;0&quot; data-index-in-node=&quot;0&quot;&gt;Strategic Account Executive — Life Scienc",
+      "postedAt": 1795935320,
+      "score": 12,
+      "reasons": [
+        "title: node",
+        "skill: git",
+        "skill: node"
+      ]
+    },
+    {
       "id": "arbeitnow-software-engineer-creatives-team-utrecht-212093",
       "source": "Arbeitnow",
       "title": "Software Engineer - Creatives Team",
@@ -522,37 +566,18 @@
       ]
     },
     {
-      "id": "arbeitnow-remote-senior-data-scientist-118803",
+      "id": "arbeitnow-senior-software-engineer-409968",
       "source": "Arbeitnow",
-      "title": "Senior Data Scientist (m/f/d)",
-      "company": "Sport Alliance GmbH",
-      "location": "Remote (Germany)",
-      "url": "https://www.arbeitnow.com/jobs/companies/sport-alliance-gmbh/remote-senior-data-scientist-118803",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/sport-alliance-gmbh/remote-senior-data-scientist-118803",
-      "tags": [
-        "Data Operations"
-      ],
-      "description": " \n Join Sport Alliance’s Data Products team and build ML solutions for Magicline and PerfectGym Next, used by thousands of fitness businesses and millions of members. \n You’ll work closely with engineers and product managers to take ML use cases from idea to production, with plenty of ownership and the opportunity to shape how we use ML and AI across our products. \n   Your position in our team   \n\n \n Build and deploy production-ready ML solutions, with a focus on classical ML and statistical methods. \n \n \n Own your models end-to-end — from data pipelines and modelling to deployment and monitoring. \n \n \n Improve the scalability and reliability of our existing ML data pipelines. \n \n \n Work closely with software engineers and product managers to turn business problems into practical solutions. \n \n \n Be the Data Science expert in a small Data Products team alongside two data engineers and one data analyst. \n \n \n Identify where ML and GenAI can solve real product and business problems, and choose the right approach. \n \n \n Work with our platform and LLM Ops teams when additional infrastructure support is needed. \n \n \n Help shape our ML and AI roadmap, identifying high-impact opportunitie",
-      "postedAt": 1795835255,
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-remote-senior-software-engineer-canvas-core-86264",
-      "source": "Arbeitnow",
-      "title": "Senior Software Engineer, Canvas Core",
-      "company": "Mural",
-      "location": "United Kingdom Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/mural/remote-senior-software-engineer-canvas-core-86264",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/mural/remote-senior-software-engineer-canvas-core-86264",
+      "title": "Senior Software Engineer (m/f/d)",
+      "company": "autoscout24",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-software-engineer-409968",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-software-engineer-409968",
       "tags": [
         "Engineering"
       ],
-      "description": "   ABOUT THE TEAM  The Canvas Core team builds and maintains the foundational platform that powers Mural’s visual thinking experience. This includes the infinite canvas, key editor components, document editing behaviors, asset management, real-time collaboration, and the systems that enable fast, reliable, and intuitive interaction on the canvas.  We’re also responsible for the Mural UI, the real-time message protocol that enables seamless remote collaboration, and the developer-friendly APIs that internal teams use to build features like diagramming, workshops, presentations, integrations, and AI-enabled product capabilities.  Our mission is to ensure the Mural editor is fast, reliable, intuitive, and easy to build on.  We prioritize performance, simplicity, developer experience, and platform quality, enabling teams across the company to ship quickly and safely on top of Canvas Core.    YOUR MISSION  As a Senior Software Engineer, you’ll help design, build, and improve the Canvas platform so that the Mural editor remains reliable, high-performing, and intuitive for our users.  You’ll work on the systems that power real-time collaboration, shared document editing, spatial interacti",
-      "postedAt": 1795848012,
+      "description": "&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;A career driven by you. &lt;/span&gt;&lt;/strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Join AutoScout24 Group and experience life in the fast lane. We’re not just leading the market; we’re creating it. We’re constantly innovating, evolving and transforming things for our customers. We’re driven, ambitious and determined to do our best work, together. For a career that doesn’t stand still, where you can put your ideas in the driving seat and change the way the world moves, join our international community.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134233118&amp;quot;:false,&amp;quot;201341983&amp;quot;:0,&amp;quot;335551550&amp;quot;:1,&amp;quot;335551620&amp;quot;:1,&amp;quot;335559685&amp;quot;:0,&amp;quot;335559737&amp;quot;:0,&amp;quot;335559738&amp;quot;:0,&amp;quot;335559739&amp;quot;:160,&amp;quot;335559740&amp;quot;:257}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;span data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134233118&amp;quot;:false,&amp;quot;201341983&amp;quot;:0,&amp;quot;335551550&amp;quot;:1,&amp;q",
+      "postedAt": 1795913717,
       "score": 10,
       "reasons": [
         "title: software engineer",
@@ -560,18 +585,18 @@
       ]
     },
     {
-      "id": "arbeitnow-senior-software-engineer-fullstack-international-accelerator-288923",
+      "id": "arbeitnow-software-engineer-london-60066",
       "source": "Arbeitnow",
-      "title": "Senior Software Engineer, Fullstack (International Accelerator)",
-      "company": "Affirm",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/affirm/senior-software-engineer-fullstack-international-accelerator-288923",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/affirm/senior-software-engineer-fullstack-international-accelerator-288923",
+      "title": "Software Engineer",
+      "company": "Griffin",
+      "location": "London or remote within the UK",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/griffin/software-engineer-london-60066",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/griffin/software-engineer-london-60066",
       "tags": [
-        "Financial Platforms - Engineering"
+        "Engineering"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.&lt;/p&gt;&lt;/div&gt;&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;The International Accelerator Engineering team is growing, and we&#39;re looking for a Senior Software Engineer to join us! We&#39;re a full-stack team located entirely in Europe within the same time zone, but culturally rooted in Silicon Valley. We directly improve the financial lives of over 20 million people shaping how Affirm builds Direct-to-Consumer products for Canada, the UK, and future international markets. We build and own various products used by our consumers, like the Affirm App and other Direct to Consumer products across international markets. We are here to make sure we reach and provide useful tools to our users so they can experience honest financial products at their fullest.&lt;/p&gt;\n&lt;p&gt;Our work is agile and fast-paced, shipping new code to production for millions to use across geographies and rigorously measuring the impact it has on them. This role rewards curiosi",
-      "postedAt": 1795838122,
+      "description": "  About Griffin   Hi, we’re Griffin. We’re a fully regulated UK bank that powers the accounts and payments offerings of product-led fintechs and platforms like Uber, Yonder, Prosper, and Sidekick. By doing the heavy lifting behind the scenes, our customers can focus on what they do best - delivering amazing customer experiences.  We’ve grown rapidly since our launch in 2024, and today provide the banking backbone behind products in remittance, payroll, wealth, insurance, proptech, payments, neobanking and more.  We’re moving into card issuing, stablecoin infrastructure, and agentic finance next as we continue to support the next generation of product-led companies.   Learn more about what we do      Our culture   We believe that smart, motivated, conscientious people thrive in high-trust, high-autonomy environments and have done our best to create such an environment at Griffin. People who thrive here don’t require much hand-holding, and go out of their way to figure out how to contribute in the most valuable way possible.  We've been remote-first since we were established in 2017 and we remain so today. Work here is asynchronous and fully flexible - because we want to be a part of",
+      "postedAt": 1795956012,
       "score": 10,
       "reasons": [
         "title: software engineer",
@@ -629,113 +654,18 @@
       ]
     },
     {
-      "id": "remoteok-1138144",
-      "source": "RemoteOK",
-      "title": "Lifecycle Marketing Manager",
-      "company": "Lifeforce",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-lifecycle-marketing-manager-lifeforce-1138144",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-lifecycle-marketing-manager-lifeforce-1138144",
-      "tags": [
-        "marketing"
-      ],
-      "description": "  Employment type:  Full-time  Experience:  4+ years  Reports to:  Chris Stella, VP Growth \n  About Lifeforce  \n We are in the early stages of a generational shift in how people approach their health. No longer satisfied with the reactive, fragmented care offered by the traditional healthcare system, millions of people are taking a more proactive approach. They want to understand how their bodies work, take control of how they feel and perform, and invest in living longer, healthier lives. Lifeforce is leading this shift as the world's largest longevity medicine program. \n Founded alongside clinical and scientific leaders from Cleveland Clinic, Massachusetts General Hospital, and Harvard Medical School, Lifeforce brings together the diagnostics, expertise, and treatments people need to understand and optimize their health, both today and for decades to come. Our comprehensive program combines advanced diagnostics, expert clinicians, dedicated health coaches, and personalized supplement, pharmaceutical, and lifestyle protocols. All delivered from home, at the price of a gym membership. \n  Overview  \n Lifeforce is hiring a Lifecycle Marketing Manager to own every message a lead or me",
-      "postedAt": "2026-11-25T13:40:34+00:00",
-      "score": 9,
-      "reasons": [
-        "title: react",
-        "skill: react"
-      ]
-    },
-    {
-      "id": "arbeitnow-software-engineer-all-genders-de-darmstadt-127090",
+      "id": "arbeitnow-principal-engineer-product-security-berlin-62603",
       "source": "Arbeitnow",
-      "title": "Software Engineer (all genders) DE",
-      "company": "BSI Software",
-      "location": "Darmstadt, Hessen, Deutschland",
-      "url": "https://www.arbeitnow.com/jobs/companies/bsi-software/software-engineer-all-genders-de-darmstadt-127090",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/bsi-software/software-engineer-all-genders-de-darmstadt-127090",
-      "tags": [
-        "BSI Software"
-      ],
-      "description": " Alle reden von Digitalisierung – Wir machen es. Als Hersteller von Europas #1 CRM/CX-Plattform entwickeln wir innovative Softwareprodukte in den Bereichen Kundenbeziehungsmanagement, Marketing Automation und Machine Learning. Unternehmen bei der Digitalisierung und der konsequenten Kundenzentrierung zu begleiten, ist unsere Leidenschaft. Wir lieben modernste Technologie, Handwerk und Innovation. Du auch? Dann bist du bei BSI goldrichtig!  Du übernimmst von der Beratung bis zur Umsetzung den Lead in Kundenprojekten und führst diese erfolgreich zum Go-live. Dabei implementierst du kundenspezifische Lösungen mit Fokus auf LowCode/ZeroCode. Du bringst dazu Freude an SaaS-Produkteinführungen beim Kunden mit und verfügst über technisches Know-how in modernen Software- und Integrationslandschaften.      Darmstadt, Düsseldorf, Hamburg, München / ab 1. Oktober 2026 &nbsp;/ 80 - 100%        Deine Aufgaben     Du konzipierst die Architektur und verantwortest die technische Implementierung kundenspezifischer Lösungen. Die Integrationen und Erweiterungen mit LowCode/ZeroCode (TypeScript) setzt du mit Freude um.&nbsp;    Du übernimmst die Anforderungsanalyse in enger Zusammenarbeit mit Kunden, ",
-      "postedAt": 1795825893,
-      "score": 9,
-      "reasons": [
-        "title: software engineer",
-        "skill: git"
-      ]
-    },
-    {
-      "id": "arbeitnow-engineering-manager-frontend-consumer-london-464229",
-      "source": "Arbeitnow",
-      "title": "Engineering Manager - Frontend - Consumer",
-      "company": "Kraken",
-      "location": "United Kingdom",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/kraken/engineering-manager-frontend-consumer-london-464229",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/kraken/engineering-manager-frontend-consumer-london-464229",
+      "title": "Principal Engineer, Product Security (m/f/x)",
+      "company": "commercetools",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/commercetools/principal-engineer-product-security-berlin-62603",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/commercetools/principal-engineer-product-security-berlin-62603",
       "tags": [
         "Engineering"
       ],
-      "description": "  Building the Future of Open Finance    Payward - the parent company behind Kraken, NinjaTrader, Breakout,  xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system.     The team    {Pick one of the below}:   Founded in 2011, Kraken is one of the world's longest-standing crypto platforms, trusted by over 10 million individuals and institutions across the globe. It offers spot trading, margin, futures, staking, and OTC services, with products built for both individual investors and institutional clients.     Payward Services is an enterprise infrastructure platform that enables companies to seamlessly integrate trading, payments, funding, and digital asset services through a single unified system. It provides coordinated liquidity, custody, compliance, risk management, and settlement capabilities, reducing operational complexity for fintechs, banks, brokerages, and payment providers.     NinjaTrader is a futures-focused brokerage offering low commissions, award-winning trading platforms, and a suite of customi",
-      "postedAt": 1795869614,
-      "score": 9,
-      "reasons": [
-        "title: frontend",
-        "skill: git"
-      ]
-    },
-    {
-      "id": "arbeitnow-founding-product-builder-operations-london-231068",
-      "source": "Arbeitnow",
-      "title": "Founding Product Builder, Operations",
-      "company": "Odin",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/odin/founding-product-builder-operations-london-231068",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/odin/founding-product-builder-operations-london-231068",
-      "tags": [
-        "Product"
-      ],
-      "description": " Odin is building the investment infrastructure for the future of private markets. We believe capital is one of the most powerful tools for shaping the world - and more people should know how to put it to work. Our mission is to make it radically easier to raise and deploy capital, so that anyone, anywhere, can back the companies and ideas they believe in.  Our first product is a full-stack platform for launching and running private investment firms, allowing you to run everything from your phone - think Shopify for VC and PE. We handle all the infrastructure: from legal structuring and investor onboarding to KYC/AML, payments, tax, reporting, and exits.  We're already trusted by over 10,000 angels, VCs, and founders. We administer over $750m in assets, covering investments from pre-seed to series E. This includes household names like ElevenLabs, OpenAI, SpaceX, xAI, Anduril, etc. but also new companies creating everything from synthetic brains to small nuclear reactors.     Why we're hiring      We are automating a decades old part of the financial services industry. AI pilled builders like you are the beating heart of this plan, because LLMs &amp; agents allow us to turn this ser",
-      "postedAt": 1795858816,
-      "score": 9,
-      "reasons": [
-        "title: react",
-        "skill: react"
-      ]
-    },
-    {
-      "id": "arbeitnow-growth-engineer-london-414989",
-      "source": "Arbeitnow",
-      "title": "Growth Engineer",
-      "company": "Lovable",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/lovable/growth-engineer-london-414989",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/lovable/growth-engineer-london-414989",
-      "tags": [
-        "EPD"
-      ],
-      "description": "  TL;DR:   We’re looking for a full-stack engineer obsessed with Lovable’s growth engine - turning first touches into daily habits, and daily habits into a thriving ecosystem and real revenue. One sprint you’re shipping onboarding and activation flows; the next you’re crafting distribution rails and monetization features that help builders reach more users and keep them around. You think in React and APIs, but your first instinct is always: does this make users more successful, more often?   Coding skills + excellent taste + growth instincts + product obsession = you.     Why Lovable?   Lovable is the software creation platform that gives people the power to act on the problems closest to them. For decades, turning an idea into software required so much capital, technical fluency, and time that many ideas never came to life. Lovable is the counterargument: a platform for all people with ideas, ambition, and problems worth solving. From solopreneurs to small business owners to teams at companies like Adidas and Zendesk, people have built over 60 million projects on Lovable since its launch in November 2024. And we’re just getting started.  We’re building a generational company from ",
-      "postedAt": 1795848015,
-      "score": 9,
-      "reasons": [
-        "title: react",
-        "skill: react"
-      ]
-    },
-    {
-      "id": "arbeitnow-research-scientist-engineer-training-infrastructure-london-296303",
-      "source": "Arbeitnow",
-      "title": "Research Scientist / Engineer – Training Infrastructure",
-      "company": "Lumaai",
-      "location": "London, UK",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/lumaai/research-scientist-engineer-training-infrastructure-london-296303",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/lumaai/research-scientist-engineer-training-infrastructure-london-296303",
-      "tags": [
-        "Research & AI"
-      ],
-      "description": " You'll build the distributed systems that train Luma's large-scale multimodal models across thousands of GPUs, so researchers can focus on innovation on top of reliable, efficient, scalable infrastructure.  This is hard PyTorch, CUDA, and distributed-systems work — advanced parallelism, training stability, and utilization across massive clusters. It fits an engineer who's solved real problems training foundation models at scale. If you haven't worked at the level of FSDP and multi-node training, this is the wrong depth.   What You'll Own     Design, implement, and optimize efficient distributed training systems for models across thousands of GPUs.    Research and implement advanced parallelization (FSDP, Tensor Parallel, Pipeline Parallel, Expert Parallel).    Build monitoring, visualization, and debugging tools for large-scale training runs.    Optimize training stability, convergence, and resource utilization across massive clusters.     First 90 Days    One way the first 90 could unfold.      Days 1–30 — Immerse &amp; Diagnose:  Learn the current training stack and where stability and utilization hurt at scale.     Days 30–60 — Ship &amp; Validate:  Land a parallelization or st",
-      "postedAt": 1795848013,
+      "description": "&lt;div class=&quot;ng-tns-c879422873-771&quot;&gt;\n&lt;section id=&quot;processing-state-26&quot; class=&quot;processing-state_container ng-tns-c879422873-771 is-gpi-avatar is-done-processing ng-trigger ng-trigger-processingStateShowHide ng-star-inserted&quot;&gt;\n&lt;div id=&quot;processing-state-26-summary&quot; class=&quot;processing-state_details ng-trigger ng-trigger-menuExpansion ng-tns-c879422873-771 is-gpi-avatar ng-star-inserted&quot;&gt;\n&lt;h2&gt;About Commercetools&lt;/h2&gt;\n&lt;/div&gt;\n&lt;/section&gt;\n&lt;/div&gt;\n&lt;div class=&quot;response-content ng-tns-c263290053-769&quot;&gt;\n&lt;div class=&quot;container&quot;&gt;\n&lt;div id=&quot;model-response-message-contentr_bfb50fc8f1f4512c&quot; class=&quot;markdown markdown-main-panel stronger enable-updated-hr-color&quot;&gt;\n&lt;p data-path-to-node=&quot;1&quot;&gt;Real innovation starts with a strong foundation, and at commercetools, that comes from the perfect balance of our product and our people. Behind every leap forward is a collective of builders, explorers, doers, makers, and problem-solvers. The kind of people who not only pioneered a more flexible approach to commerce architecture but also shaped the cultu",
+      "postedAt": 1795924532,
       "score": 9,
       "reasons": [
         "title: node",
@@ -743,18 +673,18 @@
       ]
     },
     {
-      "id": "arbeitnow-lead-ai-engineer-cdi-paris-theodo-data-ia-296283",
+      "id": "arbeitnow-software-engineer-ii-backend-london-174625",
       "source": "Arbeitnow",
-      "title": "Lead AI Engineer - CDI Paris - Theodo Data & IA",
-      "company": "Theodo",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/lead-ai-engineer-cdi-paris-theodo-data-ia-296283",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/theodo/lead-ai-engineer-cdi-paris-theodo-data-ia-296283",
+      "title": "Software Engineer-II  Backend",
+      "company": "Socure",
+      "location": "Hybrid - London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/socure/software-engineer-ii-backend-london-174625",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/socure/software-engineer-ii-backend-london-174625",
       "tags": [
-        "Data Scientist / Data Engineering"
+        "Tech"
       ],
-      "description": "  L’histoire du groupe Theodo et son succès  \n  Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le développement et le déploiement de produits digitaux ingénieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identité Numérique - en tirant parti du meilleur de la technologie et de l’approche Lean.  \n &nbsp; \n  Theodo connait une croissance exceptionnelle depuis 15 ans : nos équipes rassemblent plus de 750 Theodoers, principalement des Software Engineers, passionnés de technologie et d’amélioration continue.&nbsp; En 2025, le groupe Theodo génère 100M€ de CA.  \n &nbsp; \n  Créée en 2016,  &nbsp;Theodo Data &amp; AI est&nbsp;  l'entité Data et IA de Theodo  . Notre ambition est d'accompagner nos clients dans la conception et le déploiement de leur stratégie data ainsi que la recherche et le développement de solutions d’intelligence artificielle à l’état de l’art.  \n  L'entreprise est en pleine croissance : chaque année, Theodo Data &amp; AI enregistre une croissance de plus de 30 % de son chiffre d'affaires, ouvrant ainsi de nouvelles opportunités passionnantes pour les Theodoers !    Tes missions :   \n Ton objectif sera de cr",
-      "postedAt": 1795835253,
+      "description": "  Why Socure?   Socure is building the identity trust infrastructure for the digital economy — verifying 100% of good identities in real time and stopping fraud before it starts. The mission is big, the problems are complex, and the impact is felt by businesses, governments, and millions of people every day.  We hire people who want that level of responsibility. People who move fast, think critically, act like owners, and care deeply about solving customer problems with precision. If you want predictability or narrow scope, this won’t be your place. If you want to help build the future of identity with a team that holds a high bar for itself — keep reading.        Socure is looking for a  Software Engineer II – Backend  to join our global engineering team.  You’ll design, build, and operate scalable backend services that power our identity verification and fraud prevention products. You’ll work closely with Engineering, Product, Infrastructure, and Data Science/ML teams and take ownership of software from design through production.    What You’ll Do    Design, build, test, and operate backend services, APIs, and microservices.    Develop reliable, secure, and maintainable productio",
+      "postedAt": 1795934423,
       "score": 9,
       "reasons": [
         "title: software engineer",
@@ -819,41 +749,23 @@
       ]
     },
     {
-      "id": "remoteok-1138187",
-      "source": "RemoteOK",
-      "title": "Senior Frontend Engineer",
-      "company": "LastPass",
-      "location": "Europe",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-lastpass-1138187",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-lastpass-1138187",
+      "id": "arbeitnow-remote-senior-counsel-emea-employment-434831",
+      "source": "Arbeitnow",
+      "title": "Senior Counsel, EMEA Employment",
+      "company": "veeamsoftware",
+      "location": "Remote · Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/veeamsoftware/remote-senior-counsel-emea-employment-434831",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/veeamsoftware/remote-senior-counsel-emea-employment-434831",
       "tags": [
-        "programming"
+        "Legal",
+        "Employment and Immigration 1009610"
       ],
-      "description": "   About LastPass  LastPass delivers Secure Access Essentials, helping individuals and organizations manage and protect access to AI, applications, and credentials straight from the browser. Trusted by more than 100,000 businesses and millions of users worldwide, LastPass blends strong security with everyday simplicity. From discovering unapproved AI and applications to reducing login friction and securing credentials across the business, LastPass delivers on its mission to give everyone seamless access to everything they need to work, move fast, and stay protected as their environments evolve. \n   Curious about our products? Visit our websiteÂ and  try it free! Â    \n  We welcome new ideas, support your growth, and recognize your value, if this aligns with what you are looking for in your next career move, Join Us!     LastPass is looking for a Senior Frontend Engineer:Â   \n In this role, you will evolve the LastPass browser extension. As a senior individual contributor, you will shape reliable in-browser experiences for millions of users â helping us deliver on our mission to give everyone seamless access to everything they need to work, move fast, and stay protected. \n  About ",
-      "postedAt": "2026-11-26T12:20:12+00:00",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;div class=&quot;elementToProof&quot;&gt;\n&lt;p&gt;Veeam is the Data and AI Trust Company, specializing in helping organizations ensure their data and AI are fully understood, secured, and resilient to enable the acceleration of safe AI at scale. As the market leader in both data resilience and data security posture management, Veeam is built for the convergence of identity, data, security, and AI risk. Headquartered in Seattle with offices in more than 30 countries, Veeam protects over 550,000 customers worldwide, who trust Veeam to keep their businesses running. Join us as we go fearlessly forward together, growing, learning, and making a real impact for some of the world’s biggest brands.&lt;/p&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;About the Role&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;&lt;span data-ccp-parastyle=&quot;Normal (Web)&quot;&gt;Based in the United Kingdom and reporting to the VP, Employment, Compliance, and Sustainability, this role provides practical, risk-based advice on global employment matters. This position primarily supports Europe, Middle East and Africa, with opp",
+      "postedAt": 1795946124,
       "score": 8,
       "reasons": [
-        "title: frontend",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "remoteok-1138173",
-      "source": "RemoteOK",
-      "title": "Director of Software Engineering",
-      "company": "Warner Music Group",
-      "location": "Canada Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-director-of-software-engineering-warner-music-group-1138173",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-director-of-software-engineering-warner-music-group-1138173",
-      "tags": [
-        "programming"
-      ],
-      "description": "  At Warner Music Group, weâre a global collective of music makers and music lovers, tech innovators and inspired entrepreneurs, game-changing creatives and passionate team members. Here, we turn dreams into stardom and audiences into fans. We are guided by three core values that underpin everything we do across all our diverse businesses:Â   \n  Â   \n  â¢  Curiosity : We do our best work when weâre immersing ourselves in culture and breaking through barriers. Curiosity is the driving force behind creativity and ingenuity. It fuels innovation, and innovation is the key to our future.Â   \n Â  \n  â¢  Collaboration : Making music and bringing it to the world is all about the power of originality amplified by teamwork. A great idea, like a great song, travels globally. We ignite passions and build connections across our diverse community of artists, songwriters, partners, and fans.  \n Â  \n  â¢  Commitment : We pursue excellence for our team and our talent. Everything in music starts with a leap into the unknown, and weâre committed to keeping the faith, acting with integrity, and delivering on our promises.  \n Â  \n  Technology is one of the most important parts of our business.",
-      "postedAt": "2026-11-26T07:40:15+00:00",
-      "score": 8,
-      "reasons": [
-        "title: software engineer",
-        "posted this week"
+        "location: Remote",
+        "location: Africa"
       ]
     }
   ]

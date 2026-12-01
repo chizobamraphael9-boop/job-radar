@@ -1,8 +1,8 @@
 {
-  "scannedAt": "2026-11-30T16:36:22.795Z",
+  "scannedAt": "2026-12-01T23:28:47.203Z",
   "profileHeadline": "Software developer open to remote and Kenya-based roles",
   "sourceErrors": [],
-  "count": 24,
+  "count": 36,
   "jobs": [
     {
       "id": "remoteok-1138202",
@@ -64,26 +64,52 @@
       ]
     },
     {
-      "id": "remoteok-1138238",
-      "source": "RemoteOK",
-      "title": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate  - Brazil/Remote",
-      "company": "Truelogic Software",
-      "location": "Latin America",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
+      "id": "remotive-2091165",
+      "source": "Remotive",
+      "title": "Full-Stack Developer",
+      "company": "Fluence International, Inc.",
+      "location": "Worldwide",
+      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+      "applyUrl": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
       "tags": [
-        "exec"
+        "admin",
+        "api",
+        "AWS",
+        "backend",
+        "cloud",
+        "docker",
+        "frontend",
+        "fullstack",
+        "javascript",
+        "react",
+        "security",
+        "UI/UX",
+        "AI/ML",
+        "automation",
+        "documentation",
+        "healthcare",
+        "Typescript ",
+        "web applications",
+        "SOLID",
+        "JSON",
+        "serverless",
+        "next.js",
+        "github",
+        "REST",
+        "mental health",
+        "BaaS",
+        "datadog"
       ],
-      "description": "  About Truelogic   At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals.  Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference.  By applying for this position, youâre taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future.     Our Client   This company is far more than a traditional real estate brokerage â it is a tech-powered media company reinventing how real estate is bought, sold, and experienced, combining elite sales talent, cutting-edge technology, and world-class content creation to build a comp",
-      "postedAt": "2026-11-28T01:40:41+00:00",
-      "score": 27,
+      "description": "  We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You’ll work closely with and report to our Senior AI &amp; Design Lead to turn product requirements into robust, secure, and well-documented applications, as well as maintain existing ones.  \n  What you’ll do  \n \n \n  Build and maintain full-stack web applications using   React   and   Next.js  .  \n \n \n  Architect reliable, performant backends and APIs; familiarity with   AWS   (Lambda, ECS/Fargate, API Gateway, RDS/DynamoDB, S3, CloudFront, Cognito, etc.) is important. AWS Bedrock and AWS CloudTrail experience is a plus.  \n \n \n  Implement secure authentication, authorization, and role-based access for clinician, admin, and other user workflows.  \n \n \n  Design data models and flows with privacy, auditability, and regulatory considerations in mind.  \n \n \n  Integrate with internal and external APIs and third-party services used in our B2B stack.  \n \n \n  Experience with LLM/AI features in production (guardrails, logging, security considerations).  \n \n \n  Implement loggin",
+      "postedAt": "2026-11-29T18:56:57",
+      "score": 29,
       "reasons": [
+        "title: frontend",
         "title: react",
-        "title: node",
+        "title: javascript",
+        "skill: javascript",
         "skill: react",
         "skill: git",
-        "skill: node",
-        "location: Remote",
         "posted this week"
       ]
     },
@@ -203,24 +229,46 @@
       ]
     },
     {
-      "id": "arbeitnow-remote-fullstack-developer-java-react-deutsch-zurich-157767",
-      "source": "Arbeitnow",
-      "title": "Remote Fullstack Developer (Java/ React) – Deutsch)",
-      "company": "PROSTAFF Schweiz GmbH",
-      "location": "Zürich · Remote",
-      "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/remote-fullstack-developer-java-react-deutsch-zurich-157767",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/remote-fullstack-developer-java-react-deutsch-zurich-157767",
+      "id": "remoteok-1138238",
+      "source": "RemoteOK",
+      "title": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate  - Brazil/Remote",
+      "company": "Truelogic Software",
+      "location": "Latin America",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
       "tags": [
-        "Remote",
-        "Software Development"
+        "exec"
       ],
-      "description": " Für ein anspruchsvolles Projekt in einem modernen, technologiegetriebenen Umfeld suchen wir einen erfahrenen Senior Fullstack Developer mit Schwerpunkt Java Backend. Du arbeitest in einem internationalen, überwiegend remote organisierten Entwicklungsteam und bist massgeblich an der Entwicklung, Integration und Weiterentwicklung komplexer Softwarelösungen beteiligt. \n \n  Entwicklung und Weiterentwicklung skalierbarer Backend-Services mit Java und vorzugsweise Spring Boot \n \n  Konzeption und Implementierung moderner Fullstack-Anwendungen mit Schwerpunkt Backend \n \n  Entwicklung und Integration von REST-APIs und Schnittstellen zu bestehenden Systemen \n \n  Mitarbeit an der Gestaltung und Weiterentwicklung von Microservices-Architekturen \n \n  Integration von relationalen Datenbanken und NoSQL-Datenbanken (MongoDB) \n \n  Unterstützung bei der Frontend-Entwicklung, idealerweise mit React \n \n  Aufbau und Optimierung von CI/CD-Pipelines sowie containerisierten Anwendungen \n \n  Sicherstellung hoher Softwarequalität durch automatisierte Unit-, Integrations- und End-to-End-Tests \n \n  Durchführung von Code-Reviews, Performance-Optimierungen und statischen Code-Analysen \n \n  Enge Zusammenarbeit ",
-      "postedAt": 1795989652,
+      "description": "  About Truelogic   At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals.  Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference.  By applying for this position, youâre taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future.     Our Client   This company is far more than a traditional real estate brokerage â it is a tech-powered media company reinventing how real estate is bought, sold, and experienced, combining elite sales talent, cutting-edge technology, and world-class content creation to build a comp",
+      "postedAt": "2026-11-28T01:40:41+00:00",
+      "score": 25,
+      "reasons": [
+        "title: react",
+        "title: node",
+        "skill: react",
+        "skill: git",
+        "skill: node",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-software-engineer-node-search-inference-platform-301591",
+      "source": "Arbeitnow",
+      "title": "Senior Software Engineer - Node - Search Inference - Platform",
+      "company": "Elastic",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/elastic/senior-software-engineer-node-search-inference-platform-301591",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/elastic/senior-software-engineer-node-search-inference-platform-301591",
+      "tags": [
+        "Enterprise Search - Engineering"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.&lt;/p&gt;&lt;/div&gt;&lt;h3&gt;&lt;strong&gt;What is The Role&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;We are on the lookout for a Senior Software Engineer to work on Jina Reader, our OCR model powered URL-to-markdown service. Our goal is to build out the capabilities and reach of the Jina Reader service, allowing Elastic customers to process documents at scale for AI driven workloads.&lt;/p&gt;\n&lt;p&gt;As a team, we are a collaborative, cross-functional group with backgrounds in information retrieval, natural langu",
+      "postedAt": 1796140544,
       "score": 19,
       "reasons": [
-        "title: frontend",
-        "title: react",
-        "skill: react",
+        "title: software engineer",
+        "title: node",
+        "skill: node",
         "location: Remote"
       ]
     },
@@ -293,6 +341,86 @@
       ]
     },
     {
+      "id": "arbeitnow-full-stack-software-engineer-ai-finance-agent-netherlands-204196",
+      "source": "Arbeitnow",
+      "title": "Full Stack Software Engineer - AI Finance Agent",
+      "company": "Bjak",
+      "location": "Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/bjak/full-stack-software-engineer-ai-finance-agent-netherlands-204196",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/bjak/full-stack-software-engineer-ai-finance-agent-netherlands-204196",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "  About BJAK   The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.  Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.  Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.  We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few.  If you're this person, we'd love to talk to you.      The Role   We are looking for full stack engineers to build fast across BJAK's AI Finance Agent.  This role is for product-minded eng",
+      "postedAt": 1796161215,
+      "score": 16,
+      "reasons": [
+        "title: software engineer",
+        "title: full stack",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-softwareentwickler-giessen-478295",
+      "source": "Arbeitnow",
+      "title": "Softwareentwickler (m/w/d)",
+      "company": "DM Tree Technologies GmbH",
+      "location": "Giessen",
+      "url": "https://www.arbeitnow.com/jobs/companies/dm-tree-technologies-gmbh/softwareentwickler-giessen-478295",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/dm-tree-technologies-gmbh/softwareentwickler-giessen-478295",
+      "tags": [
+        "Software Development"
+      ],
+      "description": " Softwareentwicklung bei DM Tree Technologies GmbH  DM Tree entwickelt eine Softwareplattform für Ingenieur- und Planungsbüros in der technischen Gebäudeausrüstung und verbindet Projektarbeit, Fachwissen, Checklisten und KI-Unterstützung. Für die Weiterentwicklung suchen wir Verstärkung mit fundiertem Architekturverständnis und selbstständiger Arbeitsweise  Ihre Aufgaben    Du entwickelst unsere Webanwendung im Frontend und Backend weiter in TypeScript und React/Next.js sowie Go.    Du analysierst Architektur und Datenflüsse und baust wartbare, skalierbare Lösungen.    Du bereitest technische Entscheidungen vor, setzt sie um und behältst dabei Sicherheit, Zuverlässigkeit, Aufwand und Kosten im Blick.    Du entwickelst Datenmodelle, Schnittstellen und Berechtigungskonzepte weiter und behebst Fehler und Performanceprobleme.    Du kümmerst dich um Code-Reviews, automatisierte Tests und technische Dokumentation.    Gemeinsam mit dem Fachteam machst du aus Anforderungen umsetzbare Lösungen.    Ihr Start bei uns    Sehr gute Kenntnisse in TypeScript und React/Next.js, Backend-Erfahrung, gern mit Go.    Sicher mit PostgreSQL, APIs, Authentifizierung und Berechtigungen in mandantenfähigen ",
+      "postedAt": 1796140858,
+      "score": 15,
+      "reasons": [
+        "title: frontend",
+        "title: react",
+        "skill: react"
+      ]
+    },
+    {
+      "id": "arbeitnow-software-engineer-internship-2027-start-london-161208",
+      "source": "Arbeitnow",
+      "title": "Software Engineer Internship (2027 Start)",
+      "company": "Optiverus",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/optiverus/software-engineer-internship-2027-start-london-161208",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/optiverus/software-engineer-internship-2027-start-london-161208",
+      "tags": [
+        "Software"
+      ],
+      "description": "&lt;p data-renderer-start-pos=&quot;29&quot;&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p data-local-id=&quot;6618a4c09482&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot; data-pm-slice=&quot;1 1 []&quot;&gt;As a Software Engineering Intern, you will work side-by-side with your mentor and teammates to build software for Optiver’s real-time trading environment. You will work on&amp;nbsp;&lt;a href=&quot;https://www.optiver.com/join-us/stories/real-projects-real-impact-amsterdam-summer-tech-internship/&quot; data-prosemirror-content-type=&quot;mark&quot; data-prosemirror-mark-name=&quot;link&quot;&gt;&lt;u data-prosemirror-content-type=&quot;mark&quot; data-prosemirror-mark-name=&quot;underline&quot;&gt;projects&lt;/u&gt;&lt;/a&gt; that further develop and optimize our systems, testing and shipping code with guidance from experienced engineers and seeing how your work performs in production. In our business, where markets are always evolving, each day brings new engineering problems shaped by live conditions, performance requirements and system reliability.&lt;/p&gt;\n&lt;p data-local-id=&quot;6618a4c09",
+      "postedAt": 1796151329,
+      "score": 15,
+      "reasons": [
+        "title: software engineer",
+        "title: node",
+        "skill: node"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-net-developer-luzern-55760",
+      "source": "Arbeitnow",
+      "title": "Senior .NET Developer",
+      "company": "SwissPeak Partners GmbH",
+      "location": "Luzern, Luzern, Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-net-developer-luzern-55760",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-net-developer-luzern-55760",
+      "tags": [
+        "Software Engineering"
+      ],
+      "description": " Wir suchen einen erfahrenen Senior .NET Developer für ein etabliertes Schweizer IT-Dienstleistungsunternehmen im Raum Bern. Du arbeitest in einem motivierten SCRUM-Team an anspruchsvollen Kundenprojekten und übernimmst Verantwortung für Architektur, Codequalität und technische Entscheidungen.     Aufgaben       Entwicklung und Weiterentwicklung von Backend-Services und APIs auf Basis von .NET Core    Mitarbeit an Frontend-Komponenten mit Blazor oder Razor    Design und Umsetzung von Microservices- und Integrationsarchitekturen    Sicherstellung von Codequalität durch automatisierte Tests und Code Reviews    Aktive Mitgestaltung von Architekturentscheidungen im Team               Anforderungen       Mehr als 5 Jahre Erfahrung in der Softwareentwicklung mit .NET    Fundierte Kenntnisse in .NET Core, Entity Framework, Blazor und REST APIs    Erfahrung mit Microsoft Azure und Azure DevOps    Kenntnisse in Microservices und Integrationsarchitekturen    Kenntnisse in Kubernetes, Kafka, xUnit oder API Kana von Vorteil    Erfahrung mit agilen Methoden (Scrum, Kanban oder SAFe)    Sehr gute Deutschkenntnisse       Was dich erwartet       Festanstellung bei einem stabilen, finanzstarken Unt",
+      "postedAt": 1796095916,
+      "score": 15,
+      "reasons": [
+        "title: frontend",
+        "title: software engineer",
+        "skill: rest api"
+      ]
+    },
+    {
       "id": "remoteok-1138333",
       "source": "RemoteOK",
       "title": "Senior Full-Stack Engineer (React/Next.js) - Media Production",
@@ -355,6 +483,122 @@
       ]
     },
     {
+      "id": "arbeitnow-payload-flight-software-engineer-72157",
+      "source": "Arbeitnow",
+      "title": "Payload Flight Software Engineer",
+      "company": "Constellrgmbh",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/constellrgmbh/payload-flight-software-engineer-72157",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/constellrgmbh/payload-flight-software-engineer-72157",
+      "tags": [
+        "Imaging Operations"
+      ],
+      "description": "&lt;h2 class=&quot;sc-1npqnwg-4 sc-1npqnwg-5 sc-1uwf3m5-0 ghXWGq custom-css-style-job-description&quot;&gt;Job description&lt;/h2&gt;\n&lt;p&gt;&lt;strong&gt;Team &amp;amp; Reporting Line:&lt;/strong&gt; Imaging Operations&amp;nbsp;&lt;/p&gt;\n&lt;p class=&quot;Paragraph SCXW53634494 BCX8&quot;&gt;&lt;span style=&quot;color: rgb(61, 116, 204);&quot;&gt;&lt;strong&gt;Our Mission&lt;/strong&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;At constellr, we use thermal intelligence from space to understand what is happening on Earth - where, when and at scale. Our satellite constellation delivers high-resolution land surface temperature data, giving governments, defence organisations, commercial operators and global institutions the intelligence they need to monitor change, assess risk and make better-informed decisions.&lt;/p&gt;\n&lt;p&gt;From national security and critical infrastructure to agriculture and climate resilience, constellr turns temperature into actionable intelligence for a changing world.&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;color: rgb(61, 116, 204);&quot;&gt;&lt;strong&gt;Your Role&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;As part of the constellr Imaging Operation",
+      "postedAt": 1796129718,
+      "score": 13,
+      "reasons": [
+        "title: software engineer",
+        "skill: css",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-software-engineer-frontend-zurich-349494",
+      "source": "Arbeitnow",
+      "title": "Software Engineer - Frontend",
+      "company": "Endra",
+      "location": "Zurich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/endra/software-engineer-frontend-zurich-349494",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/endra/software-engineer-frontend-zurich-349494",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "  About Endra   Every building is designed twice. The architect shapes what you see. MEP engineers design everything that makes it work: the power, air and water behind every hospital, data centre and home. It's a $150 billion industry still run on manual work and decades-old tools, and it's running out of engineers just as the world needs more buildings than ever.  We're building the platform that changes that. Endra's takes over the repetitive work so engineers can do what they're trained for: judgment and design. Some of the world's most respected engineering firms, including AtkinsRéalis, Ramboll, Buro Happold, Hoare Lea, Tetra Tech, AFRY and Rejlers, already build with us.  Since 2024, we've raised $75 million from Andreessen Horowitz, Notion Capital and Norrsken VC, and grown into a team across Stockholm, Zurich, London, New York and San Francisco. We're early, moving fast and setting out to change how the world's buildings get designed.  We're looking for people who care deeply about their craft, take ownership of complex problems, push us to think bigger, and are driven to create something with lasting impact.    About the role  Our users work in a high-performance CAD appl",
+      "postedAt": 1796139618,
+      "score": 12,
+      "reasons": [
+        "title: frontend",
+        "title: software engineer"
+      ]
+    },
+    {
+      "id": "arbeitnow-principal-software-engineer-netherlands-103999",
+      "source": "Arbeitnow",
+      "title": "Principal Software Engineer",
+      "company": "Bjak",
+      "location": "Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/bjak/principal-software-engineer-netherlands-103999",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/bjak/principal-software-engineer-netherlands-103999",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "  The Role   BJAK builds technology products used by millions of users across Southeast Asia. As our products and systems scale, we need technical leaders who can solve difficult engineering problems and raise the engineering bar around them.  The Principal Software Engineer owns  technical direction and execution for major products and systems . This is a hands-on role - you will design systems, write code, and drive critical engineering work from idea to production.     What You'll Own     Owning technical design and execution for major products, systems and engineering initiatives.    Designing scalable, reliable systems across backend, frontend, APIs, databases and infrastructure.    Building alongside the team through coding, prototyping, code reviews, debugging and production problem-solving.    Driving architecture decisions and trade-offs across speed, scalability, reliability, cost and maintainability.    Turning ambiguous product problems into clear technical solutions and execution plans.    Raising engineering quality through stronger system design, testing, security, observability and development practices.    Leading technically critical initiatives and mentoring engi",
+      "postedAt": 1796161216,
+      "score": 12,
+      "reasons": [
+        "title: frontend",
+        "title: software engineer"
+      ]
+    },
+    {
+      "id": "arbeitnow-lead-software-engineer-netherlands-488823",
+      "source": "Arbeitnow",
+      "title": "Lead Software Engineer",
+      "company": "Bjak",
+      "location": "Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/bjak/lead-software-engineer-netherlands-488823",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/bjak/lead-software-engineer-netherlands-488823",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "  The Role   BJAK builds technology products used by millions of users across Southeast Asia. As our products and systems scale, we need technical leaders who can solve difficult engineering problems and raise the engineering bar around them.  The Lead Software Engineer owns  technical direction and execution for major products and systems . This is a hands-on role - you will design systems, write code, and drive critical engineering work from idea to production.     What You'll Own     Owning technical design and execution for major products, systems and engineering initiatives.    Designing scalable, reliable systems across backend, frontend, APIs, databases and infrastructure.    Building alongside the team through coding, prototyping, code reviews, debugging and production problem-solving.    Driving architecture decisions and trade-offs across speed, scalability, reliability, cost and maintainability.    Turning ambiguous product problems into clear technical solutions and execution plans.    Raising engineering quality through stronger system design, testing, security, observability and development practices.    Leading technically critical initiatives and mentoring engineers",
+      "postedAt": 1796161215,
+      "score": 12,
+      "reasons": [
+        "title: frontend",
+        "title: software engineer"
+      ]
+    },
+    {
+      "id": "arbeitnow-staff-software-engineer-netherlands-236358",
+      "source": "Arbeitnow",
+      "title": "Staff Software Engineer",
+      "company": "Bjak",
+      "location": "Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/bjak/staff-software-engineer-netherlands-236358",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/bjak/staff-software-engineer-netherlands-236358",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "  The Role   BJAK builds technology products used by millions of users across Southeast Asia. As our products and systems scale, we need technical leaders who can solve difficult engineering problems and raise the engineering bar around them.  The Staff Software Engineer owns  technical direction and execution for major products and systems . This is a hands-on role - you will design systems, write code, and drive critical engineering work from idea to production.     What You'll Own     Owning technical design and execution for major products, systems and engineering initiatives.    Designing scalable, reliable systems across backend, frontend, APIs, databases and infrastructure.    Building alongside the team through coding, prototyping, code reviews, debugging and production problem-solving.    Driving architecture decisions and trade-offs across speed, scalability, reliability, cost and maintainability.    Turning ambiguous product problems into clear technical solutions and execution plans.    Raising engineering quality through stronger system design, testing, security, observability and development practices.    Leading technically critical initiatives and mentoring engineer",
+      "postedAt": 1796161215,
+      "score": 12,
+      "reasons": [
+        "title: frontend",
+        "title: software engineer"
+      ]
+    },
+    {
+      "id": "arbeitnow-remote-senior-data-analyst-fraud-48798",
+      "source": "Arbeitnow",
+      "title": "Senior Data Analyst - Fraud",
+      "company": "Moniepoint",
+      "location": "Remote · Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/moniepoint/remote-senior-data-analyst-fraud-48798",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/moniepoint/remote-senior-data-analyst-fraud-48798",
+      "tags": [
+        "Banking Operations"
+      ],
+      "description": "&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Who We Are&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Moniepoint Inc. is Africa’s all-in-one financial platform, helping 20 million businesses and individuals access seamless payments, banking, credit, cross-border, and business management tools each month.&lt;/p&gt;\n&lt;p&gt;As Nigeria’s largest merchant acquirer, we power most of the country’s point-of-sale (POS) transactions. Through our subsidiaries, Moniepoint Inc. processes over $250 billion in digital payment transaction value annually.&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;Curious about what makes Moniepoint an incredible place to work? &lt;a href=&quot;https://moniepoint.com/blog&quot;&gt;Check out posts on how we cultivate a culture of innovation, teamwork, and growth.&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you will get to do&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Investigate fraud attacks, quantify their impact, and present clear findings that drive prioritisation and response&lt;/li&gt;\n&lt;li&gt;Propose and refine rule-based mitigations, working with fraud operations and engineering to see them through to implementation&lt;/li&g",
+      "postedAt": 1796151335,
+      "score": 11,
+      "reasons": [
+        "skill: git",
+        "location: Remote",
+        "location: Africa"
+      ]
+    },
+    {
       "id": "remoteok-1138239",
       "source": "RemoteOK",
       "title": "Senior Software Engineer, Cloud Networking",
@@ -367,129 +611,10 @@
       ],
       "description": " Who We Are  Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the worldâs largest privately-held cloud infrastructure company.   Vultr Cares     Excellent Medical Benefits w/ 100% company paid premiums for employee only plan + 100% company paid dental &amp; vision premiums    401(k) plan that matches 100% up to 4% with immediate vesting    Professional Development Reimbursement of $2,500 each year    11 Holidays + Paid Time Off Accrual + Rollover Plan     Commitment matters to Vultr! Increased PTO at 3 year &amp; 10 year anniversary + 1 month paid sabbatical every 5 years + Anniversary Bonus each year    $500 first year remote office setup + $400 each following year for n",
       "postedAt": "2026-11-28T02:00:47+00:00",
-      "score": 12,
+      "score": 10,
       "reasons": [
         "title: software engineer",
-        "location: Remote",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-full-stack-engineer-php-go-flutter-berlin-195296",
-      "source": "Arbeitnow",
-      "title": "Senior Full Stack Engineer - PHP/Go + Flutter (m/f/x)",
-      "company": "SIDES (SimplyDelivery GmbH)",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/sides-simplydelivery-gmbh/senior-full-stack-engineer-php-go-flutter-berlin-195296",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/sides-simplydelivery-gmbh/senior-full-stack-engineer-php-go-flutter-berlin-195296",
-      "tags": [
-        "Software Development"
-      ],
-      "description": " Your mission \n About SIDES \n Restaurants are where people come together over good food. We build the technology that keeps them running.   \n SIDES is the operating system for hospitality: POS, payments, delivery, kitchen tools, self-order terminals, apps and webshops on one platform. Thousands of restaurants run on it and millions of transactions flow through it every month, peaking on a Friday night when nothing is allowed to fail.   \n We have the owner's and the chef's back, so they can focus on their food and their guests. And it is not just code on a screen: our software runs on real hardware in real restaurants, from POS devices to self-order terminals and more. \n Our tech stack: Flutter (mobile & web), Go, PHP, and AWS \n Your responsibilities \n \n Deliver features end-to-end in a cross-functional team, from ideation and design to implementation, rollout, and operations \n Work across the entire stack, from backend to frontend \n Use AI tools (e.g., Claude) responsibly and help establish best practices within the team \n Ensure operational quality with a strong focus on performance, security, stability, scalability, and observability \n Actively contribute to architectural and des",
-      "postedAt": 1796029252,
-      "score": 12,
-      "reasons": [
-        "title: frontend",
-        "title: full stack"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-mobile-engineer-react-native-berlin-158082",
-      "source": "Arbeitnow",
-      "title": "Senior Mobile Engineer (React Native)",
-      "company": "Glimmer",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/glimmer/senior-mobile-engineer-react-native-berlin-158082",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/glimmer/senior-mobile-engineer-react-native-berlin-158082",
-      "tags": [
-        "Software Development"
-      ],
-      "description": " About Glimmer  Pregnancy, childbirth, and early parenthood bring about a lot of changes. And with each phase, new questions arise: small ones, big ones, practical ones, emotional ones. Glimmer helps to see more clearly what's happening right now, what's important, and what's right.  We combine in-depth expert knowledge, a digital midwife consultation service, and practical tips in one app. This way, customers will find reliable answers, prenatal and postpartum recovery classes, and support all in one place. Accessible, compassionate, and tailored.  Glimmer is covered by over 80 health insurance providers and supports customers from their child's first heartbeat to their first steps. So they can navigate this journey with greater clarity, confidence, and peace of mind.  Glimmer is a Berlin-based start-up with around 40 employees. As our Senior Mobile Engineer, you'll join the Engineering team and play a key role in building the app experience that families rely on every day.  Tasks   Role Overview:   We're looking for an experienced and hands-on Senior Mobile Engineer to shape how our app is built, shipped and maintained. You'll own features end to end in React Native and TypeScrip",
-      "postedAt": 1796025649,
-      "score": 12,
-      "reasons": [
-        "title: react",
-        "skill: react",
-        "skill: git"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-software-engineer-java-angular-zurich-154995",
-      "source": "Arbeitnow",
-      "title": "Senior Software Engineer (Java / Angular)",
-      "company": "Coopers Group AG",
-      "location": "Zürich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-software-engineer-java-angular-zurich-154995",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-software-engineer-java-angular-zurich-154995",
-      "tags": [
-        "Software Development"
-      ],
-      "description": " ................  Für unseren Kunden aus der Finanzbranche in Zürich, suchen wir eine:n  Senior Fullstack Entwickler:in (Java / Angular).   Im Bereich Anlagen & Vorsorge unterstützt du die Weiterentwicklung und den Betrieb bestehender Services und Applikationen. Gemeinsam mit einem agilen Entwicklungsteam setzt du fachliche Anforderungen auf Basis des bestehenden Technologie-Stacks um. Dabei liegt dein Schwerpunkt auf der Backend-Entwicklung mit Java und Spring Boot, ergänzt durch die Weiterentwicklung von Frontend-Komponenten mit Angular. Du arbeitest nach dem DevOps-Ansatz und bist in ein SAFe- und Scrum-organisiertes Umfeld eingebunden.   Deine Aufgaben:    Selbständige Analyse und Implementierung von fachlichen Anforderungen im Bereich Anlagen & Vorsorge  Entwicklung und Weiterentwicklung von Backend-Komponenten mit Java und Spring Boot  Umsetzung und Anpassung von Frontend-Komponenten mit Angular und TypeScript  Arbeit mit Hibernate/JPA sowie den entsprechenden Java-Entwicklungswerkzeugen  Umsetzung von Anforderungen auf der bestehenden Azure-Cloud-Plattform  Enge Abstimmung mit Fachbereichen, Auftraggebern und Applikationsverantwortlichen  Mitarbeit bei Change Requests sowie",
-      "postedAt": 1796045479,
-      "score": 12,
-      "reasons": [
-        "title: frontend",
-        "title: software engineer"
-      ]
-    },
-    {
-      "id": "remoteok-1138346",
-      "source": "RemoteOK",
-      "title": "Field Service Engineer - Glasgow",
-      "company": "Tomra",
-      "location": "UK Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-field-service-engineer-glasgow-tomra-1138346",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-field-service-engineer-glasgow-tomra-1138346",
-      "tags": [
-        "programming"
-      ],
-      "description": " Company Description  TOMRA is a global leader in recycling and circular economy solutions. Founded in 1972, we design and deliver technology that helps keep valuable materials in circulation and reduces waste worldwide. With over 5,500 employees globally and operations in 60+ markets, TOMRA is now entering a major growth phase in the UK ahead of the planned Deposit Return Scheme launch in 2027.  This is a unique opportunity to join the UK organisation as it scales and help build the teams that will support the next generation of recycling infrastructure.  Job Description  As a Field Engineer, you'll play a vital role in supporting TOMRA's mission to transform the way the world recycles while always putting safety first. Whether working with equipment, customers, or travelling between sites, you'll operate in a safety-focused environment where the wellbeing of our people and customers is a top priority.  After the initial roll-out phase until October 2027 you will help keep our technology running smoothly by maintaining, repairing, and optimising equipment at customer locations. This is a hands-on role with a mix of planned and reactive work, offering variety, autonomy, and excelle",
-      "postedAt": "2026-11-29T04:40:42+00:00",
-      "score": 11,
-      "reasons": [
-        "title: react",
-        "skill: react",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "remoteok-1138345",
-      "source": "RemoteOK",
-      "title": "Field Service Engineer - Derby",
-      "company": "Tomra",
-      "location": "UK Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-field-service-engineer-derby-tomra-1138345",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-field-service-engineer-derby-tomra-1138345",
-      "tags": [
-        "programming"
-      ],
-      "description": " Company Description  TOMRA is a global leader in recycling and circular economy solutions. Founded in 1972, we design and deliver technology that helps keep valuable materials in circulation and reduces waste worldwide. With over 5,500 employees globally and operations in 60+ markets, TOMRA is now entering a major growth phase in the UK ahead of the planned Deposit Return Scheme launch in 2027.  This is a unique opportunity to join the UK organisation as it scales and help build the teams that will support the next generation of recycling infrastructure.  Job Description  As a Field Engineer, you'll play a vital role in supporting TOMRA's mission to transform the way the world recycles while always putting safety first. Whether working with equipment, customers, or travelling between sites, you'll operate in a safety-focused environment where the wellbeing of our people and customers is a top priority.  After the initial roll-out phase until October 2027 you will help keep our technology running smoothly by maintaining, repairing, and optimising equipment at customer locations. This is a hands-on role with a mix of planned and reactive work, offering variety, autonomy, and excelle",
-      "postedAt": "2026-11-29T04:20:42+00:00",
-      "score": 11,
-      "reasons": [
-        "title: react",
-        "skill: react",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "remoteok-1138344",
-      "source": "RemoteOK",
-      "title": "Field Service Engineers Midlands",
-      "company": "Tomra",
-      "location": "UK Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-field-service-engineers-midlands-tomra-1138344",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-field-service-engineers-midlands-tomra-1138344",
-      "tags": [
-        "programming"
-      ],
-      "description": " Company Description  TOMRA is a global leader in recycling and circular economy solutions. Founded in 1972, we design and deliver technology that helps keep valuable materials in circulation and reduces waste worldwide. With over 5,500 employees globally and operations in 60+ markets, TOMRA is now entering a major growth phase in the UK ahead of the planned Deposit Return Scheme launch in 2027.  This is a unique opportunity to join the UK organisation as it scales and help build the teams that will support the next generation of recycling infrastructure.  Job Description  As a Field Engineer, you'll play a vital role in supporting TOMRA's mission to transform the way the world recycles while always putting safety first. Whether working with equipment, customers, or travelling between sites, you'll operate in a safety-focused environment where the wellbeing of our people and customers is a top priority.  After the initial roll-out phase until October 2027 you will help keep our technology running smoothly by maintaining, repairing, and optimising equipment at customer locations. This is a hands-on role with a mix of planned and reactive work, offering variety, autonomy, and excelle",
-      "postedAt": "2026-11-29T04:00:55+00:00",
-      "score": 11,
-      "reasons": [
-        "title: react",
-        "skill: react",
-        "posted this week"
+        "location: Remote"
       ]
     },
     {
@@ -512,78 +637,175 @@
       ]
     },
     {
-      "id": "arbeitnow-api-advocate-chelmsford-24373",
+      "id": "arbeitnow-remote-senior-frontend-developer-germany-74151",
       "source": "Arbeitnow",
-      "title": "API Advocate",
-      "company": "SchemeServe Limited",
-      "location": "Chelmsford · Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/schemeserve-limited/api-advocate-chelmsford-24373",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/schemeserve-limited/api-advocate-chelmsford-24373",
+      "title": "Senior Frontend Developer",
+      "company": "Divio",
+      "location": "Germany · Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/divio/remote-senior-frontend-developer-germany-74151",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/divio/remote-senior-frontend-developer-germany-74151",
       "tags": [
-        "Remote",
-        "Customer Service"
+        "Engineering",
+        "Computer Software",
+        "Remote"
       ],
-      "description": " Team : Wunderwriting   Focus : APIs, AI, Integrations & Customer Experience   Salary : £30,000+   Fully Remote    ABOUT THE ROLE   We’re looking for someone who loves APIs, AI, vibe coding and, most importantly, people.  As our API Advocate, you’ll be the friendly, enthusiastic face of our APIs, helping customers and third-party engineers build brilliant things with our technology.  You’ll work at the intersection of our customers, external integration partners and internal engineering teams, making sure our APIs are easy to understand, easy to integrate and genuinely enjoyable to work with.  This isn’t a traditional customer support role, nor is it a conventional software engineering position. We’re looking for someone who gets excited about technology, loves experimenting with new tools and gets real satisfaction from helping other people succeed.   WHAT YOU’LL DO    Champion our APIs     Become an enthusiastic advocate for our APIs and the possibilities they unlock.  Help customers and third-party engineers understand what they can build with our technology.  Demonstrate integrations, share examples and make complex technical concepts accessible.  Explore how AI-assisted develo",
-      "postedAt": 1795989643,
+      "description": " About Divio  Divio is a remote-first company spread across Europe. Our core product is a multi-cloud Platform-as-a-Service (PaaS) for deploying and managing web applications, used by agencies, developers, and enterprises who want to move fast without DevOps overhead. Alongside our platform, we provide application development and support services to a select group of key enterprise accounts. They rely on us not just for their infrastructure, but also to build, evolve, and support the applications that run on it. Because we run the platform as well as the code, we own the whole chain from development to production.  The role  You will join a small cross-functional team working on a large, multi-site enterprise application, building re-usable frontend components and complete user-facing features, implementing tools, integrating external services and creating features and functionality that are used across multiple sites and audiences.&nbsp; You will work closely with our backend and infrastructure engineers, our platform team, and the clients themselves.&nbsp;    Your work will include:   Building features: designing and developing modern, maintainable frontends for client applicatio",
+      "postedAt": 1796149203,
       "score": 10,
       "reasons": [
-        "title: software engineer",
+        "title: frontend",
         "location: Remote"
       ]
     },
     {
-      "id": "arbeitnow-software-engineer-in-test-zurich-81337",
+      "id": "arbeitnow-senior-software-engineer-ai-remote-berlin-371385",
       "source": "Arbeitnow",
-      "title": "Software Engineer in Test",
-      "company": "Previse Systems AG",
-      "location": "Zürich · Remote",
-      "url": "https://www.arbeitnow.ch/jobs/companies/previse-systems-ag/software-engineer-in-test-zurich-81337",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/previse-systems-ag/software-engineer-in-test-zurich-81337",
+      "title": "(Senior) Software Engineer – AI (m/f/d) – Remote",
+      "company": "MAIA",
+      "location": "Berlin · Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-software-engineer-ai-remote-berlin-371385",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/maia/senior-software-engineer-ai-remote-berlin-371385",
       "tags": [
         "Remote",
-        "Quality Assurance",
-        "Inspection"
-      ],
-      "description": " About Previse Systems  Previse Systems founded in 2019, Previse Systems is an innovative software company transforming the world of Energy Trading and Risk Management (ETRM).  Our cloud-native SaaS platform, Previse Coral, is built from scratch without legacy code and empowers energy companies to manage their trading operations efficiently, adapt to evolving markets, and scale with confidence.  Trusted by leading energy companies, we combine industry expertise, modern technology, and fresh thinking to challenge the status quo and shape the future of energy trading.  To complement our team and support our continued growth, we are currently looking for a  Software Engineer in Test  We're looking for a Software Engineer in Test to design and build infrastructure that enables teams to ship quality code at scale by advocating testability, owning automation architecture, and creating frameworks, libraries, and tools that make it easy to write good unit tests and implement effective checks.  It is about working with developers on refactoring and testability, directly influencing product quality through strategic product code refactoring, and having the kind of technical conversations tha",
-      "postedAt": 1796036453,
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-fullstack-software-developer-java-angular-nuremberg-29486",
-      "source": "Arbeitnow",
-      "title": "Fullstack Software Developer (m/w/d) – Java, Angular",
-      "company": "isento GmbH",
-      "location": "Nuremberg",
-      "url": "https://www.arbeitnow.com/jobs/companies/isento-gmbh/fullstack-software-developer-java-angular-nuremberg-29486",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/isento-gmbh/fullstack-software-developer-java-angular-nuremberg-29486",
-      "tags": [
         "Software Development"
       ],
-      "description": " Deine Rolle  Du möchtest Software ganzheitlich entwickeln und das Zusammenspiel aus modernem Frontend und stabiler Backend-Architektur aktiv prägen? Dann bist Du bei isento genau richtig.  Als Fullstack Developer verbindest Du interaktive Benutzeroberflächen in Angular und TypeScript mit performanten Services in Java und Spring Boot. Dabei geht es um moderne Cloudanwendungen, durchdachte APIs und datengetriebene Architekturen, die wir im Team konzipieren, automatisiert testen und zuverlässig betreiben.  Du arbeitest dabei in unseren eigenen, eingespielten Entwicklungsteams an anspruchsvollen Kundenprojekten oder unseren eigenen Produkten. Bei isento hast du kurze Wege und den Freiraum, Deine eigenen Ideen einzubringen und mitzugestalten.  Deine Aufgaben bei isento    Mit Deinem crossfunktionalen Team entwickelst Du eine Cloudanwendung zur Digitalisierung und Automatisierung zentraler Geschäftsprozesse    Du begleitest Deine Features über den gesamten Lebenszyklus: von der technischen Konzeption und Entwicklung über automatisierte Tests bis hin zum Deployment und Monitoring    Verständlicher Code, Unit- und Integrationstests, Code Reviews, Wissensaustausch und Pair Programming gehö",
-      "postedAt": 1796023839,
-      "score": 9,
+      "description": " What we do  MAIA is an AI platform for companies. With MAIA, teams search their internal data and embed agents deep into their processes. We help companies use AI not just in individual departments, but across the entire organisation.  On a technical level, this means: we build a GenAI application with our own agent systems, RAG pipelines and agent-based workflows, connect our customers' external systems and analyse their data. We use the best available models, operated in the EU, and make them reliable for demanding work with large, complex datasets.  Many industrial companies have been using MAIA intensively for years. Following our successful 2026 funding round, we are now taking MAIA to a broader market. MAIA has been developed in Leipzig since 2021.  What you'll do  As a Software Engineer, you develop MAIA further and help decide from the start how we solve problems.  What you can work on:     From concept to feature.  Together with product management, you sharpen rough concepts and own features from prototype to continuous improvement based on feedback and usage data.     Chat and agents.  You shape how people work with MAIA: asking questions, providing context and letting a",
+      "postedAt": 1796135475,
+      "score": 10,
       "reasons": [
-        "title: frontend",
-        "skill: git"
+        "title: software engineer",
+        "location: Remote"
       ]
     },
     {
-      "id": "arbeitnow-software-engineer-ai-systems-early-career-paris-231160",
+      "id": "arbeitnow-android-software-engineer-netherlands-155109",
       "source": "Arbeitnow",
-      "title": "Software Engineer, AI Systems (early career)",
-      "company": "Parallel",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/parallel/software-engineer-ai-systems-early-career-paris-231160",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/parallel/software-engineer-ai-systems-early-career-paris-231160",
+      "title": "Android Software Engineer",
+      "company": "Bjak",
+      "location": "Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/bjak/android-software-engineer-netherlands-155109",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/bjak/android-software-engineer-netherlands-155109",
       "tags": [
-        "Product & Engineering"
+        "Engineering"
       ],
-      "description": "  At Parallel, we build AI agents that help healthcare organizations automate their administrative processes and unlock additional revenue, starting with medical coding.   Today, up to 25% of healthcare spending is lost to manual, repetitive administrative tasks. Legacy software hasn't helped: it has made work slower, more complex and more frustrating for care teams.  We believe AI agents can change this. Our technology combines large language models with system-level automation to do real work inside existing hospital tools. No integration, no disruption.  Our first agent automates coding and frees up time for medical teams to focus on patients.  We launched in 2024 and already have  800+ customers  and a team of 30+ people. We are backed by top-tier investors (Index Ventures, Y Combinator, Hexa, Frst, Kima Ventures, Better Angle and the CEO of Mistral AI), and this is just the beginning.   The future of healthcare isn't just digital, it's automated. Come help us build it!   Context  We're at a turning point. We're hiring a  Software Engineer AI Systems  to help us scale: not just to write code, but to  shape our architecture, make key product decisions and define our engineering ",
-      "postedAt": 1796042412,
+      "description": "  About BJAK   The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.  Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.  Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.  We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few.  If you're this person, we'd love to talk to you.      The Role   We are looking for Android engineers to build the native Android experience for BJAK's Android Software Engineer.  This ro",
+      "postedAt": 1796161215,
+      "score": 10,
+      "reasons": [
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-backend-software-engineer-ai-finance-agent-netherlands-338772",
+      "source": "Arbeitnow",
+      "title": "Backend Software Engineer - AI Finance Agent",
+      "company": "Bjak",
+      "location": "Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/bjak/backend-software-engineer-ai-finance-agent-netherlands-338772",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/bjak/backend-software-engineer-ai-finance-agent-netherlands-338772",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "  About BJAK   The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.  Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.  Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.  We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few.  If you're this person, we'd love to talk to you.      The Role   We are looking for backend engineers to build the core systems behind BJAK's AI Finance Agent.  This role is for engineers",
+      "postedAt": 1796161215,
+      "score": 10,
+      "reasons": [
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-android-software-engineer-ai-finance-agent-netherlands-182304",
+      "source": "Arbeitnow",
+      "title": "Android Software Engineer - AI Finance Agent",
+      "company": "Bjak",
+      "location": "Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/bjak/android-software-engineer-ai-finance-agent-netherlands-182304",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/bjak/android-software-engineer-ai-finance-agent-netherlands-182304",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "  About BJAK   The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.  Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.  Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.  We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few.  If you're this person, we'd love to talk to you.      The Role   We are looking for Android software engineers to build the native Android experience for BJAK's AI Finance Agent.  This ro",
+      "postedAt": 1796161215,
+      "score": 10,
+      "reasons": [
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "remoteok-1138358",
+      "source": "RemoteOK",
+      "title": "Cyber Security Manager (Governance, Risk and Compliance)",
+      "company": "Fortune Brands",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-cyber-security-manager-governance-risk-and-compliance-fortune-brands-1138358",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-cyber-security-manager-governance-risk-and-compliance-fortune-brands-1138358",
+      "tags": [
+        "devops"
+      ],
+      "description": " Company Description   Fortune Brands Innovations (NYSE: FBIN)  is an industry-leading home, security and digital products company with a portfolio of trusted brands, including Moen, House of Rohl, Therma-Tru, Larson, Master Lock, Yale residential, and Sentry Safe.  We are building a company that is determined to win, and we are clear about how: strong brands, great people, and disciplined execution.  You'll join a team that puts customers first, keeps its commitments, and cuts through complexity to deliver meaningful results.  If you're looking for an opportunity to make an impact and help shape what's next for our iconic brands, we'd love to meet you. Apply now.  Explore life at Fortune Brands  here .  Â   Job Description   Remote Approved - Must be in USA.Â   \n \nWe are seeking an experienced Security Manager to lead the governance, risk, and compliance (GRC) pillar of our Enterprise Cybersecurity program. This people-leadership role owns the cybersecurity governance operating rhythm, executive and board-level reporting, third-party security risk management, data security program management, security awareness, and cybersecurity policy and compliance activities. The Security Mana",
+      "postedAt": "2026-11-30T03:20:55+00:00",
+      "score": 9,
+      "reasons": [
+        "skill: git",
+        "location: Remote",
+        "posted this week"
+      ]
+    },
+    {
+      "id": "remoteok-1138351",
+      "source": "RemoteOK",
+      "title": "Senior Project Manager, Market Research (Remote)",
+      "company": "M3USA",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-market-research-remote-m3usa-1138351",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-market-research-remote-m3usa-1138351",
+      "tags": [
+        "exec"
+      ],
+      "description": " Company Description  M3 USA is at the forefront of healthcare innovation, offering digital solutions across healthcare, life sciences, pharmaceuticals, and more. Since our inception in 2000, weâve seen remarkable growth, fueled by our mission to utilize the internet for a healthier world and more efficient healthcare systems.  Our success is anchored in our trusted digital platforms that engage physician communities globally, facilitating impactful medical education, precise job placement, and insightful market research. M3 USA prides itself on a dynamic and innovative work environment where every team member contributes to global health advancements.  Joining M3 USA means being part of a dedicated team striving to make a significant difference in healthcare. We provide a unique opportunity for you to be at the cutting edge of healthcare innovation, shaping the future in a meaningful career. Embrace the chance to drive change with M3 USA.  Due to our continued growth, we are hiring for aÂ  Senior Project ManagerÂ  at  M3 Global Research , an M3 company.   About the Business Unit:Â Â    M3 Global Research, part of M3 Inc., provides the most comprehensive and highest quality marke",
+      "postedAt": "2026-11-30T01:00:52+00:00",
+      "score": 9,
+      "reasons": [
+        "skill: git",
+        "location: Remote",
+        "posted this week"
+      ]
+    },
+    {
+      "id": "arbeitnow-rd-intern-humanoid-robotics-physical-ai-stuttgart-422029",
+      "source": "Arbeitnow",
+      "title": "R&D Intern – Humanoid Robotics & Physical AI",
+      "company": "Sereact GmbH",
+      "location": "Stuttgart Schockenriedstr. 17",
+      "url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/rd-intern-humanoid-robotics-physical-ai-stuttgart-422029",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/rd-intern-humanoid-robotics-physical-ai-stuttgart-422029",
+      "tags": [
+        "Software"
+      ],
+      "description": "  R&amp;D Intern – Humanoid Robotics &amp; Physical AI (m/f/d)    Who We Are   We build the intelligence that lets robots sense, reason, and act in the real world—moving beyond the lab and into everyday industrial settings like warehouses and factories. Our technology closes the automation gaps that traditional systems can’t solve. We are on a mission to redefine how physical work gets done, and we’re looking for curious, bold thinkers to help shape the future of robotics with us.   Overview   We are seeking a highly motivated R&amp;D Intern to contribute to the development of intelligent humanoid robotic systems. You will work at the intersection of robot control, machine learning, and embodied AI, focusing on training, optimizing, and deploying learning-based policies on real-world humanoid robots.  This role offers hands-on experience across the entire robotics development pipeline—from teleoperation and data collection to policy training, real-time inference, and autonomous execution on physical robots.   Your Responsibilities     Develop and improve control frameworks for humanoid robots, including whole-body control, bimanual manipulation, and dexterous manipulation.    Train",
+      "postedAt": 1796139616,
+      "score": 9,
+      "reasons": [
+        "title: react",
+        "skill: react"
+      ]
+    },
+    {
+      "id": "arbeitnow-python-software-engineer-dresden-62682",
+      "source": "Arbeitnow",
+      "title": "Python Software Engineer (m/w/d)",
+      "company": "Smart Systems Hub GmbH",
+      "location": "Dresden",
+      "url": "https://www.arbeitnow.com/jobs/companies/smart-systems-hub-gmbh/python-software-engineer-dresden-62682",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/smart-systems-hub-gmbh/python-software-engineer-dresden-62682",
+      "tags": [
+        "Data Scientist"
+      ],
+      "description": "  Aus Daten werden Lösungen. Aus Ideen werden Prototypen.  \n Du möchtest nicht nur bestehende Software weiterentwickeln, sondern aus realen industriellen Herausforderungen neue technische Lösungen entstehen lassen? Du verbindest sehr gute Python- und Backend-Kenntnisse mit Erfahrung in Data Engineering, Data Science und künstlicher Intelligenz?  \n Dann entwickle mit uns datenbasierte Anwendungen, Prototypen und Demonstratoren – gemeinsam mit Industrieunternehmen, Technologiepartnern, Start-ups und Forschungseinrichtungen.  \n  Über den Smart Systems Hub  \n Der Smart Systems Hub in Dresden ist ein Innovationszentrum für die digitale und vernetzte Industrie. Wir bringen unterschiedliche technologische und fachliche Kompetenzen zusammen, um aus Ideen praktisch erprobbare Lösungen zu entwickeln.  \n In Co-Innovationsprojekten, Design Sprints, Hackathons und Rapid-Prototyping-Formaten arbeiten wir an konkreten Herausforderungen aus Produktion und Industrie. Dabei verbinden wir Softwareentwicklung, Daten, künstliche Intelligenz, Sensorik, Hardware und Cloud-Technologien zu funktionierenden Gesamtlösungen. \n Aufgaben \n  Deine Rolle  \n Als Python Software Engineer entwickelst du die technisc",
+      "postedAt": 1796137245,
       "score": 9,
       "reasons": [
         "title: software engineer",
@@ -591,22 +813,60 @@
       ]
     },
     {
-      "id": "arbeitnow-ai-commerce-front-end-engineer-breda-303218",
+      "id": "arbeitnow-customer-support-gpu-infrastructure-zurich-187256",
       "source": "Arbeitnow",
-      "title": "AI Commerce Front-end Engineer",
-      "company": "Handpicked",
-      "location": "Breda, Noord-Brabant, Nederland",
-      "url": "https://www.arbeitnow.nl/jobs/companies/handpicked/ai-commerce-front-end-engineer-breda-303218",
-      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/handpicked/ai-commerce-front-end-engineer-breda-303218",
+      "title": "Customer Support, GPU Infrastructure",
+      "company": "Lyceum",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/lyceum/customer-support-gpu-infrastructure-zurich-187256",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/lyceum/customer-support-gpu-infrastructure-zurich-187256",
       "tags": [
-        "Bluebird Day"
+        "Engineering"
       ],
-      "description": "   De voorkant van digital commerce verandert. Jij ook.     Bij Bluebird Day helpen we ambitieuze merken groeien. Niet alleen commercieel, maar op een manier die ook goed is voor mensen en de wereld om ons heen. We zijn B Corp gecertificeerd en nemen die verantwoordelijkheid serieus. Onze klanten, van Nespresso en Brabantia tot Vink Kunststoffen en Fortune Coffee, vertrouwen erop dat wij hun digital commerce verder brengen.       De voorkant van die platformen is het meest zichtbare bewijs van kwaliteit. En die voorkant wordt steeds meer ontworpen, gegenereerd en aangestuurd met AI. Wij zoeken iemand die dat niet bijhoudt, maar voorop loopt. Je bouwt niet alleen - je regisseert AI-tools, denkt mee met klanten en bewaakt de kwaliteit van wat er uiteindelijk staat.&nbsp;      Onze missie is helder: we creëren groei voor onze klanten, onze collega's en de wereld om ons heen. Als AI Commerce Front-end Engineer draag je hier direct aan bij.       Wat je doet     Je werkt aan de frontend van e-commerce platformen voor D2C- en B2B-merken. Maar je vertrekpunt is niet de sprint backlog, het is de vraag: “Wat heeft dit merk nodig en hoe kunnen we dit op een slimme manier realiseren?”&nbsp;  ",
-      "postedAt": 1796031096,
+      "description": "  Level:  Mid ·  Location:  Zürich or Berlin   Your mission   You will be the first technical point of contact for customers running on Lyceum's GPU infrastructure. When a machine goes down or a workload misbehaves, you find out why, fix what you can, coordinate the rest with our engineers and data-centre partners, and keep the customer informed until it is solved.   Your focus    Customer support:  Answer technical questions and incidents from GPU and VM customers, mainly via chat, during European business hours.   Troubleshooting:  Investigate issues using logs, SSH and monitoring, and identify root causes.   Coordination:  Escalate to engineering or data-centre staff when needed and own the communication with the customer.   Monitoring:  Keep an eye on fleet health and react to alerts before customers notice.   Runbooks:  Document recurring issues and turn them into runbooks and improvements.   Your KPIs     First response time and time to resolution    Share of tickets solved without engineering escalation    Customer satisfaction with support    Automations and runbooks created for recurring issues     Your profile   We consider candidates from diverse backgrounds, with a deep",
+      "postedAt": 1796139617,
       "score": 9,
       "reasons": [
-        "title: frontend",
-        "skill: git"
+        "title: react",
+        "skill: react"
+      ]
+    },
+    {
+      "id": "arbeitnow-member-of-technical-staff-gpu-infrastructure-zurich-198871",
+      "source": "Arbeitnow",
+      "title": "Member of Technical Staff, GPU Infrastructure",
+      "company": "Lyceum",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/lyceum/member-of-technical-staff-gpu-infrastructure-zurich-198871",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/lyceum/member-of-technical-staff-gpu-infrastructure-zurich-198871",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "  Level:  Junior, Mid or Senior   Your mission   You will turn Lyceum's GPU hardware across several European data centres into an agile fleet customers can rely on. Machines should be provisioned, isolated and recovered automatically, so every GPU we own is in a flexible state and every new cluster goes live faster than the last one.   Your focus    Provisioning:  Extend the orchestration layer that spins up GPU machines with the right firmware, drivers, network configuration and OS image, across GPU types and data centres.   Isolation:  Design and enforce tenant separation at network, storage and compute level, including clean wipes between customers.   Uptime:  Build health checks, failure detection and automatic remediation, so a failing node is replaced before a customer notices.   Kubernetes and automation:  Run and extend our Kubernetes clusters and turn every manual step into tooling.   Cluster bring-up:  Support new clusters from racked hardware to production, together with vendors and data-centre partners.   Your KPIs     Time from customer request to a usable machine    Fleet availability and share of GPUs in an available state    Time to detect and recover from node fail",
+      "postedAt": 1796139617,
+      "score": 9,
+      "reasons": [
+        "title: node",
+        "skill: node"
+      ]
+    },
+    {
+      "id": "remoteok-1138373",
+      "source": "RemoteOK",
+      "title": "Software Engineer in Test",
+      "company": "Veeva Systems",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-in-test-veeva-systems-1138373",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-software-engineer-in-test-veeva-systems-1138373",
+      "tags": [
+        "product"
+      ],
+      "description": " Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead. \n Â  \n At the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Success, and Speed. We're not just any public company â we made history in 2021 by becoming a  public benefit corporation  (PBC), legally bound to balancing the interests of customers, employees, society, and investors. \n Â  \n As a  Work Anywhere  company, we support your flexibility to work from home or in the office, so you can thrive in your ideal environment. \n Â  \n Join us in  transforming the life sciences industry , committed to making a positive impact on its customers, employees, and communities.   The Role  \n Â  \n We are hiring Software Engineers in Test across multiple experience levels to join our rapidly growing SaaS platform product in the Life Sciences industry encompassing the fields of pharmaceuticals, biotechnology, and medical devices. \n Â  \n As part of our Quality Assurance and Re",
+      "postedAt": "2026-11-30T22:40:40+00:00",
+      "score": 8,
+      "reasons": [
+        "title: software engineer",
+        "posted this week"
       ]
     },
     {

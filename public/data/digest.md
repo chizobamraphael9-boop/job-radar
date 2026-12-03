@@ -1,42 +1,42 @@
-# Job Radar digest (2026-12-01)
+# Job Radar digest (2026-12-03)
 
-1. **Senior Software Developer** — Loopio Inc. (30)
-   https://remoteOK.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202
-2. **Full-Stack Developer** — Fluence International, Inc. (29)
+1. **Full-Stack Developer** — Fluence International, Inc. (27)
    https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165
-3. **Tech Lead Full-Stack Rails Engineer** — Mitre Media (27)
+2. **Tech Lead Full-Stack Rails Engineer** — Mitre Media (27)
    https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746
-4. **Senior React Full-stack Developer** — Lemon.io (27)
+3. **Senior React Full-stack Developer** — Lemon.io (27)
    https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091136
-5. **Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate  - Brazil/Remote** — Truelogic Software (25)
+4. **Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate  - Brazil/Remote** — Truelogic Software (25)
    https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238
-6. **Senior Software Engineer - Node - Search Inference - Platform** — Elastic (19)
-   https://www.arbeitnow.co.uk/jobs/companies/elastic/senior-software-engineer-node-search-inference-platform-301591
-7. **Produktspezialist:in (German-speaking)** — Creative Force  (19)
+5. **Software Engineer - Robot Platform & Fleet** — Flink (19)
+   https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-robot-platform-fleet-zurich-180754
+6. **Produktspezialist:in (German-speaking)** — Creative Force  (19)
    https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212
-8. **Remote Office Assistant** — Coalition Technologies  (19)
+7. **Remote Office Assistant** — Coalition Technologies  (19)
    https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495
-9. **Full Stack Software Engineer - AI Finance Agent** — Bjak (16)
-   https://www.arbeitnow.nl/jobs/companies/bjak/full-stack-software-engineer-ai-finance-agent-netherlands-204196
-10. **Softwareentwickler (m/w/d)** — DM Tree Technologies GmbH (15)
-   https://www.arbeitnow.com/jobs/companies/dm-tree-technologies-gmbh/softwareentwickler-giessen-478295
-11. **Software Engineer Internship (2027 Start)** — Optiverus (15)
-   https://www.arbeitnow.co.uk/jobs/companies/optiverus/software-engineer-internship-2027-start-london-161208
-12. **Senior .NET Developer** — SwissPeak Partners GmbH (15)
-   https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-net-developer-luzern-55760
-13. **Senior Full-Stack Engineer (React/Next.js) - Media Production** — Truelogic Software (14)
+8. **Software Engineer (Java/Angular/Kubernetes)** — PrivaSphere AG (18)
+   https://www.arbeitnow.ch/jobs/companies/privasphere-ag/software-engineer-java-angular-kubernetes-zurich-152210
+9. **Software Engineer - Robot Control** — Flink (15)
+   https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-robot-control-zurich-43639
+10. **Senior Java & Algorithms Software Engineer** — Searoutes (13)
+   https://www.arbeitnow.fr/jobs/companies/searoutes/remote-senior-java-algorithms-software-engineer-france-369165
+11. **Senior Full-Stack Engineer (React/Next.js) - Media Production** — Truelogic Software (12)
    https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-next-js-media-production-truelogic-software-1138333
-14. **Senior Full-stack Engineer (Python/React) - Advertising** — Truelogic Software (14)
-   https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-python-react-advertising-truelogic-software-1138332
-15. **Sr Dynamics 365 App Developer (remote)** — Protective Life (13)
-   https://remoteOK.com/remote-jobs/remote-sr-dynamics-365-app-developer-remote-protective-life-1138182
-16. **Payload Flight Software Engineer** — Constellrgmbh (13)
-   https://www.arbeitnow.com/jobs/companies/constellrgmbh/payload-flight-software-engineer-72157
-17. **Software Engineer - Frontend** — Endra (12)
-   https://www.arbeitnow.ch/jobs/companies/endra/software-engineer-frontend-zurich-349494
-18. **Principal Software Engineer** — Bjak (12)
-   https://www.arbeitnow.nl/jobs/companies/bjak/principal-software-engineer-netherlands-103999
-19. **Lead Software Engineer** — Bjak (12)
-   https://www.arbeitnow.nl/jobs/companies/bjak/lead-software-engineer-netherlands-488823
-20. **Staff Software Engineer** — Bjak (12)
-   https://www.arbeitnow.nl/jobs/companies/bjak/staff-software-engineer-netherlands-236358
+12. **Senior Software Engineer, Cloud Networking** — Vultr (10)
+   https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239
+13. **Software Engineer - Backend** — Sardine (10)
+   https://remoteOK.com/remote-jobs/remote-software-engineer-backend-sardine-1138211
+14. **Director of Business Development, EMEA Defense & Intelligence** — planetlabs (10)
+   https://www.arbeitnow.com/jobs/companies/planetlabs/remote-director-of-business-development-emea-defense-intelligence-158742
+15. **Security Research Engineer** — Artemis (10)
+   https://www.arbeitnow.com/jobs/companies/artemis/remote-security-research-engineer-17910
+16. **Sr Software Engineer** — beyondtrust (10)
+   https://www.arbeitnow.co.uk/jobs/companies/beyondtrust/sr-software-engineer-381336
+17. **Software Engineer - Robot Testing** — Flink (10)
+   https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-robot-testing-zurich-378439
+18. **Regional Marketing Communications Manager â GCC** — Pulse iD (9)
+   https://remoteOK.com/remote-jobs/remote-regional-marketing-communications-manager-gcc-pulse-id-1138439
+19. **Cyber Support Analyst** — Spirit Omega Inc. (9)
+   https://remoteOK.com/remote-jobs/remote-cyber-support-analyst-spirit-omega-inc-1138429
+20. **Senior Associate People Team** — Coefficient Giving (9)
+   https://remoteOK.com/remote-jobs/remote-senior-associate-people-team-coefficient-giving-1138428

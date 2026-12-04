@@ -1,8 +1,8 @@
 {
-  "scannedAt": "2026-12-03T04:37:23.171Z",
+  "scannedAt": "2026-12-04T05:44:02.491Z",
   "profileHeadline": "Software developer open to remote and Kenya-based roles",
   "sourceErrors": [],
-  "count": 26,
+  "count": 31,
   "jobs": [
     {
       "id": "remotive-2091165",
@@ -101,6 +101,77 @@
       ]
     },
     {
+      "id": "remotive-2091137",
+      "source": "Remotive",
+      "title": "Senior Data Engineer",
+      "company": "Lemon.io",
+      "location": "LATAM, Europe, USA, Canada, APAC",
+      "url": "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137",
+      "applyUrl": "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137",
+      "tags": [
+        ".Net",
+        "android",
+        "apache",
+        "AWS",
+        "azure",
+        "C",
+        "C#",
+        "C++",
+        "data science",
+        "fullstack",
+        "golang",
+        "ios",
+        "java",
+        "javascript",
+        "magento",
+        "node.js",
+        "php",
+        "python",
+        "react",
+        "ruby/rails",
+        "scala",
+        "shopify",
+        "sql",
+        "swift",
+        "UI/UX",
+        "wordpress",
+        "blockchain",
+        "AI/ML",
+        "automation",
+        "project management",
+        "react native",
+        "rust",
+        "unity",
+        "electron",
+        "spring",
+        "data analysis",
+        "laravel",
+        "Ethereum",
+        "graphic design",
+        "Typescript ",
+        "angular ",
+        "GCP",
+        "firebase",
+        "Snowflake",
+        "Site Reliability",
+        "Symfony",
+        "next.js",
+        "infrastructure",
+        "flutter"
+      ],
+      "description": "  Lemon.io  helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. \n   \n New roles for Senior React Full-stack Engineers come in all the time, and several are open right now. \n     \n  Two ways to work with clients  \n \n  Contract:  most roles are contract-based. You join the client’s team and work as part of it. \n  Direct hire:  some clients hire engineers full-time, and we support you through the process. \n \n   \n Because companies trust our vetting, applying through  Lemon.io  is often a shortcut. You get to the client faster than going through their full hiring process on your own. \n     \n  What you get  \n \n Competitive rate, based on your seniority and skills \n We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences. \n Flexible schedule. Work async or with a small overlap with the team’s hours. \n No micromanagement, no screen trackers \n Direct work with clients, most of them with technical backgrounds \n Ongoing support from your application throu",
+      "postedAt": "2026-11-11T18:39:59",
+      "score": 27,
+      "reasons": [
+        "title: react",
+        "title: javascript",
+        "title: node",
+        "skill: javascript",
+        "skill: react",
+        "skill: node"
+      ]
+    },
+    {
       "id": "remotive-2091136",
       "source": "Remotive",
       "title": "Senior React Full-stack Developer",
@@ -169,25 +240,46 @@
       ]
     },
     {
-      "id": "remoteok-1138238",
+      "id": "remoteok-1138442",
       "source": "RemoteOK",
-      "title": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate  - Brazil/Remote",
-      "company": "Truelogic Software",
-      "location": "Latin America",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
+      "title": "Senior Full Stack Software Engineer â Java & GCP",
+      "company": "Ontrac Solutions",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-java-gcp-ontrac-solutions-1138442",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-java-gcp-ontrac-solutions-1138442",
       "tags": [
-        "exec"
+        "programming"
       ],
-      "description": "  About Truelogic   At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals.  Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference.  By applying for this position, youâre taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future.     Our Client   This company is far more than a traditional real estate brokerage â it is a tech-powered media company reinventing how real estate is bought, sold, and experienced, combining elite sales talent, cutting-edge technology, and world-class content creation to build a comp",
-      "postedAt": "2026-11-28T01:40:41+00:00",
-      "score": 25,
+      "description": "  ABOUT ONTRAC SOLUTIONS    Ontrac Solutions is a leading technology consulting firm, specializing in cutting-edge solutions that drive business transformation. We partner with organizations to modernize their infrastructure, streamline processes, and deliver tangible results. By creating value beyond the hype, we help businesses modernize technology and build new strategies that fuel growth. Our team is committed to innovation, collaboration, and excellence, empowering our clients to succeed in an evolving digital landscape.    OVERVIEW    Ontrac is seeking a Senior Full Stack Software Engineer to join our contractor program supporting a critical public-sector customer engagement. This role is ideal for a senior engineer with deep Java experience who builds event-driven microservices and the web interfaces that sit on top of them, and who works in an AI-forward way.    You will build core platform services, the external integration layer, and the frontend that consumes them, using Claude and other agentic tools, including multi-agent orchestration, as a standard part of daily engineering practice. You will work closely with the technical lead, the mobile engineering team, and cust",
+      "postedAt": "2026-12-02T05:00:59+00:00",
+      "score": 23,
       "reasons": [
-        "title: react",
-        "title: node",
-        "skill: react",
+        "title: frontend",
+        "title: software engineer",
+        "title: full stack",
         "skill: git",
-        "skill: node",
+        "posted this week"
+      ]
+    },
+    {
+      "id": "arbeitnow-full-stack-software-engineer-produktentwicklung-kundenbetreuung-porza-42868",
+      "source": "Arbeitnow",
+      "title": "Full Stack Software Engineer – Produktentwicklung & Kundenbetreuung (m/w/d)",
+      "company": "BlitzSimple SA",
+      "location": "Berlin · Remote",
+      "url": "https://www.arbeitnow.ch/jobs/companies/blitzsimple-sa/full-stack-software-engineer-produktentwicklung-kundenbetreuung-porza-42868",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/blitzsimple-sa/full-stack-software-engineer-produktentwicklung-kundenbetreuung-porza-42868",
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "description": "  100 % · Remote (Europa) · Deutsch C1/C2 · KI-gestützte Softwareentwicklung   Entwickle Software. Verstehe unsere Kunden. Übernimm Verantwortung.  Wir sind ein kleines Schweizer Softwareunternehmen, das digitale Lösungen für Zeitungsverlage entwickelt. Unsere Produkte unterstützen Verlage bei der digitalen Veröffentlichung ihrer Inhalte – von Websites und E-Paper über mobile Apps bis hin zu Newslettern, Werbung und weiteren digitalen Angeboten.  Wir haben kurze Entscheidungswege, langjährige Kundenbeziehungen und viele Ideen für neue Produkte.  Wir suchen jemanden, der nicht einfach nur Aufgaben abarbeitet, sondern  Verantwortung für unsere Produkte und die tägliche Zusammenarbeit mit unseren Kunden übernimmt .  Du verstehst die Anliegen unserer Verlage, findest passende Lösungen und setzt diese selbstständig um. Gleichzeitig entwickelst du neue Funktionen, verbesserst bestehende Produkte und gestaltest die Weiterentwicklung unseres Unternehmens aktiv mit.  Dabei setzt du moderne KI-Entwicklungswerkzeuge wie Claude Code oder Codex ein. Für uns zählt nicht, wie viel Code du schreibst, sondern wie gut du Probleme verstehst und löst.  Deine Aufgaben   Software entwickeln und verbesse",
+      "postedAt": 1796309307,
+      "score": 19,
+      "reasons": [
+        "title: software engineer",
+        "title: full stack",
+        "skill: git",
         "location: Remote"
       ]
     },
@@ -281,24 +373,43 @@
       ]
     },
     {
-      "id": "arbeitnow-software-engineer-java-angular-kubernetes-zurich-152210",
+      "id": "arbeitnow-forward-deployed-engineer-munich-307752",
       "source": "Arbeitnow",
-      "title": "Software Engineer (Java/Angular/Kubernetes)",
-      "company": "PrivaSphere AG",
-      "location": "Zürich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/privasphere-ag/software-engineer-java-angular-kubernetes-zurich-152210",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/privasphere-ag/software-engineer-java-angular-kubernetes-zurich-152210",
+      "title": "Forward Deployed Engineer",
+      "company": "Auterion",
+      "location": "Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/auterion/forward-deployed-engineer-munich-307752",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/auterion/forward-deployed-engineer-munich-307752",
       "tags": [
-        "Software Development"
+        "Engineering"
       ],
-      "description": "  PrivaSphere  is a Swiss technology company building a secure, scalable platform for encrypted email and online applications. To support our international growth, we are looking for a technically ambitious  Full-Stack Software Engineer  who enjoys building reliable, secure, user-focused systems end to end. \n Tasks \n \n Development of the PrivaSphere Technology and Platform (Front- and Backend), in particular - Enable and execute the scaling of the current mid-sized special service to a mass-calibrated, commercial global service (“Single Page”) - Add new features and eventually new product lines \n Maintenance of a world-class automated security testing framework for quality assurance and efficient regression testing \n Documentation of the technology for a growing development organization and due-diligence/audits \n Project Management - Assist Sales in Offering new functionality to customers - Support COO in all technical matters - Advance DevOps, continuous deployment, hardening \n \n Requirements \n \n Software development skills: Java / RDBMS / JavaScript + TypeScript / Angular / CSS / Docker / Kubernetes \n Solid knowledge of Java-related frameworks and technologies (e.g. Tomcat/JSP, J",
-      "postedAt": 1796230857,
-      "score": 18,
+      "description": "&lt;p&gt;As a Forward Deployed Engineer at Auterion, you will build software that runs on real drones. You will take Auterion’s platform into a specific customer program and make it work on their hardware, for their mission, in the field.&lt;/p&gt;\n&lt;p&gt;This is a software engineering role. You will design, write, integrate and debug C++ and Python code on a Linux-based autonomy stack, working with AuterionOS, our operating system for autonomous vehicles, and Skynode, our flight and mission computer running PX4 and AuterionOS. Your work will span autonomy, computer vision, video streaming and long-range radio links, on partner platforms across aerial, maritime and ground vehicles. What sets this role apart is that your work isn’t finished when the code is merged; it’s finished when the system flies.&lt;/p&gt;\n&lt;p&gt;You will join a forward deployed team dedicated to a single customer program, which owns the outcome from first requirement to deployed system. You will work directly with partners and customers, as well as with Auterion’s core platform, hardware and flight test teams. Between trips, you will work from our Munich office, both at your desk and on the bench.&lt;/p&gt",
+      "postedAt": 1796345719,
+      "score": 15,
       "reasons": [
-        "title: javascript",
         "title: software engineer",
-        "skill: javascript",
-        "skill: css"
+        "title: node",
+        "skill: node"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-java-software-engineer-connected-products-lille-btwin-village-nord-paris-paris-392389",
+      "source": "Arbeitnow",
+      "title": "Senior Java Software Engineer - Connected Products (f/m/d)",
+      "company": "Decathlontechnology",
+      "location": "Lille - Btwin Village, Nord; Paris, Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/senior-java-software-engineer-connected-products-lille-btwin-village-nord-paris-paris-392389",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/senior-java-software-engineer-connected-products-lille-btwin-village-nord-paris-paris-392389",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "&lt;h3&gt;&lt;strong&gt;Notre domaine Sport Products recherche pour son équipe Connected Products&amp;nbsp; un·e Senior Java Developper basé·e à Lille/Paris.&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;L&#39;équipe &quot;Connected Products&quot; est au cœur de l&#39;innovation chez Decathlon. Notre mission ? Concevoir une stack technique complète, de l&#39;objet connecté au Cloud, pour offrir une expérience sportive augmentée à nos utilisateurs mondiaux. Composée d&#39;experts passionnés, notre équipe relève des défis technologiques majeurs liés à la scalabilité et à la fiabilité des données. En nous rejoignant, vous aurez un impact direct sur la manière dont des millions de sportifs interagissent avec leurs produits.&lt;/p&gt;\n&lt;h3&gt;&amp;nbsp;&lt;/h3&gt;\n&lt;h3&gt;&lt;strong&gt;TA FUTURE CONTRIBUTION&amp;nbsp;&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Dans un environnement agile et collaboratif, tu joueras un rôle de référent technique pour propulser notre plateforme Connected Products. Tes responsabilités incluent :&lt;/p&gt;\n&lt;ul data-path-to-node=&quot;8&quot;&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;8,0,0&quot;&gt;&lt;strong data-path-to-node=&quot;8,0,",
+      "postedAt": 1796324137,
+      "score": 15,
+      "reasons": [
+        "title: software engineer",
+        "title: node",
+        "skill: node"
       ]
     },
     {
@@ -322,116 +433,78 @@
       ]
     },
     {
-      "id": "arbeitnow-remote-senior-java-algorithms-software-engineer-france-369165",
-      "source": "Arbeitnow",
-      "title": "Senior Java & Algorithms Software Engineer",
-      "company": "Searoutes",
-      "location": "France · Remote",
-      "url": "https://www.arbeitnow.fr/jobs/companies/searoutes/remote-senior-java-algorithms-software-engineer-france-369165",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/searoutes/remote-senior-java-algorithms-software-engineer-france-369165",
-      "tags": [
-        "Logistics and Supply Chain",
-        "Remote"
-      ],
-      "description": " 1. Design and Develop Core Software Solutions   Design, develop and maintain high-quality, production-grade software using Java and the Spring ecosystem.  Build, maintain and evolve REST APIs used by our customers and internal systems.  Contribute to the architecture and scalability of our emissions calculation engines.  Ensure the reliability, performance, maintainability and accuracy of our core software components.   2. Develop Routing and Optimisation Capabilities   Contribute to the development and improvement of multimodal routing algorithms across ocean, road and rail transportation networks.  Work on optimisation challenges involving large transport networks and real-world operational constraints.  Collaborate with domain experts to implement and evolve CO2 calculation methodologies.  Explore algorithmic approaches to improve the accuracy and efficiency of our calculation engines.   3. Manage and Improve Data Pipelines   Develop and maintain data ingestion pipelines integrating information from multiple external sources, including vessel, port, schedule and transport network data.  Analyse, clean and structure large datasets to ensure data quality and consistency.  Identif",
-      "postedAt": 1796242813,
-      "score": 13,
-      "reasons": [
-        "title: software engineer",
-        "skill: rest api",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "remoteok-1138333",
+      "id": "remoteok-1138495",
       "source": "RemoteOK",
-      "title": "Senior Full-Stack Engineer (React/Next.js) - Media Production",
-      "company": "Truelogic Software",
-      "location": "Latin America",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-next-js-media-production-truelogic-software-1138333",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-next-js-media-production-truelogic-software-1138333",
-      "tags": [
-        "exec"
-      ],
-      "description": "  About Truelogic   At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals.  Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference.  By applying for this position, youâre taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future.     Our Client   One of the most visited news sites in the world. An independent global news organization in the  news media and news agency industry  dedicated to factual reporting. Founded in 1846, today it remains the most trusted source of fast, accurate, unbiased news.     Job Summ",
-      "postedAt": "2026-11-29T00:20:38+00:00",
-      "score": 12,
-      "reasons": [
-        "title: react",
-        "skill: react",
-        "skill: git"
-      ]
-    },
-    {
-      "id": "remoteok-1138239",
-      "source": "RemoteOK",
-      "title": "Senior Software Engineer, Cloud Networking",
-      "company": "Vultr",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239",
-      "tags": [
-        "devops"
-      ],
-      "description": " Who We Are  Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the worldâs largest privately-held cloud infrastructure company.   Vultr Cares     Excellent Medical Benefits w/ 100% company paid premiums for employee only plan + 100% company paid dental &amp; vision premiums    401(k) plan that matches 100% up to 4% with immediate vesting    Professional Development Reimbursement of $2,500 each year    11 Holidays + Paid Time Off Accrual + Rollover Plan     Commitment matters to Vultr! Increased PTO at 3 year &amp; 10 year anniversary + 1 month paid sabbatical every 5 years + Anniversary Bonus each year    $500 first year remote office setup + $400 each following year for n",
-      "postedAt": "2026-11-28T02:00:47+00:00",
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "remoteok-1138211",
-      "source": "RemoteOK",
-      "title": "Software Engineer - Backend",
-      "company": "Sardine",
-      "location": "Asia",
-      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-backend-sardine-1138211",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-software-engineer-backend-sardine-1138211",
+      "title": "Staff Software Engineer",
+      "company": "Freenome",
+      "location": "Worldwide",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-freenome-1138495",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-freenome-1138495",
       "tags": [
         "programming"
       ],
-      "description": "  Who we are:   Sardine is the leading agentic risk platform for fighting financial crime. Our integrated solution unifies data across risk teams to help organizations stop fraud in real time, prevent AI-driven attacks, and automate fraud and AML operations. Sardineâs platform is strengthened by one of the fastest-growing fraud consortiums in the market, spanning more than 6 billion profiled devices, 800 million consumers, and 3 million businesses worldwide. Leading companies including FIS, GoDaddy, Intuit, Edward Jones, ZoomInfo, and Checkout.com rely on Sardine to secure and grow trust in their products.     Our culture:     We hire talented, self-motivated individuals with extreme ownership and high growth orientation.     We value performance and not hours worked. We believe you shouldn't have to miss your family dinner, your kid's school play, friends get-together, or doctor's appointments for the sake of adhering to an arbitrary work schedule.    We're a remote-first team spread across time zones, so no office to report to - work from wherever helps you do your best work. Just a couple of things to keep in mind: pay is based on where you're located, and you'll need to keep ",
-      "postedAt": "2026-11-27T02:41:10+00:00",
-      "score": 10,
+      "description": "  About this opportunity:     \n  In this role, you will design and build reliable, maintainable, scalable architectures that drive our life-saving mission to transform cancer detection. You will join a cross-functional group of scientists and engineers, navigating complex technical challenges in a dynamic and regulated environment to deliver impactful commercial screening and diagnostic solutions. We are looking for an experienced technical leader who excels at communication, values constructive collaboration, passionate about best practices and producing quality software, and brings a mindful, transparent approach to software development. This role will have a significant impact on the continued growth of an organization dedicated to changing the entire landscape of cancer.  \n  The role reports to Senior Manager, Clinical Interfaces. This is a remote position, based out of our headquarters in Brisbane, California.Â    \n  What youâll do:  \n  As a Staff Software Engineer in the Clinical Interfaces team, you will spearhead key product initiatives aligned with broader business objectives, guiding technical strategy from initial concept through successful execution. In this role, you",
+      "postedAt": "2026-12-03T05:40:22+00:00",
+      "score": 12,
       "reasons": [
         "title: software engineer",
-        "location: Remote"
+        "location: Remote",
+        "posted this week"
       ]
     },
     {
-      "id": "arbeitnow-remote-director-of-business-development-emea-defense-intelligence-158742",
+      "id": "arbeitnow-group-digital-product-manager-corpops-people-lille-jardin-des-plantes-nord-paris-paris-326831",
       "source": "Arbeitnow",
-      "title": "Director of Business Development, EMEA Defense & Intelligence",
-      "company": "planetlabs",
-      "location": "Remote · Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/planetlabs/remote-director-of-business-development-emea-defense-intelligence-158742",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/planetlabs/remote-director-of-business-development-emea-defense-intelligence-158742",
+      "title": "Group Digital Product Manager - CorpOps People (f/m/d)",
+      "company": "Junior Data Scientist - Downstream Demand Forecast - Value Chain ...",
+      "location": "Lille - Jardin des Plantes, Nord; Paris, Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/junior-data-scientist-downstream-demand-forecast-value-chain/group-digital-product-manager-corpops-people-lille-jardin-des-plantes-nord-paris-paris-326831",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/junior-data-scientist-downstream-demand-forecast-value-chain/group-digital-product-manager-corpops-people-lille-jardin-des-plantes-nord-paris-paris-326831",
       "tags": [
-        "Business Development"
+        "Product Management"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;Welcome to Planet. We believe in using space to help life on Earth.&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a space company and data company all rolled into one.&lt;/p&gt;\n&lt;p&gt;Customers and users across the globe use Planet&#39;s data to develop new technologies, drive revenue, power research, and solve our world’s toughest obstacles.&lt;/p&gt;\n&lt;p&gt;As we control every component of hardware design, manufacturing, data processing, and software engineering, our office is a truly inspiring mix of experts from a variety of domains.&lt;/p&gt;\n&lt;p&gt;We have a people-centric approach toward culture and community and we strive to iterate in a way that puts our team members first and prepares our company for growth. Join Planet and be a part of our mission to change the way people see the world.&lt;/p&gt;\n&lt;p&gt;Pl",
-      "postedAt": 1796259324,
-      "score": 10,
+      "description": "&lt;div id=&quot;model-response-message-contentr_fb3248f2fe8f9ec2&quot; class=&quot;markdown markdown-main-panel md-content enable-luminous-fast-follows enable-updated-hr-color stronger&quot;&gt;\n&lt;h1 data-path-to-node=&quot;0&quot;&gt;Our Digital for People team is looking for a Group Product Manager&lt;/h1&gt;\n&lt;div&gt;Within &lt;strong data-path-to-node=&quot;1&quot; data-index-in-node=&quot;7&quot;&gt;Decathlon Digital&lt;/strong&gt;, the &lt;strong class=&quot;&quot; data-path-to-node=&quot;1&quot; data-index-in-node=&quot;30&quot;&gt;Digital for People&lt;/strong&gt; team designs HR solutions that empower our 100,000+ teammates worldwide, supporting our mission: to move people through the wonders of sport and make well-being accessible to all.&lt;/div&gt;\n&lt;br&gt;\n&lt;div&gt;The coming year is pivotal: accelerating our international transformation with &lt;strong data-path-to-node=&quot;2&quot; data-index-in-node=&quot;79&quot;&gt;Workday&lt;/strong&gt; (soon deployed across 25 countries in Europe and APAC), rolling out &lt;strong data-path-to-node=&quot;2&quot; data-index-in-node=&quot;162&quot;&gt;SAP RISE&lt;/strong&gt;, streamlining our ecosystem of over 280 tools, ",
+      "postedAt": 1796324137,
+      "score": 12,
       "reasons": [
-        "title: software engineer",
-        "location: Remote"
+        "title: node",
+        "skill: git",
+        "skill: node"
       ]
     },
     {
-      "id": "arbeitnow-remote-security-research-engineer-17910",
-      "source": "Arbeitnow",
-      "title": "Security Research Engineer",
-      "company": "Artemis",
-      "location": "Remote · Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/artemis/remote-security-research-engineer-17910",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/artemis/remote-security-research-engineer-17910",
+      "id": "remoteok-1138450",
+      "source": "RemoteOK",
+      "title": "Future Opportunities â Design, Engineering, Product Strategy & Delivery",
+      "company": "TXI Digital",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-future-opportunities-design-engineering-product-strategy-delivery-txi-digital-1138450",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-future-opportunities-design-engineering-product-strategy-delivery-txi-digital-1138450",
       "tags": [
-        "Engineering"
+        "programming"
       ],
-      "description": " Artemis is building the future of AI-driven defense - helping companies detect and defend themselves effectively in an era where AI is fighting AI on the cyber battlefield.  We’re backed by First Round Capital, Brightmind, and a group of the cybersecurity industry’s most prominent Operators.  Our founders,   Shachar   (ex-Palo Alto Networks, AWS, Demisto) and   Dan   (ex-Abnormal Security, Twitter) have previously built, launched, and scaled cybersecurity products loved and trusted by tens of thousands of customers, and have the customer, technology, and security know-hows to deliver this vision.  Our exceptionally strong team includes software engineers, AI researchers, security engineers, and product designers hailing from Google, Abnormal AI, Wiz, Meta, AWS, CERN, SentinelOne, and more.  We are growing our team and looking for passionate builders to join us and support our expanding customer base.   Job Overview   We're looking for a Security Research Engineer to drive detection research, threat hunting, and AI-powered security automation. You'll work at the intersection of security expertise and cutting-edge AI—researching data sources, building detections, investigating real ",
-      "postedAt": 1796236814,
+      "description": " \n   Great work starts with great people. Let's connect before the opportunity arrives.   \n  TXI is always interested in connecting with talented professionals across Design, Software Engineering, Product Strategy, and Delivery Management who share our curiosity, collaborative spirit, and passion for solving meaningful problems.  \n   Why connect with us now?   \n  At TXI, we grow intentionally. We operate as a lean, adaptable consultancy, scaling our teams thoughtfully as new client opportunities emerge. Rather than hiring ahead of demand, we typically align new positions with secured client work to ensure our consultants have meaningful projects to contribute to from the start.  Because our business moves quickly, hiring needs can emerge with little lead time. We often begin exploring potential candidates while new opportunities are taking shape, before a formal position is posted.  \n   That's where you come in.    By introducing yourself now, you give us the opportunity to get to know your experience and interests ahead of future openings, so we can reconnect when the right opportunity emerges.  This is not an active job opening or a guarantee of future employment. This posting is",
+      "postedAt": "2026-12-02T12:00:37+00:00",
+      "score": 11,
+      "reasons": [
+        "title: software engineer",
+        "skill: git",
+        "posted this week"
+      ]
+    },
+    {
+      "id": "arbeitnow-remote-staff-software-engineer-autonomy-480197",
+      "source": "Arbeitnow",
+      "title": "Staff Software Engineer, Autonomy",
+      "company": "Swarmaero",
+      "location": "Remote · Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-staff-software-engineer-autonomy-480197",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-staff-software-engineer-autonomy-480197",
+      "tags": [
+        "Legion"
+      ],
+      "description": " Swarm Aero is redefining air power, building the largest swarming UAV and the most versatile swarming aircraft network in the world. The company is moving quickly to launch the first aircraft designed specifically for swarming, as well as the Command &amp; Control software to mobilize swarms of thousands of heterogeneous autonomous assets and empower human operators to achieve superhuman results.  The team has created and exited multiple startups, negotiated defense deals worth billions of dollars, and designed and built 30+ novel aircraft, with aerospace experience from Scaled Composites, Airbus, Archer Aviation, Blue Origin, and Boom Supersonic.     About the Role   We've built an autonomy stack that already runs on real programs and real hardware, and we designed it to be platform-agnostic from the start. The next step is the one that matters most: scaling it onto our own aircraft to field the largest drone swarm in the world. We're looking for a Software Engineer, Autonomy to own that stack and lead the work.  This is a high-leverage technical role. You'll own the architectural direction for the perception, planning, and control systems running onboard every vehicle in the swa",
+      "postedAt": 1796323213,
       "score": 10,
       "reasons": [
         "title: software engineer",
@@ -439,18 +512,56 @@
       ]
     },
     {
-      "id": "arbeitnow-sr-software-engineer-381336",
+      "id": "arbeitnow-remote-forward-deployed-engineer-ii-162014",
       "source": "Arbeitnow",
-      "title": "Sr Software Engineer",
-      "company": "beyondtrust",
+      "title": "Forward Deployed Engineer II",
+      "company": "Swarmaero",
+      "location": "Remote · Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-forward-deployed-engineer-ii-162014",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-forward-deployed-engineer-ii-162014",
+      "tags": [
+        "Legion"
+      ],
+      "description": " Swarm Aero is redefining air power, building the largest swarming UAV and the most versatile swarming aircraft network in the world. The company is moving quickly to launch the first aircraft designed specifically for swarming, as well as the Command &amp; Control software to mobilize swarms of thousands of heterogeneous autonomous assets and empower human operators to achieve superhuman results.  The team has created and exited multiple startups, negotiated defense deals worth billions of dollars, and designed and built 30+ novel aircraft, with aerospace experience from Scaled Composites, Airbus, Archer Aviation, Blue Origin, and Boom Supersonic.     About the Role   Most software engineers never see their code tested against reality. At Swarm Aero, that's the baseline.  We are looking for a Forward Deployed Software Engineer to embed directly with U.S. government and military customers and own the technical success of our C2 systems in the field. You will be the person who makes our software work -- not in a lab, not in a staging environment, but in real operational contexts across domestic and international deployments. Austere locations, high-stakes timelines, and complex dist",
+      "postedAt": 1796323213,
+      "score": 10,
+      "reasons": [
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-remote-software-engineer-autonomy-436420",
+      "source": "Arbeitnow",
+      "title": "Software Engineer, Autonomy",
+      "company": "Swarmaero",
+      "location": "Remote · Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-software-engineer-autonomy-436420",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-software-engineer-autonomy-436420",
+      "tags": [
+        "Legion"
+      ],
+      "description": " Swarm Aero is redefining air power, building the largest swarming UAV and the most versatile swarming aircraft network in the world. The company is moving quickly to launch the first aircraft designed specifically for swarming, as well as the Command &amp; Control software to mobilize swarms of thousands of heterogeneous autonomous assets and empower human operators to achieve superhuman results.  The team has created and exited multiple startups, negotiated defense deals worth billions of dollars, and designed and built 30+ novel aircraft, with aerospace experience from Scaled Composites, Airbus, Archer Aviation, Blue Origin, and Boom Supersonic.     About the Role   We've built an autonomy stack that already runs on real programs and real hardware, and we designed it to be platform-agnostic from the start. The next step is the one that matters most: scaling it onto our own aircraft to field the largest drone swarm in the world. We're looking for a Software Engineer, Autonomy to own that stack and lead the work.  This is a high-leverage technical role. You'll own the architectural direction for the perception, planning, and control systems running onboard every vehicle in the swa",
+      "postedAt": 1796323213,
+      "score": 10,
+      "reasons": [
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-software-engineering-manager-search-relevance-elasticsearch-476935",
+      "source": "Arbeitnow",
+      "title": "Software Engineering Manager - Search Relevance - Elasticsearch",
+      "company": "Elastic",
       "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/beyondtrust/sr-software-engineer-381336",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/beyondtrust/sr-software-engineer-381336",
+      "url": "https://www.arbeitnow.ch/jobs/companies/elastic/software-engineering-manager-search-relevance-elasticsearch-476935",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/elastic/software-engineering-manager-search-relevance-elasticsearch-476935",
       "tags": [
-        "Engineering"
+        "Platform - Elasticsearch"
       ],
-      "description": "&lt;p&gt;BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio.&lt;/p&gt;\n&lt;p&gt;Our culture of flexibility, trust, and continual learning means you will be recognized for your growth, and for the impact you make on our success. You will be surrounded by people who challenge, support, and inspire you to be the best version of yourself.&lt;/p&gt;\n&lt;p&gt;&lt;u&gt;The Role&lt;/u&gt;&lt;/p&gt;\n&lt;p&gt;As a Senior Software Development Engineer, you will play a pivotal role in developing our Endpoint Privilege Management Solution for Windows. You will be part of a dynamic team responsible for designing, developing, delivering, and maintaining the solution using cutting-edge technologies. This is an exceptional opportunity for you to assume a leadership position in a rapidly evolving and leading-edge domain.&lt;/p&gt;\n&lt;p&gt;&lt;u&gt;What You’ll Do&lt;/u&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Design, build, and maintain a highly performant and resilient customer-facing client solution&lt;/li&gt;\n&lt;li&gt;Contribute to the design of systems and provide technical leadership for projec",
-      "postedAt": 1796248522,
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.&lt;/p&gt;&lt;/div&gt;&lt;h3&gt;&lt;strong&gt;What is The Role&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;The Elasticsearch Search Relevance team builds the retrieval core of Elasticsearch: lexical, vector and hybrid search, and the relevance features on top of them. Our current priorities are making ES|QL the primary query interface for search, making vector search cheaper at scale (quantization, disk-resident indexes, automatic tuning), improving hybrid retrieval beyond today&#39;s fusion methods, and making relevance",
+      "postedAt": 1796302529,
       "score": 10,
       "reasons": [
         "title: software engineer",
@@ -474,6 +585,33 @@
       "reasons": [
         "title: software engineer",
         "location: Remote"
+      ]
+    },
+    {
+      "id": "remoteok-1138477",
+      "source": "RemoteOK",
+      "title": "Freelance AV QC Technician",
+      "company": "Wordbank",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-freelance-av-qc-technician-wordbank-1138477",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-freelance-av-qc-technician-wordbank-1138477",
+      "tags": [
+        "sys admin",
+        "technical",
+        "marketing",
+        "design",
+        "video",
+        "finance",
+        "ops",
+        "digital nomad"
+      ],
+      "description": "  THE ROLE    We are seeking skilled, English-speaking Freelance AV Quality Control Technicians for upcoming projects with one of the worldâs largest streaming platforms. Operating at the level of a Master AV QC Technician, you will ensure promotional marketing creative â including trailers, teasers, TV spots, and social cutdowns (each up to ~3 minutes in duration), as well as finishing/localization-source files â meets strict client delivery specs and studio quality standards.      Youâll      Execute multi-pass watch-downs (including frame-by-frame reviews in 4K) and discrete 5.1 and stereo listen-downs of AV assets and finishing files.      Review and refine automated compliance reports.      Inspect After Effects graphic collects and associated finishing files.      Log and document all technical and creative issues clearly for the finishing team. Your focus is strictly on identification and reporting â you will not be responsible for fixing the files.      This is a project-based freelance opportunity with a variable workload depending on release schedules and volume.        LOCATION    We seek techs based in one of these time zones or countries.     Time Zones      ",
+      "postedAt": "2026-12-03T00:00:07+00:00",
+      "score": 9,
+      "reasons": [
+        "skill: git",
+        "location: Remote",
+        "posted this week"
       ]
     },
     {
@@ -562,45 +700,56 @@
       ]
     },
     {
-      "id": "remoteok-1138383",
-      "source": "RemoteOK",
-      "title": "Market Specialist",
-      "company": "Quinto",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-market-specialist-quinto-1138383",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-market-specialist-quinto-1138383",
+      "id": "arbeitnow-software-engineering-consultant-2026-27-graduate-berlin-280120",
+      "source": "Arbeitnow",
+      "title": "Software Engineering Consultant (2026/27 Graduate)",
+      "company": "Netlight",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/netlight/software-engineering-consultant-2026-27-graduate-berlin-280120",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/netlight/software-engineering-consultant-2026-27-graduate-berlin-280120",
       "tags": [
-        "other",
-        "analyst",
-        "crypto",
-        "finance",
-        "remote",
-        "remote work",
-        "part time",
-        "education"
+        "Berlin"
       ],
-      "description": "   To apply for this position, please complete our online application form:     https://quintoltd.com/work/11      Quinto Capital is an international company focused on digital assets, financial markets, market research, and data-driven trading solutions. We are building a team of motivated specialists interested in understanding market behavior, identifying emerging trends, and developing practical expertise in a dynamic financial environment.  We are looking for a  Market Specialist  to support our market research and day-to-day analytical operations. This position is suitable for candidates at the beginning of their professional journey who are eager to learn, work with real market data, and develop their understanding of digital asset markets.     About the Role   This is an entry-level position combining market monitoring, basic research, and operational support.  You will work alongside experienced market specialists, gradually developing the skills needed to understand market movements, interpret relevant data, and support informed decision-making.  Your work will involve observing digital asset markets, following price movements and liquidity, reviewing market developments,",
-      "postedAt": "2026-12-01T10:49:40+00:00",
+      "description": "  What does it mean to be a Consultant at Netlight?  \n  Join the Netlight Berlin team as a consultant and be a part of shaping the software products and technical solutions of today and tomorrow alongside your colleagues and clients. Our focus is not just on the digital product, but also on the team and the business impact. You'll have the ownership to carve your own career path, choosing from a range of clients and roles based on your personal experience, strengths, interests, and market demand. Our projects encompass a wide technical spectrum, including   fullstack development, backend, data engineering, cloud solutions, architecture, web development, DevOps, and more.   Instead of predefined roles, we tailor positions to fit individuals.   \n &nbsp; \n  At Netlight, you define your career path, clients you engage with, your role (based on your strengths, interests, and experience), and your connections with mentors, coaches, EDGE networks, and social circles. The possibilities are endless. Come build the future with us at Netlight.    Who you are  \n  Soon-to-be/recent Graduate  (2026/27) with a relevant&nbsp; Master’s Degree  in Computer Science, IT, Business Informatics or simila",
+      "postedAt": 1796354834,
       "score": 9,
       "reasons": [
-        "skill: git",
-        "location: Remote",
-        "posted this week"
+        "title: software engineer",
+        "skill: git"
       ]
     },
     {
-      "id": "arbeitnow-senior-data-analyst-hatfield-248060",
+      "id": "arbeitnow-technical-programme-manager-paris-119381",
       "source": "Arbeitnow",
-      "title": "Senior Data Analyst",
-      "company": "ocadogroup",
-      "location": "Hatfield",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ocadogroup/senior-data-analyst-hatfield-248060",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/ocadogroup/senior-data-analyst-hatfield-248060",
+      "title": "Technical Programme Manager",
+      "company": "Kraken",
+      "location": "Paris, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/kraken/technical-programme-manager-paris-119381",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/kraken/technical-programme-manager-paris-119381",
       "tags": [
-        "Partner Success Analytics"
+        "Tech Development"
       ],
-      "description": "&lt;p&gt;&lt;/p&gt;\n&lt;p data-path-to-node=&quot;0&quot;&gt;&lt;strong data-path-to-node=&quot;0&quot; data-index-in-node=&quot;0&quot;&gt;Senior Data Analyst - Ecommerce and Marketing | Partner Success Analytics | Hybrid Working | Hatfield&lt;/strong&gt;&lt;/p&gt;\n&lt;p data-path-to-node=&quot;1&quot;&gt;&lt;strong data-path-to-node=&quot;1&quot; data-index-in-node=&quot;0&quot;&gt;Introduction:&lt;/strong&gt;&lt;/p&gt;\n&lt;p data-path-to-node=&quot;1&quot;&gt;We are Ocado Group, and we&#39;re bringing world-class automation to online grocery. Our Ocado Smart Platform (OSP) combines cutting-edge robotics, AI, and IoT within our advanced CFCs (Customer Fulfilment Centres). We&#39;ve mastered the single pick, transforming online delivery for our global partners. Join us and be part of a team pushing the boundaries of retail technology.&lt;/p&gt;\n&lt;p id=&quot;p-rc_fb5477368e1ebf90-19&quot; data-path-to-node=&quot;2&quot;&gt;&lt;span data-path-to-node=&quot;2,0&quot;&gt;&lt;strong data-path-to-node=&quot;2,0&quot; data-index-in-node=&quot;0&quot;&gt;About the Role: &lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p data-path-to-node=&quot;2&quot;&gt;&lt;span data-path-to-node=&quot;2,0&q",
-      "postedAt": 1796259324,
+      "description": " Help us use technology to make a big green dent in the universe!    Kraken   powers some of the most innovative global developments in energy.  We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable generation, building a more intelligent grid, and empowering utilities to deliver an exceptional customer experience, our operating system is transforming the industry worldwide.  It’s an incredibly exciting time to work in energy. Join us on our mission to improve the lives of ONE BILLION humans within the decade and shape a cleaner, better future for everyone.  As a Technical Programme Manager (TPM), you are the strategic and operational linchpin for our regional Client Engineering (CE) teams. You will drive the delivery of technology programs to meet the transformational needs of all clients in the region, stringing communications between Product Engineering and Delivery teams. Operating at the intersection of various disciplines, you will facilitate your CE team(s) to build required functionalities with efficient, aligned priorities despite limited resources and scope.  We are actively shifting from a reactive, reque",
+      "postedAt": 1796355780,
+      "score": 9,
+      "reasons": [
+        "title: react",
+        "skill: react"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-kafka-java-engineer-connected-products-lille-btwin-village-nord-paris-paris-238746",
+      "source": "Arbeitnow",
+      "title": "Senior Kafka/Java Engineer - Connected Products (f/m/d)",
+      "company": "Decathlontechnology",
+      "location": "Lille - Btwin Village, Nord; Paris, Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/senior-kafka-java-engineer-connected-products-lille-btwin-village-nord-paris-paris-238746",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/senior-kafka-java-engineer-connected-products-lille-btwin-village-nord-paris-paris-238746",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "&lt;h3&gt;&amp;nbsp;&lt;/h3&gt;\n&lt;h3&gt;&amp;nbsp;&lt;/h3&gt;\n&lt;h3&gt;&lt;strong&gt;Notre domaine Sport Products recherche pour son équipe Connected Products&amp;nbsp; un·e Senior Kafka/Java Developper basé·e à Lille/Paris.&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;L&#39;équipe &quot;Connected Products&quot; est au cœur de l&#39;innovation chez Decathlon. Notre mission ? Concevoir une stack technique complète, de l&#39;objet connecté au Cloud, pour offrir une expérience sportive augmentée à nos utilisateurs mondiaux. Composée d&#39;experts passionnés, notre équipe relève des défis technologiques majeurs liés à la scalabilité et à la fiabilité des données. En nous rejoignant, vous aurez un impact direct sur la manière dont des millions de sportifs interagissent avec leurs produits.&lt;/p&gt;\n&lt;h3&gt;&amp;nbsp;&lt;/h3&gt;\n&lt;h3&gt;&lt;strong&gt;TA FUTURE CONTRIBUTION&amp;nbsp;&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Dans un environnement agile et collaboratif, tu joueras un rôle de référent technique pour propulser notre plateforme Connected Products. Tes responsabilités incluent :&lt;/p&gt;\n&lt;ul data-path-to-node=&quot;8&quot;&gt;\n&lt;li&gt;\n&lt;p data-pat",
+      "postedAt": 1796324137,
       "score": 9,
       "reasons": [
         "title: node",
@@ -608,18 +757,18 @@
       ]
     },
     {
-      "id": "arbeitnow-senior-software-engineer-payments-paris-121856",
+      "id": "arbeitnow-senior-software-enigneer-java-zurich-75561",
       "source": "Arbeitnow",
-      "title": "Senior Software Engineer, Payments",
-      "company": "Lemonway",
-      "location": "Paris, Île-de-France, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/lemonway/senior-software-engineer-payments-paris-121856",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/lemonway/senior-software-engineer-payments-paris-121856",
+      "title": "Senior Software Enigneer - Java",
+      "company": "Coopers Group AG",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-software-enigneer-java-zurich-75561",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-software-enigneer-java-zurich-75561",
       "tags": [
-        "Tech"
+        "Software Development"
       ],
-      "description": "   Lemonway is a licensed payment institution at the heart of Europe’s new digital economy.        We secure payments for crowdfunding platforms, the collaborative economy, marketplaces and online retailers, with a strong commitment to fighting fraud and protecting funds.       Regulated by the ACPR and benefiting from the European passport in 29 countries, Lemonway is based in Paris and Hamburg and brings together 150 multicultural and committed    Lemonheroes   .       More than 400 marketplaces trust us. We manage 1.4 million user wallets and have raised €50 million from Breega, Speedinvest and Toscafund.       Profitable for the past four years and growing by 25% in 2025, Lemonway aims to remain one of Europe’s leading payment providers through healthy and sustainable growth.      About the role      We are looking for a Senior Software Enginee   r    for the    Payments Tribe,    a critical part of our platform powering the payment experience across all channels. You will report to the Engineering Manager of the Tribe, and work closely with 8 engineers across 2 squads (Core banking, Payments).       You will architect, design, and drive the enhancement of our platform by speci",
-      "postedAt": 1796248296,
+      "description": " ................  Für unseren Kunden in Luzern, suchen wir eine:n erfahrene:n, motivierte:n und aufgeschlossene:n  Senior Software Engineer - Java .    Deine Aufgaben:    Entwicklung, Weiterentwicklung und Wartung von Backend-Applikationen im Umfeld der Kundenbetreuung  Umsetzung komplexer fachlicher und technischer Anforderungen innerhalb eines agilen Produktteams  Erstellung qualitativ hochwertiger Softwarelösungen unter Anwendung moderner Engineering-Praktiken  Mitarbeit bei Architektur- und Designentscheidungen unter Berücksichtigung von Domain Driven Design und/oder hexagonaler Architektur  Sicherstellung einer hohen Softwarequalität durch Test Driven Development (TDD) sowie automatisierte Tests  Mitarbeit im DevOps-Umfeld mit Docker und Kubernetes entlang des gesamten Software-Lebenszyklus  Dokumentation von Architektur- und Lösungsansätzen nach ARC42  Nutzung moderner AI-basierter Coding-Assistants (z. B. GitHub Copilot) zur Steigerung von Entwicklungsqualität und Effizienz  Enge Zusammenarbeit mit Entwicklern, Product Ownern und weiteren Stakeholdern innerhalb des ART Kundenbetreuung       Dein Profil:    Mehrjährige praktische Erfahrung als Softwareentwickler im Java-Umfe",
+      "postedAt": 1796313681,
       "score": 9,
       "reasons": [
         "title: software engineer",
@@ -627,22 +776,22 @@
       ]
     },
     {
-      "id": "arbeitnow-senior-software-engineer-amsterdam-135293",
+      "id": "arbeitnow-member-of-technical-staff-zurich-434072",
       "source": "Arbeitnow",
-      "title": "Senior Software Engineer",
-      "company": "Fidamy",
-      "location": "Amsterdam",
-      "url": "https://www.arbeitnow.nl/jobs/companies/fidamy/senior-software-engineer-amsterdam-135293",
-      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/fidamy/senior-software-engineer-amsterdam-135293",
+      "title": "Member of Technical Staff (m/f/d)",
+      "company": "Sereact GmbH",
+      "location": "Zurich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/sereact-gmbh/member-of-technical-staff-zurich-434072",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/sereact-gmbh/member-of-technical-staff-zurich-434072",
       "tags": [
-        "Tech"
+        "Software"
       ],
-      "description": " About Us  Fidamy is a leading embedded insurance operator, seamlessly integrating innovative non-life insurance products into our partners’ digital and physical customer journeys. Our mission is to help partners generate new revenue streams and build lasting customer loyalty by making insurance simple, accessible, and impactful.     Our engineering team is responsible for building and maintaining the robust infrastructure that powers these embedded insurance solutions. We enable our partners to quickly and reliably integrate insurance offerings through clean, secure integrations and highly reliable production systems.     Solving complex technical challenges in a regulated, data-heavy market dominated by legacy systems is what makes our work both demanding and rewarding. By making insurance integration fast, secure, and developer-friendly, we unlock enormous market potential.     Backed by NN Ventures, Fidamy operates as a high-trust, close-knit engineering team. Our engineers take broad ownership, influence product direction, and create software designed for scale and longevity.     Why Now?  Embedded insurance is at a pivotal point: projected to grow from 1% to 16% of global ins",
-      "postedAt": 1796258429,
+      "description": "  Who We Are:   We are a rapidly growing embodied AI company revolutionizing human labor. Leveraging cutting-edge robotics and advanced artificial intelligence, we develop transformative technologies that redefine how work is done across multiple industries—empowering businesses to streamline operations, boost productivity, and unlock new possibilities.     Overview:   We are looking for a world-class robotics professionals to join our R&amp;D hub in the  Zurich area . In this role, you will be at the forefront of developing Vision-Language-Action (VLA) models that enable robots to understand and interact with the world with unprecedented generalization. You will work on the intersection of large-scale foundation models and real-world robotic execution, bridging the gap between state-of-the-art research and deployed embodied intelligence.     Your Responsibilities:    Research &amp; Development:     Design, implement, and scale VLA models and foundation architectures for robotic manipulation and navigation.     Scaling Laws &amp; Data:     Develop strategies for multi-modal data collection, synthetic data generation, and efficient fine-tuning of large-scale models.     Algorithm Op",
+      "postedAt": 1796290818,
       "score": 9,
       "reasons": [
-        "title: software engineer",
-        "skill: git"
+        "title: react",
+        "skill: react"
       ]
     },
     {
@@ -665,22 +814,22 @@
       ]
     },
     {
-      "id": "remoteok-1138373",
-      "source": "RemoteOK",
-      "title": "Software Engineer in Test",
-      "company": "Veeva Systems",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-in-test-veeva-systems-1138373",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-software-engineer-in-test-veeva-systems-1138373",
+      "id": "arbeitnow-remote-senior-technical-registry-officer-geneva-141227",
+      "source": "Arbeitnow",
+      "title": "Senior Technical Registry Officer",
+      "company": "Global Survivors Fund",
+      "location": "Remote job · Remote",
+      "url": "https://www.arbeitnow.ch/jobs/companies/global-survivors-fund/remote-senior-technical-registry-officer-geneva-141227",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/global-survivors-fund/remote-senior-technical-registry-officer-geneva-141227",
       "tags": [
-        "product"
+        "Remote"
       ],
-      "description": " Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead. \n Â  \n At the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Success, and Speed. We're not just any public company â we made history in 2021 by becoming a  public benefit corporation  (PBC), legally bound to balancing the interests of customers, employees, society, and investors. \n Â  \n As a  Work Anywhere  company, we support your flexibility to work from home or in the office, so you can thrive in your ideal environment. \n Â  \n Join us in  transforming the life sciences industry , committed to making a positive impact on its customers, employees, and communities.   The Role  \n Â  \n We are hiring Software Engineers in Test across multiple experience levels to join our rapidly growing SaaS platform product in the Life Sciences industry encompassing the fields of pharmaceuticals, biotechnology, and medical devices. \n Â  \n As part of our Quality Assurance and Re",
-      "postedAt": "2026-11-30T22:40:40+00:00",
+      "description": "  Title: &nbsp;Senior Technical Registry Officer   Type of contract:  Employment/Consultancy   Contract duration:  16-months   Work time: &nbsp;Full-time position (40 hours per week)   Reporting to:  Project Coordinator for Sudan   Technical reporting:&nbsp; Programme System Officer   Location:  Home-based position preferably Sudan, South Sudan, Kenya or Uganda with infrequent trips to Sudan and Kampala   Start date: &nbsp;As soon as possible   Application deadline:  15/12/2026  &nbsp;  &nbsp;   Background   The Global Survivors Fund (GSF) was launched in October 2019 by Dr Denis Mukwege and Nadia Murad, 2018 Nobel Peace Prize Laureates. Its mission is to enhance access to reparations for survivors of conflict-related sexual violence around the globe, thus responding to a gap long identified by survivors. GSF acts to provide interim reparative measures in situations where states or other parties are unable or unwilling to meet their responsibilities. GSF advocates for duty bearers as well as the international community to develop reparations programmes. It also&nbsp;guides states and civil society by providing expertise and technical support for designing reparations programmes. GS",
+      "postedAt": 1796301096,
       "score": 8,
       "reasons": [
-        "title: software engineer",
-        "posted this week"
+        "location: Remote",
+        "location: Kenya"
       ]
     }
   ]

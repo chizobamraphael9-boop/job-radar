@@ -1,8 +1,8 @@
 {
-  "scannedAt": "2026-12-04T05:44:02.491Z",
+  "scannedAt": "2026-12-05T14:00:44.031Z",
   "profileHeadline": "Software developer open to remote and Kenya-based roles",
   "sourceErrors": [],
-  "count": 31,
+  "count": 36,
   "jobs": [
     {
       "id": "remotive-2091165",
@@ -240,71 +240,6 @@
       ]
     },
     {
-      "id": "remoteok-1138442",
-      "source": "RemoteOK",
-      "title": "Senior Full Stack Software Engineer â Java & GCP",
-      "company": "Ontrac Solutions",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-java-gcp-ontrac-solutions-1138442",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-java-gcp-ontrac-solutions-1138442",
-      "tags": [
-        "programming"
-      ],
-      "description": "  ABOUT ONTRAC SOLUTIONS    Ontrac Solutions is a leading technology consulting firm, specializing in cutting-edge solutions that drive business transformation. We partner with organizations to modernize their infrastructure, streamline processes, and deliver tangible results. By creating value beyond the hype, we help businesses modernize technology and build new strategies that fuel growth. Our team is committed to innovation, collaboration, and excellence, empowering our clients to succeed in an evolving digital landscape.    OVERVIEW    Ontrac is seeking a Senior Full Stack Software Engineer to join our contractor program supporting a critical public-sector customer engagement. This role is ideal for a senior engineer with deep Java experience who builds event-driven microservices and the web interfaces that sit on top of them, and who works in an AI-forward way.    You will build core platform services, the external integration layer, and the frontend that consumes them, using Claude and other agentic tools, including multi-agent orchestration, as a standard part of daily engineering practice. You will work closely with the technical lead, the mobile engineering team, and cust",
-      "postedAt": "2026-12-02T05:00:59+00:00",
-      "score": 23,
-      "reasons": [
-        "title: frontend",
-        "title: software engineer",
-        "title: full stack",
-        "skill: git",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "arbeitnow-full-stack-software-engineer-produktentwicklung-kundenbetreuung-porza-42868",
-      "source": "Arbeitnow",
-      "title": "Full Stack Software Engineer – Produktentwicklung & Kundenbetreuung (m/w/d)",
-      "company": "BlitzSimple SA",
-      "location": "Berlin · Remote",
-      "url": "https://www.arbeitnow.ch/jobs/companies/blitzsimple-sa/full-stack-software-engineer-produktentwicklung-kundenbetreuung-porza-42868",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/blitzsimple-sa/full-stack-software-engineer-produktentwicklung-kundenbetreuung-porza-42868",
-      "tags": [
-        "Remote",
-        "Software Development"
-      ],
-      "description": "  100 % · Remote (Europa) · Deutsch C1/C2 · KI-gestützte Softwareentwicklung   Entwickle Software. Verstehe unsere Kunden. Übernimm Verantwortung.  Wir sind ein kleines Schweizer Softwareunternehmen, das digitale Lösungen für Zeitungsverlage entwickelt. Unsere Produkte unterstützen Verlage bei der digitalen Veröffentlichung ihrer Inhalte – von Websites und E-Paper über mobile Apps bis hin zu Newslettern, Werbung und weiteren digitalen Angeboten.  Wir haben kurze Entscheidungswege, langjährige Kundenbeziehungen und viele Ideen für neue Produkte.  Wir suchen jemanden, der nicht einfach nur Aufgaben abarbeitet, sondern  Verantwortung für unsere Produkte und die tägliche Zusammenarbeit mit unseren Kunden übernimmt .  Du verstehst die Anliegen unserer Verlage, findest passende Lösungen und setzt diese selbstständig um. Gleichzeitig entwickelst du neue Funktionen, verbesserst bestehende Produkte und gestaltest die Weiterentwicklung unseres Unternehmens aktiv mit.  Dabei setzt du moderne KI-Entwicklungswerkzeuge wie Claude Code oder Codex ein. Für uns zählt nicht, wie viel Code du schreibst, sondern wie gut du Probleme verstehst und löst.  Deine Aufgaben   Software entwickeln und verbesse",
-      "postedAt": 1796309307,
-      "score": 19,
-      "reasons": [
-        "title: software engineer",
-        "title: full stack",
-        "skill: git",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-software-engineer-robot-platform-fleet-zurich-180754",
-      "source": "Arbeitnow",
-      "title": "Software Engineer - Robot Platform & Fleet",
-      "company": "Flink",
-      "location": "Zürich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-robot-platform-fleet-zurich-180754",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-robot-platform-fleet-zurich-180754",
-      "tags": [
-        "Physical Reasoning"
-      ],
-      "description": "  Flink Robotics  is a fast-paced startup backed by world-class VCs, originating from the Computational Robotics Lab at ETH Zurich. We’re building the next generation of plug-and-play robots, powered by a novel approach to make robots autonomous. Our robots are designed to revolutionize material handling, from stacking boxes to sorting parcels and unloading goods.  We’re looking for a  Software Engineer - Robot Platform &amp; Fleet  who wants to own and expand the platform that will scale to thousands of robots.   The role.  Each of our robots runs at a remote customer site and has to be set up and report to our monitoring software. You own the whole chain: Provisioning of the fleet, cloud infrastructure management, the CI that builds our software, the release pipeline that ships it, and the monitoring that tells us when a robot needs help.   What you'll do     Provision and maintain our robot fleet from bare metal to deployed running at customer sites.    Run and manage our cloud platform (Training nodes, storage, monitoring, internal services, CI/CD).    Own the release pipeline: staged rollouts and rollback.    Build fleet observability and alerting..     What you bring     Expe",
-      "postedAt": 1796258429,
-      "score": 19,
-      "reasons": [
-        "title: software engineer",
-        "title: node",
-        "skill: node",
-        "location: Remote"
-      ]
-    },
-    {
       "id": "remotive-2091212",
       "source": "Remotive",
       "title": "Produktspezialist:in (German-speaking)",
@@ -373,63 +308,83 @@
       ]
     },
     {
-      "id": "arbeitnow-forward-deployed-engineer-munich-307752",
+      "id": "arbeitnow-senior-net-developer-luzern-53695",
       "source": "Arbeitnow",
-      "title": "Forward Deployed Engineer",
-      "company": "Auterion",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/auterion/forward-deployed-engineer-munich-307752",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/auterion/forward-deployed-engineer-munich-307752",
+      "title": "Senior .NET Developer",
+      "company": "SwissPeak Partners GmbH",
+      "location": "Luzern, Luzern, Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-net-developer-luzern-53695",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-net-developer-luzern-53695",
       "tags": [
-        "Engineering"
+        "Software Engineering"
       ],
-      "description": "&lt;p&gt;As a Forward Deployed Engineer at Auterion, you will build software that runs on real drones. You will take Auterion’s platform into a specific customer program and make it work on their hardware, for their mission, in the field.&lt;/p&gt;\n&lt;p&gt;This is a software engineering role. You will design, write, integrate and debug C++ and Python code on a Linux-based autonomy stack, working with AuterionOS, our operating system for autonomous vehicles, and Skynode, our flight and mission computer running PX4 and AuterionOS. Your work will span autonomy, computer vision, video streaming and long-range radio links, on partner platforms across aerial, maritime and ground vehicles. What sets this role apart is that your work isn’t finished when the code is merged; it’s finished when the system flies.&lt;/p&gt;\n&lt;p&gt;You will join a forward deployed team dedicated to a single customer program, which owns the outcome from first requirement to deployed system. You will work directly with partners and customers, as well as with Auterion’s core platform, hardware and flight test teams. Between trips, you will work from our Munich office, both at your desk and on the bench.&lt;/p&gt",
-      "postedAt": 1796345719,
+      "description": " Wir suchen einen erfahrenen Senior .NET Developer für ein etabliertes Schweizer IT-Dienstleistungsunternehmen im Raum Bern. Du arbeitest in einem motivierten SCRUM-Team an anspruchsvollen Kundenprojekten und übernimmst Verantwortung für Architektur, Codequalität und technische Entscheidungen.     Aufgaben       Entwicklung und Weiterentwicklung von Backend-Services und APIs auf Basis von .NET Core    Mitarbeit an Frontend-Komponenten mit Blazor oder Razor    Design und Umsetzung von Microservices- und Integrationsarchitekturen    Sicherstellung von Codequalität durch automatisierte Tests und Code Reviews    Aktive Mitgestaltung von Architekturentscheidungen im Team               Anforderungen       Mehr als 5 Jahre Erfahrung in der Softwareentwicklung mit .NET    Fundierte Kenntnisse in .NET Core, Entity Framework, Blazor und REST APIs    Erfahrung mit Microsoft Azure und Azure DevOps    Kenntnisse in Microservices und Integrationsarchitekturen    Kenntnisse in Kubernetes, Kafka, xUnit oder API Kana von Vorteil    Erfahrung mit agilen Methoden (Scrum, Kanban oder SAFe)    Sehr gute Deutschkenntnisse       Was dich erwartet       Festanstellung bei einem stabilen, finanzstarken Unt",
+      "postedAt": 1796452300,
       "score": 15,
       "reasons": [
+        "title: frontend",
         "title: software engineer",
-        "title: node",
-        "skill: node"
+        "skill: rest api"
       ]
     },
     {
-      "id": "arbeitnow-senior-java-software-engineer-connected-products-lille-btwin-village-nord-paris-paris-392389",
-      "source": "Arbeitnow",
-      "title": "Senior Java Software Engineer - Connected Products (f/m/d)",
-      "company": "Decathlontechnology",
-      "location": "Lille - Btwin Village, Nord; Paris, Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/senior-java-software-engineer-connected-products-lille-btwin-village-nord-paris-paris-392389",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/senior-java-software-engineer-connected-products-lille-btwin-village-nord-paris-paris-392389",
+      "id": "remoteok-1138556",
+      "source": "RemoteOK",
+      "title": "Software Engineer, Developer Relations",
+      "company": "Vultr",
+      "location": "Asia",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556",
       "tags": [
-        "Engineering"
+        "marketing"
       ],
-      "description": "&lt;h3&gt;&lt;strong&gt;Notre domaine Sport Products recherche pour son équipe Connected Products&amp;nbsp; un·e Senior Java Developper basé·e à Lille/Paris.&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;L&#39;équipe &quot;Connected Products&quot; est au cœur de l&#39;innovation chez Decathlon. Notre mission ? Concevoir une stack technique complète, de l&#39;objet connecté au Cloud, pour offrir une expérience sportive augmentée à nos utilisateurs mondiaux. Composée d&#39;experts passionnés, notre équipe relève des défis technologiques majeurs liés à la scalabilité et à la fiabilité des données. En nous rejoignant, vous aurez un impact direct sur la manière dont des millions de sportifs interagissent avec leurs produits.&lt;/p&gt;\n&lt;h3&gt;&amp;nbsp;&lt;/h3&gt;\n&lt;h3&gt;&lt;strong&gt;TA FUTURE CONTRIBUTION&amp;nbsp;&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Dans un environnement agile et collaboratif, tu joueras un rôle de référent technique pour propulser notre plateforme Connected Products. Tes responsabilités incluent :&lt;/p&gt;\n&lt;ul data-path-to-node=&quot;8&quot;&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;8,0,0&quot;&gt;&lt;strong data-path-to-node=&quot;8,0,",
-      "postedAt": 1796324137,
-      "score": 15,
+      "description": " Who We Are  Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the worldâs largest privately-held cloud infrastructure company.   Vultr Cares     Medical Insurance stipend paid annually     Professional Development Reimbursement     9 Company-Paid Holidays     Generous Leave Policy + 1 month paid sabbatical every 5 years + Anniversary Bonus each year    First year remote office setup + reimbursement per quarter each subsequent year for new equipment    Internet reimbursement     Fitness membership reimbursement    Company paid Wellable subscription     Join Vultr   Vultr is seeking a highly skilled and experienced Software Engineer, Developer Relations to enhance our devel",
+      "postedAt": "2026-12-04T08:00:06+00:00",
+      "score": 12,
       "reasons": [
         "title: software engineer",
-        "title: node",
-        "skill: node"
+        "location: Remote",
+        "posted this week"
       ]
     },
     {
-      "id": "arbeitnow-software-engineer-robot-control-zurich-43639",
-      "source": "Arbeitnow",
-      "title": "Software Engineer - Robot Control",
-      "company": "Flink",
-      "location": "Zürich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-robot-control-zurich-43639",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-robot-control-zurich-43639",
+      "id": "remoteok-1138545",
+      "source": "RemoteOK",
+      "title": "Member & Provider Care Specialist",
+      "company": "Oscar Health",
+      "location": "Worldwide",
+      "url": "https://remoteOK.com/remote-jobs/remote-member-provider-care-specialist-oscar-health-1138545",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-member-provider-care-specialist-oscar-health-1138545",
       "tags": [
-        "Physical Reasoning"
+        "programming"
       ],
-      "description": "  Flink Robotics  is a fast-paced startup backed by world-class VCs, originating from the Computational Robotics Lab at ETH Zurich. We’re building the next generation of plug-and-play robots, powered by a novel approach to make robots autonomous. Our robots are designed to revolutionize material handling, from stacking boxes to sorting parcels and unloading goods.  We’re looking for a  Software Engineer - Robot Control  who loves giving robots the ability to \"feel\" the world around it and interact with it smoothly.   The role.  You design and develop how our robots move and touch things. You make sure the robot reliably and safely reacts to unforeseen events in a tight environments while pushing speed. You work with the robots next to you.   What you'll do     Develop and tune our control algorithms: constraints, collision avoidance, stability.    Design contact model, so that picks are gentle on soft and stiff items alike.    Own the drivers for our robots arms and sensors.    Turn field issues into reproducible replay and harness tests, then fix them.    Review control-parameter changes our field engineers make for each site.     What you bring     Hands-on experience with MPC or",
-      "postedAt": 1796258429,
-      "score": 15,
+      "description": " Hi, we're Oscar. We're hiring a Care Specialist to join our Member &amp; Provider Escalations team. \n Oscar is the first health insurance company built around a full stack technology platform and a focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselvesâone that behaves like a doctor in the family. \n About the role \n You will solve complex issues or concerns impacting our providers and the members they serve. You will be a subject matter expert for Member and Provider Services. You will be a liaison between production teams and optimization/strategy teams. You will assist with internal questions and training support and communicate with our Members and Providers. You will contribute to the tracking and reporting of network issues and are a key contributor to our knowledge management system. You will ensure workflows are complete and up to date while also managing a queue of assigned cases. \n You will report into Member Escalations Operations Manager. \n  Work Location: This is a remote role.   You must reside in Arizona, Florida, Georgia, or Texas.   Oscar is a blended work culture where everyone, regardles",
+      "postedAt": "2026-12-04T04:20:10+00:00",
+      "score": 12,
       "reasons": [
-        "title: react",
+        "title: full stack",
+        "location: Remote",
+        "posted this week"
+      ]
+    },
+    {
+      "id": "remoteok-1138500",
+      "source": "RemoteOK",
+      "title": "Software Development Engineer 3",
+      "company": "Twilio",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-development-engineer-3-twilio-1138500",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-software-development-engineer-3-twilio-1138500",
+      "tags": [
+        "programming"
+      ],
+      "description": "   Who we areÂ   \n At Twilio, weâre shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to Â hundreds of thousands of businessesÂ  and empower millions of developers worldwide to craft personalized customer experiences. \n Our dedication to  remote-first work , and strong culture of connection and global inclusion means that no matter your location, youâre part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, weâre acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.  .  \n  Hiring and how we work  \n We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!Â  \n Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.  .        See yourself at Twilio  Join the team as Twilioâs next Sr Software Engineer L3 \n  Who we are &amp; why weâre hiring  Twilio powers real-time business communications and data",
+      "postedAt": "2026-12-03T07:00:08+00:00",
+      "score": 12,
+      "reasons": [
         "title: software engineer",
-        "skill: react"
+        "location: Remote",
+        "posted this week"
       ]
     },
     {
@@ -453,138 +408,279 @@
       ]
     },
     {
-      "id": "arbeitnow-group-digital-product-manager-corpops-people-lille-jardin-des-plantes-nord-paris-paris-326831",
+      "id": "arbeitnow-frontend-engineer-agentic-ai-munich-237317",
       "source": "Arbeitnow",
-      "title": "Group Digital Product Manager - CorpOps People (f/m/d)",
-      "company": "Junior Data Scientist - Downstream Demand Forecast - Value Chain ...",
-      "location": "Lille - Jardin des Plantes, Nord; Paris, Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/junior-data-scientist-downstream-demand-forecast-value-chain/group-digital-product-manager-corpops-people-lille-jardin-des-plantes-nord-paris-paris-326831",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/junior-data-scientist-downstream-demand-forecast-value-chain/group-digital-product-manager-corpops-people-lille-jardin-des-plantes-nord-paris-paris-326831",
+      "title": "Frontend Engineer - Agentic AI",
+      "company": "Hawk",
+      "location": "Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/hawk/frontend-engineer-agentic-ai-munich-237317",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/hawk/frontend-engineer-agentic-ai-munich-237317",
       "tags": [
-        "Product Management"
+        "Engineering & Development"
       ],
-      "description": "&lt;div id=&quot;model-response-message-contentr_fb3248f2fe8f9ec2&quot; class=&quot;markdown markdown-main-panel md-content enable-luminous-fast-follows enable-updated-hr-color stronger&quot;&gt;\n&lt;h1 data-path-to-node=&quot;0&quot;&gt;Our Digital for People team is looking for a Group Product Manager&lt;/h1&gt;\n&lt;div&gt;Within &lt;strong data-path-to-node=&quot;1&quot; data-index-in-node=&quot;7&quot;&gt;Decathlon Digital&lt;/strong&gt;, the &lt;strong class=&quot;&quot; data-path-to-node=&quot;1&quot; data-index-in-node=&quot;30&quot;&gt;Digital for People&lt;/strong&gt; team designs HR solutions that empower our 100,000+ teammates worldwide, supporting our mission: to move people through the wonders of sport and make well-being accessible to all.&lt;/div&gt;\n&lt;br&gt;\n&lt;div&gt;The coming year is pivotal: accelerating our international transformation with &lt;strong data-path-to-node=&quot;2&quot; data-index-in-node=&quot;79&quot;&gt;Workday&lt;/strong&gt; (soon deployed across 25 countries in Europe and APAC), rolling out &lt;strong data-path-to-node=&quot;2&quot; data-index-in-node=&quot;162&quot;&gt;SAP RISE&lt;/strong&gt;, streamlining our ecosystem of over 280 tools, ",
-      "postedAt": 1796324137,
-      "score": 12,
+      "description": "  About Us    Hawk is the leading provider of AI-supported anti-money laundering and fraud detection technology. Banks and payment providers globally are using Hawk’s powerful combination of traditional rules and explainable AI to improve the effectiveness of their AML compliance and fraud prevention by identifying more crime while maximizing efficiency by reducing false positives. With our solution, we are playing a vital role in the global fight against Money Laundering, Fraud, or the financing of terrorism. We offer a culture of mutual trust, support and passion – while providing individuals with opportunities to grow professionally and make a difference in the world.      Your Mission   As a Frontend Engineer at Hawk, you will build and maintain the user interface of our agentic AI Investigation Agent. This is the product where compliance analysts configure AI workflows, watch autonomous investigations run, and review, question and act on what the agent concludes.  The frontend is a modern TypeScript monorepo made of a host application and a growing set of independently deployable microfrontends. These remotes are designed to be built once and used in two places: our new shadcn",
+      "postedAt": 1796452811,
+      "score": 10,
       "reasons": [
-        "title: node",
-        "skill: git",
-        "skill: node"
+        "title: frontend",
+        "location: Remote"
       ]
     },
     {
-      "id": "remoteok-1138450",
+      "id": "arbeitnow-lead-software-engineer-london-340910",
+      "source": "Arbeitnow",
+      "title": "Lead Software Engineer",
+      "company": "Bjak",
+      "location": "United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/bjak/lead-software-engineer-london-340910",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/bjak/lead-software-engineer-london-340910",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "  About BJAK   The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.  Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.  Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.  We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few.  If you're this person, we'd love to talk to you.     The Role   BJAK builds technology products used by millions of users across Southeast Asia. As our products and systems scale, we need",
+      "postedAt": 1796474412,
+      "score": 10,
+      "reasons": [
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-staff-software-engineer-london-495917",
+      "source": "Arbeitnow",
+      "title": "Staff Software Engineer",
+      "company": "Bjak",
+      "location": "United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/bjak/staff-software-engineer-london-495917",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/bjak/staff-software-engineer-london-495917",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "  About BJAK   The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.  Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.  Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.  We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few.  If you're this person, we'd love to talk to you.     The Role   BJAK builds technology products used by millions of users across Southeast Asia. As our products and systems scale, we need",
+      "postedAt": 1796474411,
+      "score": 10,
+      "reasons": [
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-gtm-emea-london-307062",
+      "source": "Arbeitnow",
+      "title": "GTM - EMEA",
+      "company": "Forgd Ai",
+      "location": "London, UK",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/forgd-ai/gtm-emea-london-307062",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/forgd-ai/gtm-emea-london-307062",
+      "tags": [
+        "Go To Market"
+      ],
+      "description": "  Win, convert, and expand enterprise Claude programmes across the UK and Europe.    Location Type:   London-based, working remotely with regular time on client sites across EMEA.      About forgd   forgd is the consultancy partnering exclusively with Anthropic to help enterprises build AI-native businesses. We start with engineering, helping organisations move from individual developers using Claude Code to entire teams shipping together with AI-native workflows, and expand into agentic solution delivery and broader business change.  Our conviction is that engineers are uniquely positioned to lead this shift. The strongest mental model for designing, deploying, and governing AI agents in production lives in software engineering. The teams that change how their organisation builds software are the same teams equipped to bring the rest of the business into this new world.  We work to one principle: agency before agents. Client teams build the literacy, judgment, and capability to run AI themselves, and agents go to work alongside them. We embed and co-build with customer teams. Cycles are short, and delivery is iterative and accountable to clear outcome goals.      About the Role   ",
+      "postedAt": 1796463614,
+      "score": 10,
+      "reasons": [
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-data-platform-engineer-77860",
+      "source": "Arbeitnow",
+      "title": "Senior Data Platform Engineer",
+      "company": "shifttechnology",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.fr/jobs/companies/shifttechnology/senior-data-platform-engineer-77860",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/shifttechnology/senior-data-platform-engineer-77860",
+      "tags": [
+        "Technology - Software Engineering",
+        "Infrastructure",
+        "and Security"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: arial, helvetica, sans-serif;&quot;&gt;Shift delivers AI agents that transform insurers&#39; most critical work. By combining deep industry expertise and unmatched data resources, Shift provides proven results that have earned the trust of hundreds of the world&#39;s leading insurers. Our insurance-grade AI is accurate, explainable, and secure—empowering human experts to move with unmatched speed, total confidence, and a renewed focus on the people they serve.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;video poster=&quot;https://8595762.fs1.hubspotusercontent-na1.net/hubfs/8595762/2026%20Website%20Refresh/2026%20Shift%20Brand%20Video/thumbnail-violet.jpg&quot; controls=&quot;controls&quot; width=&quot;300&quot; height=&quot;150&quot;&gt;\n&amp;nbsp;&amp;nbsp;&lt;source src=&quot;https://8595762.fs1.hubspotusercontent-na1.net/hubfs/8595762/2026%20Website%20Refresh/2026%20Shift%20Brand%20Video/2026%20Shift%20Brand%20Video%20(English).mp4&quot; type=&quot;video/mp4&quot;&gt;\n&amp;nbsp;&amp;nbsp;Your browser does not support the video tag.&lt;/video&gt;&lt;/p&gt;",
+      "postedAt": 1796432121,
+      "score": 10,
+      "reasons": [
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-data-engineer-databricks-spark-283629",
+      "source": "Arbeitnow",
+      "title": "Senior Data Engineer - Databricks & Spark",
+      "company": "shifttechnology",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.fr/jobs/companies/shifttechnology/senior-data-engineer-databricks-spark-283629",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/shifttechnology/senior-data-engineer-databricks-spark-283629",
+      "tags": [
+        "Technology - Software Engineering",
+        "Infrastructure",
+        "and Security"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: arial, helvetica, sans-serif;&quot;&gt;Shift delivers AI agents that transform insurers&#39; most critical work. By combining deep industry expertise and unmatched data resources, Shift provides proven results that have earned the trust of hundreds of the world&#39;s leading insurers. Our insurance-grade AI is accurate, explainable, and secure—empowering human experts to move with unmatched speed, total confidence, and a renewed focus on the people they serve.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;video poster=&quot;https://8595762.fs1.hubspotusercontent-na1.net/hubfs/8595762/2026%20Website%20Refresh/2026%20Shift%20Brand%20Video/thumbnail-violet.jpg&quot; controls=&quot;controls&quot; width=&quot;300&quot; height=&quot;150&quot;&gt;\n&amp;nbsp;&amp;nbsp;&lt;source src=&quot;https://8595762.fs1.hubspotusercontent-na1.net/hubfs/8595762/2026%20Website%20Refresh/2026%20Shift%20Brand%20Video/2026%20Shift%20Brand%20Video%20(English).mp4&quot; type=&quot;video/mp4&quot;&gt;\n&amp;nbsp;&amp;nbsp;Your browser does not support the video tag.&lt;/video&gt;&lt;/p&gt;",
+      "postedAt": 1796432121,
+      "score": 10,
+      "reasons": [
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-engineering-manager-data-engineering-paris-61138",
+      "source": "Arbeitnow",
+      "title": "Engineering Manager - Data Engineering - Paris",
+      "company": "shifttechnology",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.fr/jobs/companies/shifttechnology/engineering-manager-data-engineering-paris-61138",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/shifttechnology/engineering-manager-data-engineering-paris-61138",
+      "tags": [
+        "Technology - Software Engineering",
+        "Infrastructure",
+        "and Security"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: arial, helvetica, sans-serif;&quot;&gt;Shift delivers AI agents that transform insurers&#39; most critical work. By combining deep industry expertise and unmatched data resources, Shift provides proven results that have earned the trust of hundreds of the world&#39;s leading insurers. Our insurance-grade AI is accurate, explainable, and secure—empowering human experts to move with unmatched speed, total confidence, and a renewed focus on the people they serve.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;video poster=&quot;https://8595762.fs1.hubspotusercontent-na1.net/hubfs/8595762/2026%20Website%20Refresh/2026%20Shift%20Brand%20Video/thumbnail-violet.jpg&quot; controls=&quot;controls&quot; width=&quot;300&quot; height=&quot;150&quot;&gt;\n&amp;nbsp;&amp;nbsp;&lt;source src=&quot;https://8595762.fs1.hubspotusercontent-na1.net/hubfs/8595762/2026%20Website%20Refresh/2026%20Shift%20Brand%20Video/2026%20Shift%20Brand%20Video%20(English).mp4&quot; type=&quot;video/mp4&quot;&gt;\n&amp;nbsp;&amp;nbsp;Your browser does not support the video tag.&lt;/video&gt;&lt;/p&gt;",
+      "postedAt": 1796432121,
+      "score": 10,
+      "reasons": [
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-remote-software-test-engineer-bern-58095",
+      "source": "Arbeitnow",
+      "title": "Software Test Engineer",
+      "company": "SwissPeak Partners GmbH",
+      "location": "Remote job · Remote",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-58095",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-58095",
+      "tags": [
+        "Software Engineering",
+        "Remote"
+      ],
+      "description": " Wir rekrutieren einen Software Test Engineer (m/w/d) für ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt.  Du testest im Sprint mit und verantwortest gleichzeitig die Teststrategie, das Testkonzept und die Testplanung. Du koordinierst die UAT mit dem Fachbereich und bringst Qualitätsstandards in ein Team, das seine Testing-Reife gerade aufbaut. Der Fokus liegt überwiegend auf manuellem Testing, mit der Möglichkeit, später in die Automatisierung hineinzuwachsen.     Must-have Anforderungen     Mehrjährige Erfahrung im Software-Testing in agilen Umgebungen, sicher im Testfalldesign und in der Erstellung von Testkonzepten    Erfahrung mit Azure DevOps (Boards, Test Plans) oder Jira Xray    Erfahrung im Testing konfigurierter Business-Plattformen, idealerweise Dynamics 365 (CE/CRM) oder Power Platform    Sehr gutes Deutsch und fliessendes Englisch       Nice-to-have Anforderungen     ISTQB Zertifizierung    Kenntnisse in Power Platform oder Azure       Das erwartet dich     Flexibler Homeoffice-Anteil, du entscheidest frei, ob du von zu Hause oder im Büro arbeites",
+      "postedAt": 1796452300,
+      "score": 10,
+      "reasons": [
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "remoteok-1138574",
       "source": "RemoteOK",
-      "title": "Future Opportunities â Design, Engineering, Product Strategy & Delivery",
-      "company": "TXI Digital",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-future-opportunities-design-engineering-product-strategy-delivery-txi-digital-1138450",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-future-opportunities-design-engineering-product-strategy-delivery-txi-digital-1138450",
+      "title": "Senior Staff Engineer",
+      "company": "Nagarro",
+      "location": "Canada Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-nagarro-1138574",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-nagarro-1138574",
       "tags": [
         "programming"
       ],
-      "description": " \n   Great work starts with great people. Let's connect before the opportunity arrives.   \n  TXI is always interested in connecting with talented professionals across Design, Software Engineering, Product Strategy, and Delivery Management who share our curiosity, collaborative spirit, and passion for solving meaningful problems.  \n   Why connect with us now?   \n  At TXI, we grow intentionally. We operate as a lean, adaptable consultancy, scaling our teams thoughtfully as new client opportunities emerge. Rather than hiring ahead of demand, we typically align new positions with secured client work to ensure our consultants have meaningful projects to contribute to from the start.  Because our business moves quickly, hiring needs can emerge with little lead time. We often begin exploring potential candidates while new opportunities are taking shape, before a formal position is posted.  \n   That's where you come in.    By introducing yourself now, you give us the opportunity to get to know your experience and interests ahead of future openings, so we can reconnect when the right opportunity emerges.  This is not an active job opening or a guarantee of future employment. This posting is",
-      "postedAt": "2026-12-02T12:00:37+00:00",
-      "score": 11,
+      "description": " Company Description  We are a Digital Product Engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work on a scale across all devices and digital mediums, and our people exist everywhere in the world (18000 plus experts across 40 countries, to be exact). Our work culture is dynamic and non-hierarchical. We are looking for great new colleagues. That is where you come in!  Job Description   Role -  Senior Data Quality Analyst â SQL &amp; Data Profiling \n Location -  Remote, Canada \n Employment type -  Fulltime    Job Overview:Â    \n  Key Responsibilities:Â    \n 1.    Data Profiling and AnalysisÂ      Perform detailed data profiling across enterprise datasets using SQL and appropriate analysis tools.Â   Assess data for completeness, validity, accuracy, consistency, timeliness, and uniqueness.Â   Analyze nulls, duplicates, distributions, code values, ranges, outliers, referential relationships, and unexpected patterns.Â   Reconcile data across source systems, master data, enterprise data warehouses, and downstream datasets.Â   Develop repeatable profiling queries and methods that can be reused as data ch",
+      "postedAt": "2026-12-04T13:40:04+00:00",
+      "score": 9,
       "reasons": [
-        "title: software engineer",
         "skill: git",
+        "location: Remote",
         "posted this week"
       ]
     },
     {
-      "id": "arbeitnow-remote-staff-software-engineer-autonomy-480197",
-      "source": "Arbeitnow",
-      "title": "Staff Software Engineer, Autonomy",
-      "company": "Swarmaero",
-      "location": "Remote · Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-staff-software-engineer-autonomy-480197",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-staff-software-engineer-autonomy-480197",
-      "tags": [
-        "Legion"
-      ],
-      "description": " Swarm Aero is redefining air power, building the largest swarming UAV and the most versatile swarming aircraft network in the world. The company is moving quickly to launch the first aircraft designed specifically for swarming, as well as the Command &amp; Control software to mobilize swarms of thousands of heterogeneous autonomous assets and empower human operators to achieve superhuman results.  The team has created and exited multiple startups, negotiated defense deals worth billions of dollars, and designed and built 30+ novel aircraft, with aerospace experience from Scaled Composites, Airbus, Archer Aviation, Blue Origin, and Boom Supersonic.     About the Role   We've built an autonomy stack that already runs on real programs and real hardware, and we designed it to be platform-agnostic from the start. The next step is the one that matters most: scaling it onto our own aircraft to field the largest drone swarm in the world. We're looking for a Software Engineer, Autonomy to own that stack and lead the work.  This is a high-leverage technical role. You'll own the architectural direction for the perception, planning, and control systems running onboard every vehicle in the swa",
-      "postedAt": 1796323213,
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-remote-forward-deployed-engineer-ii-162014",
-      "source": "Arbeitnow",
-      "title": "Forward Deployed Engineer II",
-      "company": "Swarmaero",
-      "location": "Remote · Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-forward-deployed-engineer-ii-162014",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-forward-deployed-engineer-ii-162014",
-      "tags": [
-        "Legion"
-      ],
-      "description": " Swarm Aero is redefining air power, building the largest swarming UAV and the most versatile swarming aircraft network in the world. The company is moving quickly to launch the first aircraft designed specifically for swarming, as well as the Command &amp; Control software to mobilize swarms of thousands of heterogeneous autonomous assets and empower human operators to achieve superhuman results.  The team has created and exited multiple startups, negotiated defense deals worth billions of dollars, and designed and built 30+ novel aircraft, with aerospace experience from Scaled Composites, Airbus, Archer Aviation, Blue Origin, and Boom Supersonic.     About the Role   Most software engineers never see their code tested against reality. At Swarm Aero, that's the baseline.  We are looking for a Forward Deployed Software Engineer to embed directly with U.S. government and military customers and own the technical success of our C2 systems in the field. You will be the person who makes our software work -- not in a lab, not in a staging environment, but in real operational contexts across domestic and international deployments. Austere locations, high-stakes timelines, and complex dist",
-      "postedAt": 1796323213,
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-remote-software-engineer-autonomy-436420",
-      "source": "Arbeitnow",
-      "title": "Software Engineer, Autonomy",
-      "company": "Swarmaero",
-      "location": "Remote · Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-software-engineer-autonomy-436420",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-software-engineer-autonomy-436420",
-      "tags": [
-        "Legion"
-      ],
-      "description": " Swarm Aero is redefining air power, building the largest swarming UAV and the most versatile swarming aircraft network in the world. The company is moving quickly to launch the first aircraft designed specifically for swarming, as well as the Command &amp; Control software to mobilize swarms of thousands of heterogeneous autonomous assets and empower human operators to achieve superhuman results.  The team has created and exited multiple startups, negotiated defense deals worth billions of dollars, and designed and built 30+ novel aircraft, with aerospace experience from Scaled Composites, Airbus, Archer Aviation, Blue Origin, and Boom Supersonic.     About the Role   We've built an autonomy stack that already runs on real programs and real hardware, and we designed it to be platform-agnostic from the start. The next step is the one that matters most: scaling it onto our own aircraft to field the largest drone swarm in the world. We're looking for a Software Engineer, Autonomy to own that stack and lead the work.  This is a high-leverage technical role. You'll own the architectural direction for the perception, planning, and control systems running onboard every vehicle in the swa",
-      "postedAt": 1796323213,
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-software-engineering-manager-search-relevance-elasticsearch-476935",
-      "source": "Arbeitnow",
-      "title": "Software Engineering Manager - Search Relevance - Elasticsearch",
-      "company": "Elastic",
+      "id": "remoteok-1138530",
+      "source": "RemoteOK",
+      "title": "Technical Consultant Business Central Mid Market",
+      "company": "Ramp",
       "location": "Remote",
-      "url": "https://www.arbeitnow.ch/jobs/companies/elastic/software-engineering-manager-search-relevance-elasticsearch-476935",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/elastic/software-engineering-manager-search-relevance-elasticsearch-476935",
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530",
       "tags": [
-        "Platform - Elasticsearch"
+        "consulting",
+        "design",
+        "saas",
+        "embedded",
+        "sys admin",
+        "technical",
+        "customer support",
+        "testing",
+        "travel",
+        "accounting",
+        "finance",
+        "microsoft",
+        "exec",
+        "ops",
+        "legal",
+        "medical",
+        "recruiter",
+        "engineer",
+        "full time",
+        "digital nomad"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.&lt;/p&gt;&lt;/div&gt;&lt;h3&gt;&lt;strong&gt;What is The Role&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;The Elasticsearch Search Relevance team builds the retrieval core of Elasticsearch: lexical, vector and hybrid search, and the relevance features on top of them. Our current priorities are making ES|QL the primary query interface for search, making vector search cheaper at scale (quantization, disk-resident indexes, automatic tuning), improving hybrid retrieval beyond today&#39;s fusion methods, and making relevance",
-      "postedAt": 1796302529,
-      "score": 10,
+      "description": "  About Ramp   Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.  The problems are high-stakes, data-dense, and unforgiving.  We hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what youâve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome.  The median Ramp customer saves 7.5% and grows revenue 16% in their first year â far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.  If you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it.    About the Role  Technical Consultants are on the frontlines establishing partnerships with Ramp customers and act as a liaison between customers and our internal technical teams. Youâll partner with Customer Activation to identify, prioritize, an",
+      "postedAt": "2026-12-04T00:00:16+00:00",
+      "score": 9,
       "reasons": [
-        "title: software engineer",
-        "location: Remote"
+        "skill: git",
+        "location: Remote",
+        "posted this week"
       ]
     },
     {
-      "id": "arbeitnow-software-engineer-robot-testing-zurich-378439",
-      "source": "Arbeitnow",
-      "title": "Software Engineer - Robot Testing",
-      "company": "Flink",
-      "location": "Zürich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-robot-testing-zurich-378439",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-robot-testing-zurich-378439",
+      "id": "remoteok-1138529",
+      "source": "RemoteOK",
+      "title": "Technical Consultant S 4HANA Enterprise",
+      "company": "Ramp",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529",
       "tags": [
-        "Physical Reasoning"
+        "consulting",
+        "design",
+        "saas",
+        "embedded",
+        "sys admin",
+        "technical",
+        "customer support",
+        "testing",
+        "dev",
+        "travel",
+        "accounting",
+        "finance",
+        "exec",
+        "legal",
+        "medical",
+        "recruiter",
+        "engineer",
+        "full time",
+        "digital nomad"
       ],
-      "description": "  Flink Robotics  is a fast-paced startup backed by world-class VCs, originating from the Computational Robotics Lab at ETH Zurich. We’re building the next generation of plug-and-play robots, powered by a novel approach to make robots autonomous. Our robots are designed to revolutionize material handling, from stacking boxes to sorting parcels and unloading goods.  We’re looking for a  Software Engineer - Robot Testing  who loves debugging, stress-testing and is ready to push the boundaries of robots that move the world’s parcels. In this role, you’ll be at the heart of our product development process.   The role.  When a robot at a customer site misbehaves, you find out why from its logs and recordings, fix the site config or file a precise bug, and turn the failure into a test. You build the replay and hardware-in-the-loop tests that every release must pass before it reaches our robots. You find the limits and edge cases that make our robots fail and turn those into reproducible red/green tests.   What you'll do     Build and own the testing harness in our lab.    Debug deployed robots remotely and on site: logs, recordings, metrics.    Turn field failures into replay and hardwar",
-      "postedAt": 1796258429,
-      "score": 10,
+      "description": "  About Ramp   Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.  The problems are high-stakes, data-dense, and unforgiving.  We hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what youâve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome.  The median Ramp customer saves 7.5% and grows revenue 16% in their first year â far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.  If you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it.    About the Role  Technical Consultants are on the frontlines establishing partnerships with Ramp customers and act as a liaison between customers and our internal technical teams. Youâll partner with Customer Activation and Account Management to i",
+      "postedAt": "2026-12-04T00:00:09+00:00",
+      "score": 9,
       "reasons": [
-        "title: software engineer",
-        "location: Remote"
+        "skill: git",
+        "location: Remote",
+        "posted this week"
+      ]
+    },
+    {
+      "id": "remoteok-1138524",
+      "source": "RemoteOK",
+      "title": "Underground Transmission Engineer - U.S. Remote",
+      "company": "AECOM",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-underground-transmission-engineer-u-s-remote-aecom-1138524",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-underground-transmission-engineer-u-s-remote-aecom-1138524",
+      "tags": [
+        "customer support"
+      ],
+      "description": " Company Description   Work with Us. Change the World.   At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the worldâs most complex challenges and build legacies for future generations.  There has never been a better time to be at AECOM. With accelerating infrastructure investment worldwide, our services are in great demand. We invite you to bring your bold ideas and big dreams and become part of a global team of over 50,000 planners, designers, engineers, scientists, digital innovators, program and construction managers and other professionals delivering projects that create a positive and tangible impact around the world.  We're one global team driven by our common purpose to deliver a better world. Join us.  Job Description   Job Description   AECOM is seeking an  U/G Transmission Engineer  to join our growing Energy practice in a  remote role based anywhere in the United States  . This position offers the opportunity to support the des",
+      "postedAt": "2026-12-03T14:40:13+00:00",
+      "score": 9,
+      "reasons": [
+        "skill: git",
+        "location: Remote",
+        "posted this week"
       ]
     },
     {
@@ -615,103 +711,18 @@
       ]
     },
     {
-      "id": "remoteok-1138439",
+      "id": "remoteok-1138450",
       "source": "RemoteOK",
-      "title": "Regional Marketing Communications Manager â GCC",
-      "company": "Pulse iD",
-      "location": "Africa",
-      "url": "https://remoteOK.com/remote-jobs/remote-regional-marketing-communications-manager-gcc-pulse-id-1138439",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-regional-marketing-communications-manager-gcc-pulse-id-1138439",
+      "title": "Future Opportunities â Design, Engineering, Product Strategy & Delivery",
+      "company": "TXI Digital",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-future-opportunities-design-engineering-product-strategy-delivery-txi-digital-1138450",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-future-opportunities-design-engineering-product-strategy-delivery-txi-digital-1138450",
       "tags": [
-        "marketing"
+        "programming"
       ],
-      "description": "   Location:    Egypt (supporting GCC and regional markets)    Employment:    Full-time     About Pulse     Pulse is a fintech technology company operating across Asia-Pacific and the GCC, helping financial institutions, payment providers, merchants, and digital platforms grow customer engagement, strengthen loyalty, and unlock new revenue opportunities.    Our business spans two complementary areas:     Encore: Our commerce media platform enables e-commerce businesses, payment providers, and digital platforms to generate incremental revenue by presenting relevant advertiser offers within their customer journeys. Encore connects publishers with advertisers seeking performance-based customer acquisition.    Loyalty and customer engagement: We work with banks, financial institutions, and other enterprise clients to deliver loyalty, rewards, and customer engagement solutions that strengthen customer relationships and drive commercial value.     We are expanding our regional commercial activities and looking to strengthen the marketing support available to our go-to-market teams.     Purpose of the role     We're looking for an experienced, commercially minded marketing communications ",
-      "postedAt": "2026-12-02T03:41:17+00:00",
-      "score": 9,
-      "reasons": [
-        "skill: git",
-        "location: Africa",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "remoteok-1138429",
-      "source": "RemoteOK",
-      "title": "Cyber Support Analyst",
-      "company": "Spirit Omega Inc.",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-cyber-support-analyst-spirit-omega-inc-1138429",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-cyber-support-analyst-spirit-omega-inc-1138429",
-      "tags": [
-        "analyst",
-        "design",
-        "hr",
-        "sys admin",
-        "infosec",
-        "customer support",
-        "exec",
-        "ops",
-        "digital nomad"
-      ],
-      "description": " Job Location: Remote (100% Virtual Home Office from Toronto, Ottawa, Halifax or Calgary)  Pay Rate: $35.00/hr - $42.00/hr  Contract Length: 6 months contract with a possibility of extension  Â *****Must apply directly on our website for this role at: www.spiritomega.com  Responsibilities  Â   The first bullet point is intended to provide some context on what DTTL Secure Design is responsible for:   This role will provide general operational and project support to the DTTL Secure Design team, who operates the Secure System Development Life Cycle (SSDLC). The SSDLC helps identify cybersecurity requirements and risks during solution design, advise on appropriate controls and security exceptions, and coordinate with relevant third-party and vendor risk teams where required.   This point is what you will be responsible for:   This role will support the day-to-day delivery and progression of SSDLC reviews, including coordinating review requests, gathering and reviewing supporting information, and following up with stakeholders to help activities progress to completion. This role will also support the preparation of reports, presentations, meeting materials, and coordinate meetings and w",
-      "postedAt": "2026-12-02T00:00:33+00:00",
-      "score": 9,
-      "reasons": [
-        "skill: git",
-        "location: Remote",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "remoteok-1138428",
-      "source": "RemoteOK",
-      "title": "Senior Associate People Team",
-      "company": "Coefficient Giving",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-associate-people-team-coefficient-giving-1138428",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-associate-people-team-coefficient-giving-1138428",
-      "tags": [
-        "design",
-        "hr",
-        "sys admin",
-        "infosec",
-        "education",
-        "customer support",
-        "dev",
-        "marketing",
-        "exec",
-        "payroll",
-        "c",
-        "admin",
-        "senior",
-        "ops",
-        "golang",
-        "medical",
-        "recruiter",
-        "digital nomad"
-      ],
-      "description": "  Senior Associate, People Team   Coefficient Giving is growing fast, and how we work is changing. Now is an unusually high-leverage moment to help build the People side of our organization: the structure, systems, and everyday experience that enable our team to do its best work on some of the world's most pressing problems. What you build today will shape how CG works for years to come.  We're hiring at least one Senior Associate across our People Operations and Global Employment teams. We'll work together to figure out which team suits you best and shape the role around the person we hire.    About Coefficient Giving  Coefficient Giving is a philanthropic funder and advisor. Since 2014, weâve directed over $8 billion in grants as part of our mission to help others as much as we can with the resources available to us. It's also a pivotal moment for Coefficient Giving: we gave around $1 billion last year, and have more than tripled our giving this year.  We work with a range of donors who share   our commitment   to cost-effective, high-impact giving. Our current funds include   Science and Global Health R&amp;D  ,   Navigating Transformative Artificial Intelligence  ,   Abundanc",
-      "postedAt": "2026-12-02T00:00:27+00:00",
-      "score": 9,
-      "reasons": [
-        "skill: git",
-        "location: Remote",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "arbeitnow-software-engineering-consultant-2026-27-graduate-berlin-280120",
-      "source": "Arbeitnow",
-      "title": "Software Engineering Consultant (2026/27 Graduate)",
-      "company": "Netlight",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/netlight/software-engineering-consultant-2026-27-graduate-berlin-280120",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/netlight/software-engineering-consultant-2026-27-graduate-berlin-280120",
-      "tags": [
-        "Berlin"
-      ],
-      "description": "  What does it mean to be a Consultant at Netlight?  \n  Join the Netlight Berlin team as a consultant and be a part of shaping the software products and technical solutions of today and tomorrow alongside your colleagues and clients. Our focus is not just on the digital product, but also on the team and the business impact. You'll have the ownership to carve your own career path, choosing from a range of clients and roles based on your personal experience, strengths, interests, and market demand. Our projects encompass a wide technical spectrum, including   fullstack development, backend, data engineering, cloud solutions, architecture, web development, DevOps, and more.   Instead of predefined roles, we tailor positions to fit individuals.   \n &nbsp; \n  At Netlight, you define your career path, clients you engage with, your role (based on your strengths, interests, and experience), and your connections with mentors, coaches, EDGE networks, and social circles. The possibilities are endless. Come build the future with us at Netlight.    Who you are  \n  Soon-to-be/recent Graduate  (2026/27) with a relevant&nbsp; Master’s Degree  in Computer Science, IT, Business Informatics or simila",
-      "postedAt": 1796354834,
+      "description": " \n   Great work starts with great people. Let's connect before the opportunity arrives.   \n  TXI is always interested in connecting with talented professionals across Design, Software Engineering, Product Strategy, and Delivery Management who share our curiosity, collaborative spirit, and passion for solving meaningful problems.  \n   Why connect with us now?   \n  At TXI, we grow intentionally. We operate as a lean, adaptable consultancy, scaling our teams thoughtfully as new client opportunities emerge. Rather than hiring ahead of demand, we typically align new positions with secured client work to ensure our consultants have meaningful projects to contribute to from the start.  Because our business moves quickly, hiring needs can emerge with little lead time. We often begin exploring potential candidates while new opportunities are taking shape, before a formal position is posted.  \n   That's where you come in.    By introducing yourself now, you give us the opportunity to get to know your experience and interests ahead of future openings, so we can reconnect when the right opportunity emerges.  This is not an active job opening or a guarantee of future employment. This posting is",
+      "postedAt": "2026-12-02T12:00:37+00:00",
       "score": 9,
       "reasons": [
         "title: software engineer",
@@ -719,18 +730,18 @@
       ]
     },
     {
-      "id": "arbeitnow-technical-programme-manager-paris-119381",
+      "id": "arbeitnow-solutions-architect-berlin-157439",
       "source": "Arbeitnow",
-      "title": "Technical Programme Manager",
-      "company": "Kraken",
-      "location": "Paris, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/kraken/technical-programme-manager-paris-119381",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/kraken/technical-programme-manager-paris-119381",
+      "title": "Solutions Architect",
+      "company": "Zelara.ai",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/zelaraai/solutions-architect-berlin-157439",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/zelaraai/solutions-architect-berlin-157439",
       "tags": [
-        "Tech Development"
+        "Product"
       ],
-      "description": " Help us use technology to make a big green dent in the universe!    Kraken   powers some of the most innovative global developments in energy.  We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable generation, building a more intelligent grid, and empowering utilities to deliver an exceptional customer experience, our operating system is transforming the industry worldwide.  It’s an incredibly exciting time to work in energy. Join us on our mission to improve the lives of ONE BILLION humans within the decade and shape a cleaner, better future for everyone.  As a Technical Programme Manager (TPM), you are the strategic and operational linchpin for our regional Client Engineering (CE) teams. You will drive the delivery of technology programs to meet the transformational needs of all clients in the region, stringing communications between Product Engineering and Delivery teams. Operating at the intersection of various disciplines, you will facilitate your CE team(s) to build required functionalities with efficient, aligned priorities despite limited resources and scope.  We are actively shifting from a reactive, reque",
-      "postedAt": 1796355780,
+      "description": " About Zelara  Most CRM marketing still blasts generic messages at scale and calls it \"personalization.\" Our founders experienced this firsthand in senior roles at HelloFresh, Salesforce, Uber, and others. Backed by top-tier VCs, they decided to build a better way.  Zelara is an agentic lifecycle marketing platform that improves with every interaction. It works with the CRM infrastructure our customers already use, replacing static journeys and manual segmentation with a system that creates content, makes individual-level decisions, and learns from every outcome.  With bunq, Europe's second-largest neobank, we delivered +7.4% activation and +66% reactivation uplift, measured against a control group. We raised a €3M pre-seed and are generating revenue with paying enterprise customers. We are growing our Solutions Architecture team to make the path from integration to measurable value repeatable across more customers.    The Role  This is a deeply technical customer role centered on post-sales value realization, with involvement in pre-sales discovery. It is not reactive customer success, nor a pre-sales role that hands off at signature.  You own technical value realization for a por",
+      "postedAt": 1796474413,
       "score": 9,
       "reasons": [
         "title: react",
@@ -738,18 +749,151 @@
       ]
     },
     {
-      "id": "arbeitnow-senior-kafka-java-engineer-connected-products-lille-btwin-village-nord-paris-paris-238746",
+      "id": "arbeitnow-client-partner-london-81936",
       "source": "Arbeitnow",
-      "title": "Senior Kafka/Java Engineer - Connected Products (f/m/d)",
-      "company": "Decathlontechnology",
-      "location": "Lille - Btwin Village, Nord; Paris, Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/senior-kafka-java-engineer-connected-products-lille-btwin-village-nord-paris-paris-238746",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/senior-kafka-java-engineer-connected-products-lille-btwin-village-nord-paris-paris-238746",
+      "title": "Client Partner",
+      "company": "Odin",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/odin/client-partner-london-81936",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/odin/client-partner-london-81936",
       "tags": [
-        "Engineering"
+        "Go-To-Market"
       ],
-      "description": "&lt;h3&gt;&amp;nbsp;&lt;/h3&gt;\n&lt;h3&gt;&amp;nbsp;&lt;/h3&gt;\n&lt;h3&gt;&lt;strong&gt;Notre domaine Sport Products recherche pour son équipe Connected Products&amp;nbsp; un·e Senior Kafka/Java Developper basé·e à Lille/Paris.&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;L&#39;équipe &quot;Connected Products&quot; est au cœur de l&#39;innovation chez Decathlon. Notre mission ? Concevoir une stack technique complète, de l&#39;objet connecté au Cloud, pour offrir une expérience sportive augmentée à nos utilisateurs mondiaux. Composée d&#39;experts passionnés, notre équipe relève des défis technologiques majeurs liés à la scalabilité et à la fiabilité des données. En nous rejoignant, vous aurez un impact direct sur la manière dont des millions de sportifs interagissent avec leurs produits.&lt;/p&gt;\n&lt;h3&gt;&amp;nbsp;&lt;/h3&gt;\n&lt;h3&gt;&lt;strong&gt;TA FUTURE CONTRIBUTION&amp;nbsp;&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Dans un environnement agile et collaboratif, tu joueras un rôle de référent technique pour propulser notre plateforme Connected Products. Tes responsabilités incluent :&lt;/p&gt;\n&lt;ul data-path-to-node=&quot;8&quot;&gt;\n&lt;li&gt;\n&lt;p data-pat",
-      "postedAt": 1796324137,
+      "description": " Odin is building the investment infrastructure for the future of private markets. We believe capital is one of the most powerful tools for shaping the world - and more people should know how to put it to work. Our mission is to make it radically easier to raise and deploy capital, so that anyone, anywhere, can back the companies and ideas they believe in.    Our first product is a full-stack platform for launching and running private investment firms, allowing you to run everything from your phone - think Shopify for VC and PE. We handle all the infrastructure: from legal structuring and investor onboarding to KYC/AML, payments, tax, reporting, and exits.    We're already trusted by over 10,000 angels, VCs, and founders. We administer over $750m in assets, covering investments from pre-seed to series E. This includes household names like ElevenLabs, OpenAI, SpaceX, xAI, Anduril, etc. but also new companies creating everything from synthetic brains to small nuclear reactors.     Why we're hiring     We're on track for roughly 700 deals a year and $750m in investment flowing through Odin in 2026. The goal is 7,000 deals a year.    Inbound is already around 70 new leads a month and c",
+      "postedAt": 1796474412,
+      "score": 9,
+      "reasons": [
+        "title: react",
+        "skill: react"
+      ]
+    },
+    {
+      "id": "arbeitnow-talent-acquisition-cdi-paris-theodo-fintech-360866",
+      "source": "Arbeitnow",
+      "title": "Talent Acquisition - CDI Paris - Theodo FinTech",
+      "company": "Theodo",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/talent-acquisition-cdi-paris-theodo-fintech-360866",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/theodo/talent-acquisition-cdi-paris-theodo-fintech-360866",
+      "tags": [
+        "Recruitment"
+      ],
+      "description": "  L’histoire du groupe Theodo et son succès  \n  Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le développement et le déploiement de produits digitaux ingénieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identité Numérique - en tirant parti du meilleur de la technologie et de l’approche Lean.  \n &nbsp; \n  Theodo connait une croissance exceptionnelle depuis 15 ans : nos équipes rassemblent plus de 750 Theodoers, principalement des Software Engineers, passionnés de technologie et d’amélioration continue. En 2025, le groupe Theodo génère 100M€ de CA.  \n &nbsp; \n  Chez Theodo FinTech, notre mission est de rendre la finance plus utile pour les gens, les entreprises et la société. Entité experte en FinTech de Theodo, nous accompagnons nos clients -&nbsp;&nbsp;  des grandes entreprises, des ScaleUps et des StartUps  &nbsp;du&nbsp;  secteur des services financiers  &nbsp;- dans la conception, le développement et la maintenance de&nbsp;  produits numériques accessibles, durables et utiles pour la société.  \n &nbsp; \n  En tant qu'  experts technologiques dans les services financiers  ,&nbsp;Theodo FinTech   livre  &nbsp;en un te",
+      "postedAt": 1796440046,
+      "score": 9,
+      "reasons": [
+        "title: software engineer",
+        "skill: git"
+      ]
+    },
+    {
+      "id": "arbeitnow-talent-acquisition-cdi-paris-theodo-data-337413",
+      "source": "Arbeitnow",
+      "title": "Talent Acquisition - CDI Paris - Theodo Data",
+      "company": "Theodo",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/talent-acquisition-cdi-paris-theodo-data-337413",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/theodo/talent-acquisition-cdi-paris-theodo-data-337413",
+      "tags": [
+        "Recruitment"
+      ],
+      "description": "  L’histoire du groupe Theodo et son succès  \n  Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le développement et le déploiement de produits digitaux ingénieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identité Numérique - en tirant parti du meilleur de la technologie et de l’approche Lean.  \n &nbsp; \n  Theodo connait une croissance exceptionnelle depuis 15 ans : nos équipes rassemblent plus de 750 Theodoers, principalement des Software Engineers, passionnés de technologie et d’amélioration continue.&nbsp; En 2025, le groupe Theodo génère 100M€ de CA.  \n &nbsp; \n  Créée en 2016,  &nbsp;Theodo Data &amp; AI est&nbsp;  l'entité Data et IA de Theodo  . Notre ambition est d'accompagner nos clients dans la conception et le déploiement de leur stratégie data ainsi que la recherche et le développement de solutions d’intelligence artificielle à l’état de l’art.  \n  L'entreprise est en pleine croissance : chaque année, Theodo Data &amp; AI enregistre une croissance de plus de 30 % de son chiffre d'affaires, ouvrant ainsi de nouvelles opportunités passionnantes pour les Theodoers !      \n Theodo fait 30 % de croissance par an.",
+      "postedAt": 1796440046,
+      "score": 9,
+      "reasons": [
+        "title: software engineer",
+        "skill: git"
+      ]
+    },
+    {
+      "id": "arbeitnow-talent-acquisition-cdi-paris-theodo-cloud-482849",
+      "source": "Arbeitnow",
+      "title": "Talent Acquisition - CDI Paris - Theodo Cloud",
+      "company": "Theodo",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/talent-acquisition-cdi-paris-theodo-cloud-482849",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/theodo/talent-acquisition-cdi-paris-theodo-cloud-482849",
+      "tags": [
+        "Recruitment"
+      ],
+      "description": "  L’histoire du groupe Theodo et son succès  \n \n  Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le développement et le déploiement de produits digitaux ingénieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identité Numérique - en tirant parti du meilleur de la technologie et de l’approche Lean.  \n &nbsp; \n  Theodo connait une croissance exceptionnelle depuis 15 ans : nos équipes rassemblent plus de 750 Theodoers, principalement des Software Engineers, passionnés de technologie et d’amélioration continue. En 2025, le groupe Theodo génère 100M€ de CA.  \n \n &nbsp; \n  Theodo Cloud est la practice DevSecOps de Theodo, spécialisée dans la construction d’infrastructures et la cybersécurité cloud.   Notre mission : aider les scale-ups et grands comptes à résoudre leurs problématiques business grâce à la tech.  \n  Nos équipes construisent des infrastructures scalables, résilientes et sécurisées pour les développeurs et les utilisateurs finaux. L’objectif : faire de l’infrastructure un levier de croissance plutôt qu’un frein.  \n &nbsp; \n  Pionniers de la conteneurisation, nous plaçons aujourd'hui l'innovation au cœur de notre ap",
+      "postedAt": 1796440046,
+      "score": 9,
+      "reasons": [
+        "title: software engineer",
+        "skill: git"
+      ]
+    },
+    {
+      "id": "arbeitnow-talent-acquisition-cdi-paris-theodo-268299",
+      "source": "Arbeitnow",
+      "title": "Talent Acquisition - CDI Paris - Theodo",
+      "company": "Theodo",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/talent-acquisition-cdi-paris-theodo-268299",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/theodo/talent-acquisition-cdi-paris-theodo-268299",
+      "tags": [
+        "Recruitment"
+      ],
+      "description": "  L’histoire du groupe Theodo et son succès  \n  Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le développement et le déploiement de produits digitaux ingénieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identité Numérique - en tirant parti du meilleur de la technologie et de l’approche Lean.  \n &nbsp; \n  Theodo connait une croissance exceptionnelle depuis 15 ans : nos équipes rassemblent plus de 750 Theodoers, principalement des Software Engineers, passionnés de technologie et d’amélioration continue. En 2025, le groupe Theodo génère 100M€ de CA.      \n Theodo fait 30 % de croissance par an. Pour suivre ce rythme, le groupe doit recruter les meilleurs profils tech et business du marché. C'est la mission de la Growth Team, l'équipe recrutement de Theodo, que tu rejoindras. \n Pourquoi rejoindre la Growth Team \n \n Tes recrutements ont un impact direct sur la croissance du groupe. \n Tu gères tout le processus : sourcing, brief avec les managers, entretiens, closing et intégration. \n L'équipe applique les pratiques Lean au recrutement pour progresser en continu. \n Theodo est partenaire des 10 meilleures écoles d'ingénieurs",
+      "postedAt": 1796440046,
+      "score": 9,
+      "reasons": [
+        "title: software engineer",
+        "skill: git"
+      ]
+    },
+    {
+      "id": "arbeitnow-product-designer-confirme-cdi-paris-theodo-experience-490521",
+      "source": "Arbeitnow",
+      "title": "Product Designer confirmé - CDI Paris - Theodo Experience",
+      "company": "Theodo",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/product-designer-confirme-cdi-paris-theodo-experience-490521",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/theodo/product-designer-confirme-cdi-paris-theodo-experience-490521",
+      "tags": [
+        "Design"
+      ],
+      "description": "  L’histoire du groupe Theodo et son succès  \n  Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le développement et le déploiement de produits digitaux ingénieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identité Numérique - en tirant parti du meilleur de la technologie et de l’approche Lean.  \n &nbsp; \n  Theodo connait une croissance exceptionnelle depuis 15 ans : nos équipes rassemblent plus de 750 Theodoers, principalement des Software Engineers, passionnés de technologie et d’amélioration continue. En 2025, le groupe Theodo génère 100M€ de CA.  \n &nbsp; \n  Créée en 2016, Theodo Experience est l'entité Product Design du groupe Theodo. Notre ambition est d'accompagner les organisations dans la conception de produits digitaux désirables, utiles et performants, en combinant excellence en design, compréhension des usages et impact business.&nbsp;  \n  Nous intervenons sur l'ensemble de la chaîne de valeur produit : recherche utilisateur, stratégie produit, UX, UI, Design System, accessibilité et innovation par le design.&nbsp;  \n   L'entreprise est en pleine croissance et accompagne aussi bien des grands groupes que des ",
+      "postedAt": 1796440046,
+      "score": 9,
+      "reasons": [
+        "title: software engineer",
+        "skill: git"
+      ]
+    },
+    {
+      "id": "arbeitnow-associate-staffing-manager-cdi-paris-theodo-data-499788",
+      "source": "Arbeitnow",
+      "title": "Associate Staffing Manager - CDI Paris - Theodo Data",
+      "company": "Theodo",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/associate-staffing-manager-cdi-paris-theodo-data-499788",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/theodo/associate-staffing-manager-cdi-paris-theodo-data-499788",
+      "tags": [
+        "Other"
+      ],
+      "description": "  L’histoire du groupe Theodo et son succès  \n  Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le développement et le déploiement de produits digitaux ingénieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identité Numérique - en tirant parti du meilleur de la technologie et de l’approche Lean.  \n &nbsp; \n  Theodo connait une croissance exceptionnelle depuis 15 ans : nos équipes rassemblent plus de 750 Theodoers, principalement des Software Engineers, passionnés de technologie et d’amélioration continue. En 2025, le groupe Theodo génère 100M€ de CA.      Ton équipe \n Tu rejoins l'équipe Staffing de Theodo France, au cœur de l'organisation opérationnelle ! Notre mission : composer des équipes de qualité pour répondre rapidement aux besoins de nos clients. Avec une équipe de 4 personnes, tu pilotes le staffing de plus de 700 Theodoers répartis sur 14 practices. Chaque Staffing Manager est le ou la partenaire staffing des leaders de practices : tu connais leurs expertises, leurs enjeux business, ainsi que les compétences et les ambitions des Theodoers \n Tes futures missions : \n En tant que Staffing Manager, ta mission est d",
+      "postedAt": 1796440046,
+      "score": 9,
+      "reasons": [
+        "title: software engineer",
+        "skill: git"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-sales-engineer-dach-switzerland-78500",
+      "source": "Arbeitnow",
+      "title": "Senior Sales Engineer, DACH",
+      "company": "Horizon3Ai",
+      "location": "Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/horizon3ai/senior-sales-engineer-dach-switzerland-78500",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/horizon3ai/senior-sales-engineer-dach-switzerland-78500",
+      "tags": [
+        "Sales"
+      ],
+      "description": "  Get to Know Us   Horizon3 is a fast-growing cybersecurity company dedicated to the mission of enabling organizations to proactively find and fix and verify exploitable attack vectors before criminals exploit them. Our flagship product, the NodeZeroTM platform, delivers production-safe autonomous pentests and other key assessment operations that scale across the largest internal, external, cloud, and hybrid cloud environments. NodeZero has been adopted by organizations of all sizes, from small educational institutions to government agencies and Global 100 enterprises. It is used by ITOps/SecOps teams, consulting pentesters, and MSSPs and MSPs.   We are a fusion of former U.S. Special Operations cyber operators, startup engineers, and formerly frustrated cybersecurity practitioners. We're committed to helping solve our common security problems: ineffective security tools, false positives resulting in alert fatigue, blind spots, \"checkbox” security culture, cybersecurity skills shortage, and the long lead time and expense of hiring outside consultants. Collectively, we are a team of learn it alls, committed to a culture of respect, collaboration, ownership, and results.     What You",
+      "postedAt": 1796452812,
       "score": 9,
       "reasons": [
         "title: node",
@@ -757,56 +901,18 @@
       ]
     },
     {
-      "id": "arbeitnow-senior-software-enigneer-java-zurich-75561",
-      "source": "Arbeitnow",
-      "title": "Senior Software Enigneer - Java",
-      "company": "Coopers Group AG",
-      "location": "Zürich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-software-enigneer-java-zurich-75561",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-software-enigneer-java-zurich-75561",
-      "tags": [
-        "Software Development"
-      ],
-      "description": " ................  Für unseren Kunden in Luzern, suchen wir eine:n erfahrene:n, motivierte:n und aufgeschlossene:n  Senior Software Engineer - Java .    Deine Aufgaben:    Entwicklung, Weiterentwicklung und Wartung von Backend-Applikationen im Umfeld der Kundenbetreuung  Umsetzung komplexer fachlicher und technischer Anforderungen innerhalb eines agilen Produktteams  Erstellung qualitativ hochwertiger Softwarelösungen unter Anwendung moderner Engineering-Praktiken  Mitarbeit bei Architektur- und Designentscheidungen unter Berücksichtigung von Domain Driven Design und/oder hexagonaler Architektur  Sicherstellung einer hohen Softwarequalität durch Test Driven Development (TDD) sowie automatisierte Tests  Mitarbeit im DevOps-Umfeld mit Docker und Kubernetes entlang des gesamten Software-Lebenszyklus  Dokumentation von Architektur- und Lösungsansätzen nach ARC42  Nutzung moderner AI-basierter Coding-Assistants (z. B. GitHub Copilot) zur Steigerung von Entwicklungsqualität und Effizienz  Enge Zusammenarbeit mit Entwicklern, Product Ownern und weiteren Stakeholdern innerhalb des ART Kundenbetreuung       Dein Profil:    Mehrjährige praktische Erfahrung als Softwareentwickler im Java-Umfe",
-      "postedAt": 1796313681,
-      "score": 9,
-      "reasons": [
-        "title: software engineer",
-        "skill: git"
-      ]
-    },
-    {
-      "id": "arbeitnow-member-of-technical-staff-zurich-434072",
-      "source": "Arbeitnow",
-      "title": "Member of Technical Staff (m/f/d)",
-      "company": "Sereact GmbH",
-      "location": "Zurich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/sereact-gmbh/member-of-technical-staff-zurich-434072",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/sereact-gmbh/member-of-technical-staff-zurich-434072",
-      "tags": [
-        "Software"
-      ],
-      "description": "  Who We Are:   We are a rapidly growing embodied AI company revolutionizing human labor. Leveraging cutting-edge robotics and advanced artificial intelligence, we develop transformative technologies that redefine how work is done across multiple industries—empowering businesses to streamline operations, boost productivity, and unlock new possibilities.     Overview:   We are looking for a world-class robotics professionals to join our R&amp;D hub in the  Zurich area . In this role, you will be at the forefront of developing Vision-Language-Action (VLA) models that enable robots to understand and interact with the world with unprecedented generalization. You will work on the intersection of large-scale foundation models and real-world robotic execution, bridging the gap between state-of-the-art research and deployed embodied intelligence.     Your Responsibilities:    Research &amp; Development:     Design, implement, and scale VLA models and foundation architectures for robotic manipulation and navigation.     Scaling Laws &amp; Data:     Develop strategies for multi-modal data collection, synthetic data generation, and efficient fine-tuning of large-scale models.     Algorithm Op",
-      "postedAt": 1796290818,
-      "score": 9,
-      "reasons": [
-        "title: react",
-        "skill: react"
-      ]
-    },
-    {
-      "id": "remoteok-1138423",
+      "id": "remoteok-1138559",
       "source": "RemoteOK",
-      "title": "Software Engineer,  Financial Operations Engineering",
-      "company": "Warner Music Group",
-      "location": "Canada Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-financial-operations-engineering-warner-music-group-1138423",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-software-engineer-financial-operations-engineering-warner-music-group-1138423",
+      "title": "Principal Software Engineer, Runtime (Seattle Preferred)",
+      "company": "Docker",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-runtime-seattle-preferred-docker-1138559",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-runtime-seattle-preferred-docker-1138559",
       "tags": [
         "programming"
       ],
-      "description": "  At Warner Music Group, weâre a global collective of music makers and music lovers, tech innovators and inspired entrepreneurs, game-changing creatives and passionate team members. Here, we turn dreams into stardom and audiences into fans. We are guided by three core values that underpin everything we do across all our diverse businesses:Â   \n  Â   \n  â¢  Curiosity : We do our best work when weâre immersing ourselves in culture and breaking through barriers. Curiosity is the driving force behind creativity and ingenuity. It fuels innovation, and innovation is the key to our future.Â   \n Â  \n  â¢  Collaboration : Making music and bringing it to the world is all about the power of originality amplified by teamwork. A great idea, like a great song, travels globally. We ignite passions and build connections across our diverse community of artists, songwriters, partners, and fans.  \n Â  \n  â¢  Commitment : We pursue excellence for our team and our talent. Everything in music starts with a leap into the unknown, and weâre committed to keeping the faith, acting with integrity, and delivering on our promises.  \n Â  \n  Technology is one of the most important parts of our business.",
-      "postedAt": "2026-12-01T22:40:30+00:00",
+      "description": "  About Docker   Docker is the platform at the center of how intelligent software gets built. For more than a decade, Docker has helped millions of developers and thousands of organizations build, ship, and run software consistently across any environment. Today, Docker extends that same trust to the AI era.  Docker Hardened Images  form the foundation agentic code is built on, local and cloud  Docker Sandboxes  isolate where agents run, and  Docker AI Governance  sets enterprise-wide policy. Together, they give builders and organizations the confidence to adopt any model, tool, or agent without compromising security, governance, or control.   _______________________________________________________________________     The Role   The Runtime is the common layer that runs and manages workloads, like sandboxed AI agents, for local and cloud sandboxes. It aims to expand over time to solve for other products adding more functionality as needed. This gives users a common experience and feature-set across products and allows product teams at Docker to deliver features more quickly. To achieve this the Runtime is an extensible platform designed to be robust and multiplatform from the start",
+      "postedAt": "2026-12-04T08:40:03+00:00",
       "score": 8,
       "reasons": [
         "title: software engineer",
@@ -814,22 +920,22 @@
       ]
     },
     {
-      "id": "arbeitnow-remote-senior-technical-registry-officer-geneva-141227",
-      "source": "Arbeitnow",
-      "title": "Senior Technical Registry Officer",
-      "company": "Global Survivors Fund",
-      "location": "Remote job · Remote",
-      "url": "https://www.arbeitnow.ch/jobs/companies/global-survivors-fund/remote-senior-technical-registry-officer-geneva-141227",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/global-survivors-fund/remote-senior-technical-registry-officer-geneva-141227",
+      "id": "remoteok-1138546",
+      "source": "RemoteOK",
+      "title": "Sr DevOps Engineer",
+      "company": "BeyondTrust",
+      "location": "Canada Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-devops-engineer-beyondtrust-1138546",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-sr-devops-engineer-beyondtrust-1138546",
       "tags": [
-        "Remote"
+        "programming"
       ],
-      "description": "  Title: &nbsp;Senior Technical Registry Officer   Type of contract:  Employment/Consultancy   Contract duration:  16-months   Work time: &nbsp;Full-time position (40 hours per week)   Reporting to:  Project Coordinator for Sudan   Technical reporting:&nbsp; Programme System Officer   Location:  Home-based position preferably Sudan, South Sudan, Kenya or Uganda with infrequent trips to Sudan and Kampala   Start date: &nbsp;As soon as possible   Application deadline:  15/12/2026  &nbsp;  &nbsp;   Background   The Global Survivors Fund (GSF) was launched in October 2019 by Dr Denis Mukwege and Nadia Murad, 2018 Nobel Peace Prize Laureates. Its mission is to enhance access to reparations for survivors of conflict-related sexual violence around the globe, thus responding to a gap long identified by survivors. GSF acts to provide interim reparative measures in situations where states or other parties are unable or unwilling to meet their responsibilities. GSF advocates for duty bearers as well as the international community to develop reparations programmes. It also&nbsp;guides states and civil society by providing expertise and technical support for designing reparations programmes. GS",
-      "postedAt": 1796301096,
+      "description": " BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. \n Our culture of flexibility, trust, and continual learning means you will be recognized for your growth, and for the impact you make on our success. You will be surrounded by people who challenge, support, and inspire you to be the best version of yourself. \n  The Role  \n As a Sr DevOps Engineer in our Software Engineering department, you will collaborate with our Engineering and Technical Support teams. We are looking for a passionate and motivated Senior Dev Ops Engineer who enjoys the challenge of solving tough problems in a dynamic environment. This individual thrives at problem solving, getting to the root cause within software or the environment in which it runs, and is motivated by doing what is right for our products and our customers. \n  What Youâll Do  \n \n Work directly with the engineering team, quality assurance, and operations professionals to determine requirements and implement solutions to maintain the operations of cloud products. \n Continually maintain detailed tracking of work activities, risk, and futu",
+      "postedAt": "2026-12-04T04:40:11+00:00",
       "score": 8,
       "reasons": [
-        "location: Remote",
-        "location: Kenya"
+        "title: software engineer",
+        "posted this week"
       ]
     }
   ]

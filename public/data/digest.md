@@ -1,4 +1,4 @@
-# Job Radar digest (2026-12-05)
+# Job Radar digest (2026-12-06)
 
 1. **Full-Stack Developer** — Fluence International, Inc. (27)
    https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165
@@ -8,35 +8,35 @@
    https://remotive.com/remote-jobs/data/senior-data-engineer-2091137
 4. **Senior React Full-stack Developer** — Lemon.io (27)
    https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091136
-5. **Produktspezialist:in (German-speaking)** — Creative Force  (19)
+5. **Senior Software Engineer (d/f/m)** — samedi GmbH (25)
+   https://www.arbeitnow.com/jobs/companies/samedi-gmbh/senior-software-engineer-berlin-214911
+6. **Produktspezialist:in (German-speaking)** — Creative Force  (19)
    https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212
-6. **Remote Office Assistant** — Coalition Technologies  (19)
+7. **Remote Office Assistant** — Coalition Technologies  (19)
    https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495
-7. **Senior .NET Developer** — SwissPeak Partners GmbH (15)
+8. **Managed Enterprise Account Executive - US (Remote)** — AireSpring (15)
+   https://remoteOK.com/remote-jobs/remote-managed-enterprise-account-executive-us-remote-airespring-1138611
+9. **Account Executive, Enterprise and Direct Sales Development - US (Remote)** — AireSpring (15)
+   https://remoteOK.com/remote-jobs/remote-account-executive-enterprise-and-direct-sales-development-us-remote-airespring-1138610
+10. **Senior .NET Developer** — SwissPeak Partners GmbH (15)
    https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-net-developer-luzern-53695
-8. **Software Engineer, Developer Relations** — Vultr (12)
+11. **Software Engineer, Treasury** — Lithic (13)
+   https://www.arbeitnow.nl/jobs/companies/lithic/remote-software-engineer-treasury-21336
+12. **Senior Software Engineer, Product Platform** — Lithic (13)
+   https://www.arbeitnow.nl/jobs/companies/lithic/remote-senior-software-engineer-product-platform-334160
+13. **Technical Project Manager (Agile Delivery)** — Urrly (12)
+   https://remoteOK.com/remote-jobs/remote-technical-project-manager-agile-delivery-urrly-1138624
+14. **Software Engineer, Developer Relations** — Vultr (12)
    https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556
-9. **Member & Provider Care Specialist** — Oscar Health (12)
+15. **Member & Provider Care Specialist** — Oscar Health (12)
    https://remoteOK.com/remote-jobs/remote-member-provider-care-specialist-oscar-health-1138545
-10. **Software Development Engineer 3** — Twilio (12)
+16. **Ingénieur(e) IAM/IGA - Sailpoint IIQ Paris/Lille** — Decathlontechnology (12)
+   https://www.arbeitnow.fr/jobs/companies/decathlontechnology/ingenieure-iam-iga-sailpoint-iiq-paris-lille-paris-paris-94184
+17. **Recruiter - India** — Oscilar (11)
+   https://remoteOK.com/remote-jobs/remote-recruiter-india-oscilar-1138603
+18. **Software Development Engineer 3** — Twilio (10)
    https://remoteOK.com/remote-jobs/remote-software-development-engineer-3-twilio-1138500
-11. **Staff Software Engineer** — Freenome (12)
+19. **Staff Software Engineer** — Freenome (10)
    https://remoteOK.com/remote-jobs/remote-staff-software-engineer-freenome-1138495
-12. **Frontend Engineer - Agentic AI** — Hawk (10)
-   https://www.arbeitnow.com/jobs/companies/hawk/frontend-engineer-agentic-ai-munich-237317
-13. **Lead Software Engineer** — Bjak (10)
-   https://www.arbeitnow.co.uk/jobs/companies/bjak/lead-software-engineer-london-340910
-14. **Staff Software Engineer** — Bjak (10)
-   https://www.arbeitnow.co.uk/jobs/companies/bjak/staff-software-engineer-london-495917
-15. **GTM - EMEA** — Forgd Ai (10)
-   https://www.arbeitnow.co.uk/jobs/companies/forgd-ai/gtm-emea-london-307062
-16. **Senior Data Platform Engineer** — shifttechnology (10)
-   https://www.arbeitnow.fr/jobs/companies/shifttechnology/senior-data-platform-engineer-77860
-17. **Senior Data Engineer - Databricks & Spark** — shifttechnology (10)
-   https://www.arbeitnow.fr/jobs/companies/shifttechnology/senior-data-engineer-databricks-spark-283629
-18. **Engineering Manager - Data Engineering - Paris** — shifttechnology (10)
-   https://www.arbeitnow.fr/jobs/companies/shifttechnology/engineering-manager-data-engineering-paris-61138
-19. **Software Test Engineer** — SwissPeak Partners GmbH (10)
-   https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-58095
-20. **Senior Staff Engineer** — Nagarro (9)
-   https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-nagarro-1138574
+20. **Product Engineer (m/f/d)** — Buying Labs (10)
+   https://www.arbeitnow.com/jobs/companies/buying-labs/product-engineer-hamburg-472453

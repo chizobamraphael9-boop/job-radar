@@ -1,9 +1,62 @@
 {
-  "scannedAt": "2026-12-06T14:11:40.364Z",
+  "scannedAt": "2026-12-07T16:41:00.927Z",
   "profileHeadline": "Software developer open to remote and Kenya-based roles",
   "sourceErrors": [],
-  "count": 33,
+  "count": 26,
   "jobs": [
+    {
+      "id": "remoteok-1138680",
+      "source": "RemoteOK",
+      "title": "Software Engineer",
+      "company": "BHG Financial",
+      "location": "Remote, Florida",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680",
+      "tags": [
+        "dev",
+        "design",
+        "c sharp",
+        "react",
+        "redis",
+        "front end",
+        "education",
+        "full stack",
+        "docker",
+        "technical",
+        "customer support",
+        "testing",
+        "marketing",
+        "web dev",
+        "quality assurance",
+        "finance",
+        "c",
+        "git",
+        "typescript",
+        "api",
+        "microsoft",
+        "exec",
+        "ops",
+        "excel",
+        "stats",
+        "medical",
+        "engineer",
+        "recruiter",
+        "backend",
+        "digital nomad"
+      ],
+      "description": " Are you ready to join a growing team that puts a premium on productivity and has an award-winning culture centered around transforming talented employees into effective business leaders? Then BHG Financial is the place for you.&nbsp; \n &nbsp; \n In 2001, we started with an idea, an opportunity, and $25,000. Back then, our focus was strictly â¨on serving those in the medical industry. With healthcare in our heritage, we soon expanded â¨to serve high-earning professionals in many â¨other industries, providing all with leading-edge financial solutions, including our extensive network of community banks. \n &nbsp; \n Today, BHG Financial has firmly established â¨its legacy as a leader in the financial services space. Founded on the philosophy of a better way to borrow, we are dedicated to helping accomplished professionals, small businesses, and institutions build upon their success through innovative financial solutions, a hassle-free process, and personalized concierge service. \n &nbsp; \n Our relentless commitment to the success of our customers is part of what has made BHG Financial thrive. We take a 360-degree view of our customers to tailor the best solutions for their financial",
+      "postedAt": "2026-12-06T16:00:20+00:00",
+      "score": 30,
+      "reasons": [
+        "title: react",
+        "title: software engineer",
+        "title: full stack",
+        "skill: react",
+        "skill: git",
+        "location: Remote",
+        "posted this week"
+      ]
+    },
     {
       "id": "remotive-2091165",
       "source": "Remotive",
@@ -240,28 +293,6 @@
       ]
     },
     {
-      "id": "arbeitnow-senior-software-engineer-berlin-214911",
-      "source": "Arbeitnow",
-      "title": "Senior Software Engineer (d/f/m)",
-      "company": "samedi GmbH",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/samedi-gmbh/senior-software-engineer-berlin-214911",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/samedi-gmbh/senior-software-engineer-berlin-214911",
-      "tags": [
-        "Software Development"
-      ],
-      "description": " What do you actually do as a... \n … Senior Software Engineer ? You are responsible for writing high-quality code following solid engineering principles and best practices. By reviewing the code of engineers at various seniority levels, you ensure that only top-notch code makes it to production. You actively contribute to improving the quality and health of our codebase, processes, and teams. Collaborating closely with product and customer experience teams, you gain a deep understanding of the features you're building or the bugs you're fixing. \n Your benefits \n \n Balance work and personal life with a trust-based work schedule \n 30 days of vacation per calendar year \n 40 days of workation per year in other European countries \n Subsidy for the Deutschlandticket or Jobrad \n Subsidy for Urban Sports membership \n Hybrid work: dog-friendly office with flexible remote work policies \n Sabbatical (depending on length of service) \n Commission-free company pension plan \n \n Your responsibilities \n \n Build and maintain full-stack features with Vue 3 and Vite on the frontend and Node.js (Hapi, TypeORM, MySQL) on the backend \n Integrate external systems such as appointment, payment and symptom-c",
-      "postedAt": 1796533235,
-      "score": 25,
-      "reasons": [
-        "title: frontend",
-        "title: software engineer",
-        "title: node",
-        "skill: node",
-        "location: Remote"
-      ]
-    },
-    {
       "id": "remotive-2091212",
       "source": "Remotive",
       "title": "Produktspezialist:in (German-speaking)",
@@ -330,6 +361,28 @@
       ]
     },
     {
+      "id": "arbeitnow-remote-senior-fullstack-entwickler-ratingen-185510",
+      "source": "Arbeitnow",
+      "title": "Senior Fullstack Entwickler (m/w/d)",
+      "company": "HyPlus Technology GmbH",
+      "location": "Remote job · Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/remote-senior-fullstack-entwickler-ratingen-185510",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/remote-senior-fullstack-entwickler-ratingen-185510",
+      "tags": [
+        "HyPlus Solutions",
+        "Remote"
+      ],
+      "description": "  Über uns:   HyPlus ist Dein Wegbegleiter im digitalen Wandel. Gemeinsam mit unseren Kund:innen entwickeln wir strukturiert, partnerschaftlich und mit klarem Fokus auf nachhaltigen Mehrwert, deren digitale DNA.  Wir begleiten Unternehmen von der Anforderungsanalyse über Architektur, Softwareentwicklung und Implementierung bis hin zum Betrieb. Mit rund 800 Kolleg:innen in Deutschland, Polen, Litauen, Rumänien und Indien verbinden wir technologische Exzellenz mit Branchenkompetenz in Automotive, Handel, Banken &amp; Versicherungen sowie dem öffentlichen Sektor.    Wir begrüßen Bewerberinnen und Bewerber, die sich bereits mit modernen KI-gestützten Entwicklungstools und generativer KI beschäftigen oder Interesse daran haben, diese sinnvoll in ihren Arbeitsalltag zu integrieren. Den reflektierten Einsatz von KI sehen wir als wertvolle Ergänzung zu technischem Know-how und eigenständigem Denken.      Entwicklung von End-to-End-Lösungen mit echtem Mehrwert für Kunden sowie aktive Gestaltung von Microservices und modernen Softwarearchitekturen    Umsetzung moderner Web-UIs, die responsiv, barrierefrei und nutzerorientiert sind, unter Einsatz von Frameworks wie Angular, React oder Vue sow",
+      "postedAt": 1796646700,
+      "score": 16,
+      "reasons": [
+        "title: react",
+        "skill: react",
+        "skill: git",
+        "location: Remote"
+      ]
+    },
+    {
       "id": "remoteok-1138611",
       "source": "RemoteOK",
       "title": "Managed Enterprise Account Executive - US (Remote)",
@@ -372,63 +425,43 @@
       ]
     },
     {
-      "id": "arbeitnow-senior-net-developer-luzern-53695",
+      "id": "arbeitnow-senior-ml-engineer-kimchi-inference-stack-optimization-156825",
       "source": "Arbeitnow",
-      "title": "Senior .NET Developer",
-      "company": "SwissPeak Partners GmbH",
-      "location": "Luzern, Luzern, Switzerland",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-net-developer-luzern-53695",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-net-developer-luzern-53695",
+      "title": "Senior ML Engineer | Kimchi (Inference Stack Optimization)",
+      "company": "Kimchi",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.fr/jobs/companies/kimchi/senior-ml-engineer-kimchi-inference-stack-optimization-156825",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/kimchi/senior-ml-engineer-kimchi-inference-stack-optimization-156825",
       "tags": [
-        "Software Engineering"
+        "Technology"
       ],
-      "description": " Wir suchen einen erfahrenen Senior .NET Developer für ein etabliertes Schweizer IT-Dienstleistungsunternehmen im Raum Bern. Du arbeitest in einem motivierten SCRUM-Team an anspruchsvollen Kundenprojekten und übernimmst Verantwortung für Architektur, Codequalität und technische Entscheidungen.     Aufgaben       Entwicklung und Weiterentwicklung von Backend-Services und APIs auf Basis von .NET Core    Mitarbeit an Frontend-Komponenten mit Blazor oder Razor    Design und Umsetzung von Microservices- und Integrationsarchitekturen    Sicherstellung von Codequalität durch automatisierte Tests und Code Reviews    Aktive Mitgestaltung von Architekturentscheidungen im Team               Anforderungen       Mehr als 5 Jahre Erfahrung in der Softwareentwicklung mit .NET    Fundierte Kenntnisse in .NET Core, Entity Framework, Blazor und REST APIs    Erfahrung mit Microsoft Azure und Azure DevOps    Kenntnisse in Microservices und Integrationsarchitekturen    Kenntnisse in Kubernetes, Kafka, xUnit oder API Kana von Vorteil    Erfahrung mit agilen Methoden (Scrum, Kanban oder SAFe)    Sehr gute Deutschkenntnisse       Was dich erwartet       Festanstellung bei einem stabilen, finanzstarken Unt",
-      "postedAt": 1796452300,
-      "score": 15,
-      "reasons": [
-        "title: frontend",
-        "title: software engineer",
-        "skill: rest api"
-      ]
-    },
-    {
-      "id": "arbeitnow-remote-software-engineer-treasury-21336",
-      "source": "Arbeitnow",
-      "title": "Software Engineer, Treasury",
-      "company": "Lithic",
-      "location": "Remote - USA, Canada (British Columbia or Ontario), or Europe (Czech Republic, or Poland)",
-      "url": "https://www.arbeitnow.nl/jobs/companies/lithic/remote-software-engineer-treasury-21336",
-      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/lithic/remote-software-engineer-treasury-21336",
-      "tags": [
-        "Engineering"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Lithic is the modern card issuing and processing platform empowering ambitious financial companies to build the future of payments.&lt;/p&gt;\n&lt;p&gt;Our infrastructure powers card programs for 100+ innovative clients, from fintechs reimagining credit and digital banking to platforms transforming disbursements and spend management. Companies like Mercury, Flex, and Novo rely on Lithic&#39;s developer-friendly APIs, direct network connections, and flawless reconciliation to launch and scale card programs in weeks, not years.&lt;/p&gt;\n&lt;p&gt;We&#39;re building a future where access to better financial products materially improves people&#39;s lives, free from the constraints of 30-year-old mainframes and legacy processors. We&#39;re proud to be backed by world-class investors who share that vision, including Bessemer Venture Partners, Index Ventures, Spark Capital, Stripes, and Mastercard, along with many others.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;We&#39;re a team of 180+ across 27 states and 7 countries, headquartered in New York City.&amp;nbsp;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;We are hirin",
-      "postedAt": 1796507732,
+      "description": "&lt;h4&gt;Why Kimchi?&lt;/h4&gt;\n&lt;p&gt;Great models are raw ingredients. Kimchi is what happens when you ferment them with good engineering. We started inside CAST AI helping companies run LLMs on their own Kubernetes clusters; today we run our own coding harness on any model you pick, and we run the models underneath it ourselves.&lt;br&gt;&lt;br&gt;&lt;strong&gt;Kimchi Inference&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;One API line and a customer&#39;s existing client just works: DeepSeek, GLM, Kimi, MiniMax, Nemotron served serverless from our own GPU fleet (OpenAI- and Anthropic-compatible, pay per token, spend visible per user, team, and key). When control matters, the same models run on the customer&#39;s own cluster instead. Behind that one line sits the machinery you&#39;ll own: SGLang and vLLM engines, B300 nodes, a shared cluster filesystem that holds every checkpoint exactly once, KV caches riding coding traffic with heavy prefix reuse, and the benchmark harness that gates every change we ship.&lt;br&gt;&lt;br&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em data-prosemirror-content-type=&quot;mark&quot; data-prosemirror-mark-name=&quot;em&quot;&gt;&lt;span id=&quot;edb2bdea-40e7-48f0-9485-a0b",
+      "postedAt": 1796572524,
       "score": 13,
       "reasons": [
-        "title: software engineer",
-        "skill: git",
+        "title: node",
+        "skill: node",
         "location: Remote"
       ]
     },
     {
-      "id": "arbeitnow-remote-senior-software-engineer-product-platform-334160",
-      "source": "Arbeitnow",
-      "title": "Senior Software Engineer, Product Platform",
-      "company": "Lithic",
-      "location": "Remote - USA, Canada (British Columbia or Ontario), or Europe (Czech Republic, or Poland)",
-      "url": "https://www.arbeitnow.nl/jobs/companies/lithic/remote-senior-software-engineer-product-platform-334160",
-      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/lithic/remote-senior-software-engineer-product-platform-334160",
+      "id": "remoteok-1138632",
+      "source": "RemoteOK",
+      "title": "Staff Software Engineer, Developer Success",
+      "company": "Twilio",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-developer-success-twilio-1138632",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-developer-success-twilio-1138632",
       "tags": [
-        "Engineering"
+        "programming"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Lithic is the modern card issuing and processing platform empowering ambitious financial companies to build the future of payments.&lt;/p&gt;\n&lt;p&gt;Our infrastructure powers card programs for 100+ innovative clients, from fintechs reimagining credit and digital banking to platforms transforming disbursements and spend management. Companies like Mercury, Flex, and Novo rely on Lithic&#39;s developer-friendly APIs, direct network connections, and flawless reconciliation to launch and scale card programs in weeks, not years.&lt;/p&gt;\n&lt;p&gt;We&#39;re building a future where access to better financial products materially improves people&#39;s lives, free from the constraints of 30-year-old mainframes and legacy processors. We&#39;re proud to be backed by world-class investors who share that vision, including Bessemer Venture Partners, Index Ventures, Spark Capital, Stripes, and Mastercard, along with many others.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;We&#39;re a team of 180+ across 27 states and 7 countries, headquartered in New York City.&amp;nbsp;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;We are hiring a &lt;strong&gt;Senior Software Engineer&lt;/",
-      "postedAt": 1796507732,
-      "score": 13,
+      "description": "   Who we areÂ   \n At Twilio, weâre shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to Â hundreds of thousands of businessesÂ  and empower millions of developers worldwide to craft personalized customer experiences. \n Our dedication to  remote-first work , and strong culture of connection and global inclusion means that no matter your location, youâre part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, weâre acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.  .  \n  Hiring and how we work  \n We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!Â  \n Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.  .        See yourself at Twilio  \n Join the team as Twilio's next Staff Software Engineer for Stytch, where you'll shape the next generation of identity products. \n  About the job  \n The",
+      "postedAt": "2026-12-06T00:20:04+00:00",
+      "score": 12,
       "reasons": [
         "title: software engineer",
-        "skill: git",
-        "location: Remote"
+        "location: Remote",
+        "posted this week"
       ]
     },
     {
@@ -452,6 +485,45 @@
       ]
     },
     {
+      "id": "arbeitnow-senior-ai-full-stack-engineer-amsterdam-the-netherlands-207347",
+      "source": "Arbeitnow",
+      "title": "Senior AI Full Stack Engineer",
+      "company": "Tomtom",
+      "location": "Amsterdam, The Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/tomtom/senior-ai-full-stack-engineer-amsterdam-the-netherlands-207347",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/tomtom/senior-ai-full-stack-engineer-amsterdam-the-netherlands-207347",
+      "tags": [
+        "Customer Experience"
+      ],
+      "description": " \n Be part of the teams bringing AI into the heart of TomTom’s customer experience. We are building a comprehensive platform to make it easy for customers to evaluate, understand and use TomTom products and services. As a Senior AI Engineer, you’ll build AI-powered solutions end to end, lead key initiatives and shape how your team uses AI every day. \n   What you’ll do  \n Be part of TomTom’s customer experience core development, building AI-powered features end to end across front end, back end and cloud. \n Engage in UI, UX and software design sessions to shape AI-powered experiences that customers find intuitive and trustworthy, such as conversational interfaces, streaming responses, source citations and feedback controls. \n Build rapidly using AI coding assistants, agent-based workflows and modern software engineering practices, applying your own judgment to validate and improve AI-generated outputs. \n Embed with business teams to understand real workflows, data and user needs, translating complex challenges into practical AI solutions. \n Design and test generative AI solutions using approaches such as AI agents, multi-agent orchestration, retrieval-augmented generation (RAG), pro",
+      "postedAt": 1796612833,
+      "score": 12,
+      "reasons": [
+        "title: software engineer",
+        "title: full stack"
+      ]
+    },
+    {
+      "id": "remoteok-1138655",
+      "source": "RemoteOK",
+      "title": "Staff Software Engineer",
+      "company": "AECOM",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-aecom-1138655",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-aecom-1138655",
+      "tags": [
+        "devops"
+      ],
+      "description": " Company Description   Work with Us. Change the World.   At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the worldâs most complex challenges and build legacies for future generations.  There has never been a better time to be at AECOM. With accelerating infrastructure investment worldwide, our services are in great demand. We invite you to bring your bold ideas and big dreams and become part of a global team of over 50,000 planners, designers, engineers, scientists, digital innovators, program and construction managers and other professionals delivering projects that create a positive and tangible impact around the world.  We're one global team driven by our common purpose to deliver a better world. Join us.  Job Description  The Staff Software Engineer is a senior individual contributor who designs, builds, and evolves modern enterprise applications and shared technology capabilities. This role remains deeply hands-on while providing te",
+      "postedAt": "2026-12-06T08:00:05+00:00",
+      "score": 11,
+      "reasons": [
+        "title: software engineer",
+        "skill: git",
+        "posted this week"
+      ]
+    },
+    {
       "id": "remoteok-1138556",
       "source": "RemoteOK",
       "title": "Software Engineer, Developer Relations",
@@ -464,124 +536,25 @@
       ],
       "description": " Who We Are  Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the worldâs largest privately-held cloud infrastructure company.   Vultr Cares     Medical Insurance stipend paid annually     Professional Development Reimbursement     9 Company-Paid Holidays     Generous Leave Policy + 1 month paid sabbatical every 5 years + Anniversary Bonus each year    First year remote office setup + reimbursement per quarter each subsequent year for new equipment    Internet reimbursement     Fitness membership reimbursement    Company paid Wellable subscription     Join Vultr   Vultr is seeking a highly skilled and experienced Software Engineer, Developer Relations to enhance our devel",
       "postedAt": "2026-12-04T08:00:06+00:00",
-      "score": 12,
+      "score": 10,
       "reasons": [
         "title: software engineer",
-        "location: Remote",
-        "posted this week"
+        "location: Remote"
       ]
     },
     {
-      "id": "remoteok-1138545",
-      "source": "RemoteOK",
-      "title": "Member & Provider Care Specialist",
-      "company": "Oscar Health",
-      "location": "Worldwide",
-      "url": "https://remoteOK.com/remote-jobs/remote-member-provider-care-specialist-oscar-health-1138545",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-member-provider-care-specialist-oscar-health-1138545",
-      "tags": [
-        "programming"
-      ],
-      "description": " Hi, we're Oscar. We're hiring a Care Specialist to join our Member &amp; Provider Escalations team. \n Oscar is the first health insurance company built around a full stack technology platform and a focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselvesâone that behaves like a doctor in the family. \n About the role \n You will solve complex issues or concerns impacting our providers and the members they serve. You will be a subject matter expert for Member and Provider Services. You will be a liaison between production teams and optimization/strategy teams. You will assist with internal questions and training support and communicate with our Members and Providers. You will contribute to the tracking and reporting of network issues and are a key contributor to our knowledge management system. You will ensure workflows are complete and up to date while also managing a queue of assigned cases. \n You will report into Member Escalations Operations Manager. \n  Work Location: This is a remote role.   You must reside in Arizona, Florida, Georgia, or Texas.   Oscar is a blended work culture where everyone, regardles",
-      "postedAt": "2026-12-04T04:20:10+00:00",
-      "score": 12,
-      "reasons": [
-        "title: full stack",
-        "location: Remote",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "arbeitnow-ingenieure-iam-iga-sailpoint-iiq-paris-lille-paris-paris-94184",
+      "id": "arbeitnow-frontend-engineer-uk-london-34367",
       "source": "Arbeitnow",
-      "title": "Ingénieur(e) IAM/IGA - Sailpoint IIQ Paris/Lille",
-      "company": "Decathlontechnology",
-      "location": "Paris, Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/ingenieure-iam-iga-sailpoint-iiq-paris-lille-paris-paris-94184",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/ingenieure-iam-iga-sailpoint-iiq-paris-lille-paris-paris-94184",
+      "title": "Frontend Engineer (UK)",
+      "company": "Bjak",
+      "location": "United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/bjak/frontend-engineer-uk-london-34367",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/bjak/frontend-engineer-uk-london-34367",
       "tags": [
         "Engineering"
       ],
-      "description": "&lt;p id=&quot;p-rc_b95da864803fe69e-99&quot; data-path-to-node=&quot;2&quot;&gt;&lt;span data-path-to-node=&quot;2,0&quot;&gt;&lt;strong data-path-to-node=&quot;2,0&quot; data-index-in-node=&quot;0&quot;&gt;Titre du poste : Ingénieur(e) IAM/IGA - Sailpoint IIQ Paris/Lille&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p data-path-to-node=&quot;2&quot;&gt;&lt;span data-path-to-node=&quot;2,0&quot;&gt;&lt;strong data-path-to-node=&quot;2,0&quot; data-index-in-node=&quot;76&quot;&gt;Lieu :&lt;/strong&gt; Paris (Hub) ou Lille (Btwin Village)&lt;/span&gt;&lt;/p&gt;\n&lt;p data-path-to-node=&quot;2&quot;&gt;&lt;span data-path-to-node=&quot;2,2&quot;&gt;&lt;strong data-path-to-node=&quot;2,2&quot; data-index-in-node=&quot;1&quot;&gt;Département :&lt;/strong&gt; Digital Workspace – Authentication &amp;amp; Access (IAM)&lt;/span&gt;&lt;/p&gt;\n&lt;p data-path-to-node=&quot;2&quot;&gt;&lt;span data-path-to-node=&quot;2,2&quot;&gt;&lt;strong&gt;&lt;span data-path-to-node=&quot;2,0&quot;&gt;Contacts : &lt;/span&gt;&lt;/strong&gt;Ahmed CHAARI (Responsable du recrutement) et Eirini PETSI (Recruteur)&lt;/span&gt;&lt;/p&gt;\n&lt;div class=&quot;redactor&quot;&gt;\n&lt;p&gt;En tant que future Sport Digital",
-      "postedAt": 1796496932,
-      "score": 12,
-      "reasons": [
-        "title: node",
-        "skill: git",
-        "skill: node"
-      ]
-    },
-    {
-      "id": "remoteok-1138603",
-      "source": "RemoteOK",
-      "title": "Recruiter - India",
-      "company": "Oscilar",
-      "location": "Asia",
-      "url": "https://remoteOK.com/remote-jobs/remote-recruiter-india-oscilar-1138603",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-recruiter-india-oscilar-1138603",
-      "tags": [
-        "exec"
-      ],
-      "description": "  Shape the future of trust in the age of AI    About Oscilar   At Oscilar, we're building the most advanced AI Risk Decisioningâ¢ Platform. Banks, fintechs, and digitally native organizations rely on us to manage fraud, credit, and compliance risk using the power of AI. We're bringing together exceptional talent to solve complex problems and make the digital world safer.     Why Join Us?      Mission-driven team : Work alongside industry veterans from Meta, Uber, Citi, and Confluent, united by a mission to make the internet safer.     Ownership and impact : Take meaningful ownership, move quickly, and directly influence how we build and scale our engineering and go-to-market organizations.     Cutting-edge innovation : Help build the teams shaping the future of AI-powered risk decisioning by hiring the strongest technical and GTM talent in India.       Role Overview  We're looking for a Senior Recruiter who is primarily a technical recruiter (approximately 70%) with meaningful GTM recruiting ownership (approximately 30%).  You'll own full-cycle recruiting for senior engineering roles in IndiaâStaff, Principal, Distinguished, and Lead Software Engineersâwhile also supporting s",
-      "postedAt": "2026-12-05T07:00:06+00:00",
-      "score": 11,
-      "reasons": [
-        "title: software engineer",
-        "skill: git",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "remoteok-1138500",
-      "source": "RemoteOK",
-      "title": "Software Development Engineer 3",
-      "company": "Twilio",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-software-development-engineer-3-twilio-1138500",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-software-development-engineer-3-twilio-1138500",
-      "tags": [
-        "programming"
-      ],
-      "description": "   Who we areÂ   \n At Twilio, weâre shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to Â hundreds of thousands of businessesÂ  and empower millions of developers worldwide to craft personalized customer experiences. \n Our dedication to  remote-first work , and strong culture of connection and global inclusion means that no matter your location, youâre part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, weâre acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.  .  \n  Hiring and how we work  \n We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!Â  \n Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.  .        See yourself at Twilio  Join the team as Twilioâs next Sr Software Engineer L3 \n  Who we are &amp; why weâre hiring  Twilio powers real-time business communications and data",
-      "postedAt": "2026-12-03T07:00:08+00:00",
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "remoteok-1138495",
-      "source": "RemoteOK",
-      "title": "Staff Software Engineer",
-      "company": "Freenome",
-      "location": "Worldwide",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-freenome-1138495",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-freenome-1138495",
-      "tags": [
-        "programming"
-      ],
-      "description": "  About this opportunity:     \n  In this role, you will design and build reliable, maintainable, scalable architectures that drive our life-saving mission to transform cancer detection. You will join a cross-functional group of scientists and engineers, navigating complex technical challenges in a dynamic and regulated environment to deliver impactful commercial screening and diagnostic solutions. We are looking for an experienced technical leader who excels at communication, values constructive collaboration, passionate about best practices and producing quality software, and brings a mindful, transparent approach to software development. This role will have a significant impact on the continued growth of an organization dedicated to changing the entire landscape of cancer.  \n  The role reports to Senior Manager, Clinical Interfaces. This is a remote position, based out of our headquarters in Brisbane, California.Â    \n  What youâll do:  \n  As a Staff Software Engineer in the Clinical Interfaces team, you will spearhead key product initiatives aligned with broader business objectives, guiding technical strategy from initial concept through successful execution. In this role, you",
-      "postedAt": "2026-12-03T05:40:22+00:00",
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-product-engineer-hamburg-472453",
-      "source": "Arbeitnow",
-      "title": "Product Engineer (m/f/d)",
-      "company": "Buying Labs",
-      "location": "Hamburg",
-      "url": "https://www.arbeitnow.com/jobs/companies/buying-labs/product-engineer-hamburg-472453",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/buying-labs/product-engineer-hamburg-472453",
-      "tags": [
-        "Software Development"
-      ],
-      "description": " Our Company \n \"Buying Labs is the leading global partner for sourcing and distributing premium consumer goods!\"   \n We're looking for a  Product Engineer (m/f/d)  to join our Tech team at Buying Labs ideally based in Hamburg or remotely for the right fit. In this role, you'll combine deep technical skill with strong product thinking to build tools and features using AI that create real value for our users and our business. You'll own features end to end - from scoping and design through development, deployment, and adoption - and use AI to build smarter and faster at every step.   \n This is a role for builders who care about impact: people who understand both the user perspective and the underlying business processes, who can scope what needs to be built and then make it happen. \n Your Mission \n \n  End-to-End Product Delivery:  Own features from concept to production and real users, not just code -ship complete solutions that drive measurable business value. Scope requirements, define technical approaches, and deliver across frontend and backend, with quality built in from the start and verified through appropriate testing. \n  Product Thinking & User Focus:  Understand user needs ",
-      "postedAt": 1796531470,
+      "description": "  About BJAK   The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.  Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.  Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.  We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few.  If you're this person, we'd love to talk to you.     Your Mission   Build modern frontend applications that power BJAK's AI-driven insurance automation platform. You'll create intuitive u",
+      "postedAt": 1796625617,
       "score": 10,
       "reasons": [
         "title: frontend",
@@ -589,18 +562,18 @@
       ]
     },
     {
-      "id": "arbeitnow-lead-devops-engineer-83484",
+      "id": "arbeitnow-fde-ai-solutions-engineer-france-482167",
       "source": "Arbeitnow",
-      "title": "Lead DevOps Engineer",
-      "company": "nice",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/nice/lead-devops-engineer-83484",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/nice/lead-devops-engineer-83484",
+      "title": "(FDE)/ AI Solutions Engineer",
+      "company": "Jobgether",
+      "location": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/jobgether/fde-ai-solutions-engineer-france-482167",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/jobgether/fde-ai-solutions-engineer-france-482167",
       "tags": [
-        "CX - Platform Operations"
+        "IT"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;At NiCE, we don’t limit our challenges. We challenge our limits. Always. We’re ambitious. We’re game changers. And we play to win. We set the highest standards and execute beyond them. And if you’re like us, we can offer you the ultimate career opportunity that will light a fire within you.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;So, what’s the role all about?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We are looking for a &lt;strong&gt;Lead software engineer &lt;/strong&gt;who is passionate about solving infrastructure challenges through software engineering and automation. In this role, you will design, develop, and maintain scalable automation frameworks that streamline cloud infrastructure provisioning, configuration management, and operational processes.&lt;/p&gt;\n&lt;p&gt;You will build programmatic infrastructure solutions using&amp;nbsp;&lt;strong&gt;Python&lt;/strong&gt;,&amp;nbsp;&lt;strong&gt;Jinja2&lt;/strong&gt;, and&amp;nbsp;&lt;strong&gt;Terraform&lt;/strong&gt;, generating and managing Infrastructure as Code (IaC) at scale. You will also leverage&amp;nbsp;&lt;strong&gt;Puppet&lt;/strong&gt;&amp;nbsp;for configuration ma",
-      "postedAt": 1796550915,
+      "description": " \n  This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Forward Deployed Engineer (FDE) / AI Solutions Engineer based in France.  \n The Forward Deployed Engineer will work directly with clients to transform complex business challenges into practical, production-ready technology solutions. Combining software engineering, AI development, and system integration, this role bridges the gap between business requirements and technical implementation. You will design and build custom applications, APIs, integrations, and automation tools using modern programming languages and technologies. The position also involves developing AI-powered solutions, including LLM integrations, RAG systems, and intelligent agents where appropriate. From initial discovery and rapid prototyping to deployment and ongoing optimization, you will oversee solutions throughout their lifecycle. Working closely with business stakeholders and internal engineering teams, you will help clients maximize the value of technology while contributing to product improvements. This is a remote opportunity within a collaborative, international fintech e",
+      "postedAt": 1796612830,
       "score": 10,
       "reasons": [
         "title: software engineer",
@@ -608,23 +581,62 @@
       ]
     },
     {
-      "id": "arbeitnow-remote-software-test-engineer-bern-58095",
+      "id": "arbeitnow-contract-senior-software-engineer-firefox-17177",
       "source": "Arbeitnow",
-      "title": "Software Test Engineer",
-      "company": "SwissPeak Partners GmbH",
-      "location": "Remote job · Remote",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-58095",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-58095",
+      "title": "Contract Senior Software Engineer, Firefox",
+      "company": "mozilla",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.nl/jobs/companies/mozilla/contract-senior-software-engineer-firefox-17177",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/mozilla/contract-senior-software-engineer-firefox-17177",
       "tags": [
-        "Software Engineering",
-        "Remote"
+        "Firefox"
       ],
-      "description": " Wir rekrutieren einen Software Test Engineer (m/w/d) für ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt.  Du testest im Sprint mit und verantwortest gleichzeitig die Teststrategie, das Testkonzept und die Testplanung. Du koordinierst die UAT mit dem Fachbereich und bringst Qualitätsstandards in ein Team, das seine Testing-Reife gerade aufbaut. Der Fokus liegt überwiegend auf manuellem Testing, mit der Möglichkeit, später in die Automatisierung hineinzuwachsen.     Must-have Anforderungen     Mehrjährige Erfahrung im Software-Testing in agilen Umgebungen, sicher im Testfalldesign und in der Erstellung von Testkonzepten    Erfahrung mit Azure DevOps (Boards, Test Plans) oder Jira Xray    Erfahrung im Testing konfigurierter Business-Plattformen, idealerweise Dynamics 365 (CE/CRM) oder Power Platform    Sehr gutes Deutsch und fliessendes Englisch       Nice-to-have Anforderungen     ISTQB Zertifizierung    Kenntnisse in Power Platform oder Azure       Das erwartet dich     Flexibler Homeoffice-Anteil, du entscheidest frei, ob du von zu Hause oder im Büro arbeites",
-      "postedAt": 1796452300,
+      "description": "&lt;h2&gt;&lt;strong&gt;The role&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;You will help the Firefox DOM Core team improve the health of the Session History area. You will write tests to improve the coverage; you will fix tests and/or problems to improve the Gecko correctness.&lt;/span&gt;&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;Responsibilities&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Write Web-Platform tests to improve the coverage, and Gecko mochitests as needed&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Fix the problems and pass the tests to improve the Gecko correctness&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Work through code review with the relevant Gecko module owners and iterate to landing&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;Definition of done&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Improved Session History test coverage and",
+      "postedAt": 1796604919,
       "score": 10,
       "reasons": [
         "title: software engineer",
         "location: Remote"
+      ]
+    },
+    {
+      "id": "remoteok-1138681",
+      "source": "RemoteOK",
+      "title": "Senior Security Engineer AI and Cloud",
+      "company": "SimSpace Corporation",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
+      "tags": [
+        "infosec",
+        "design",
+        "sys admin",
+        "technical",
+        "customer support",
+        "dev",
+        "testing",
+        "marketing",
+        "exec",
+        "analyst",
+        "finance",
+        "cloud",
+        "git",
+        "api",
+        "senior",
+        "ops",
+        "legal",
+        "sales",
+        "medical",
+        "engineer",
+        "digital nomad"
+      ],
+      "description": " The weaponization of AI is driving a paradigm shift in the cyber security industry from proactive to preemptive security:  clients must now invest more intelligence and effort in understanding their vulnerabilities before their adversaries do (Open AI).  The only way to achieve this is to simulate future attack scenarios at scale, and to run them in high fidelity digital replicas of production environments (Gartner/Forrester).  SimSpace serves as the AI Proving Grounds to generate hypersynthetic data which pressure tests controls, tools, teams, and agentic capabilities in full kill chain attacks hidden in realistic environmental traffic and patterns of life.     Founded in 2015 by experts from U.S. Cyber Command and MIT Lincoln Laboratory, the platform was initially conceived to assist in Offensive Cyber Operations (OCO), to quickly replicate target environments to conduct mission rehearsal of human operators and their tools to deny (disrupt, degrade, destroy) or deceive (manipulate or exfiltrate data) adversaries.  The company has since expanded to serve over a dozen allied governments in OCO/DCO as well as critical infrastructure enterprises around the world.  The company is act",
+      "postedAt": "2026-12-06T16:00:27+00:00",
+      "score": 9,
+      "reasons": [
+        "skill: git",
+        "location: Remote",
+        "posted this week"
       ]
     },
     {
@@ -668,154 +680,18 @@
       ]
     },
     {
-      "id": "remoteok-1138574",
-      "source": "RemoteOK",
-      "title": "Senior Staff Engineer",
-      "company": "Nagarro",
-      "location": "Canada Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-nagarro-1138574",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-nagarro-1138574",
-      "tags": [
-        "programming"
-      ],
-      "description": " Company Description  We are a Digital Product Engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work on a scale across all devices and digital mediums, and our people exist everywhere in the world (18000 plus experts across 40 countries, to be exact). Our work culture is dynamic and non-hierarchical. We are looking for great new colleagues. That is where you come in!  Job Description   Role -  Senior Data Quality Analyst â SQL &amp; Data Profiling \n Location -  Remote, Canada \n Employment type -  Fulltime    Job Overview:Â    \n  Key Responsibilities:Â    \n 1.    Data Profiling and AnalysisÂ      Perform detailed data profiling across enterprise datasets using SQL and appropriate analysis tools.Â   Assess data for completeness, validity, accuracy, consistency, timeliness, and uniqueness.Â   Analyze nulls, duplicates, distributions, code values, ranges, outliers, referential relationships, and unexpected patterns.Â   Reconcile data across source systems, master data, enterprise data warehouses, and downstream datasets.Â   Develop repeatable profiling queries and methods that can be reused as data ch",
-      "postedAt": "2026-12-04T13:40:04+00:00",
-      "score": 9,
-      "reasons": [
-        "skill: git",
-        "location: Remote",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "remoteok-1138530",
-      "source": "RemoteOK",
-      "title": "Technical Consultant Business Central Mid Market",
-      "company": "Ramp",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530",
-      "tags": [
-        "consulting",
-        "design",
-        "saas",
-        "embedded",
-        "sys admin",
-        "technical",
-        "customer support",
-        "testing",
-        "travel",
-        "accounting",
-        "finance",
-        "microsoft",
-        "exec",
-        "ops",
-        "legal",
-        "medical",
-        "recruiter",
-        "engineer",
-        "full time",
-        "digital nomad"
-      ],
-      "description": "  About Ramp   Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.  The problems are high-stakes, data-dense, and unforgiving.  We hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what youâve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome.  The median Ramp customer saves 7.5% and grows revenue 16% in their first year â far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.  If you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it.    About the Role  Technical Consultants are on the frontlines establishing partnerships with Ramp customers and act as a liaison between customers and our internal technical teams. Youâll partner with Customer Activation to identify, prioritize, an",
-      "postedAt": "2026-12-04T00:00:16+00:00",
-      "score": 9,
-      "reasons": [
-        "skill: git",
-        "location: Remote",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "remoteok-1138529",
-      "source": "RemoteOK",
-      "title": "Technical Consultant S 4HANA Enterprise",
-      "company": "Ramp",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529",
-      "tags": [
-        "consulting",
-        "design",
-        "saas",
-        "embedded",
-        "sys admin",
-        "technical",
-        "customer support",
-        "testing",
-        "dev",
-        "travel",
-        "accounting",
-        "finance",
-        "exec",
-        "legal",
-        "medical",
-        "recruiter",
-        "engineer",
-        "full time",
-        "digital nomad"
-      ],
-      "description": "  About Ramp   Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.  The problems are high-stakes, data-dense, and unforgiving.  We hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what youâve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome.  The median Ramp customer saves 7.5% and grows revenue 16% in their first year â far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.  If you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it.    About the Role  Technical Consultants are on the frontlines establishing partnerships with Ramp customers and act as a liaison between customers and our internal technical teams. Youâll partner with Customer Activation and Account Management to i",
-      "postedAt": "2026-12-04T00:00:09+00:00",
-      "score": 9,
-      "reasons": [
-        "skill: git",
-        "location: Remote",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "remoteok-1138524",
-      "source": "RemoteOK",
-      "title": "Underground Transmission Engineer - U.S. Remote",
-      "company": "AECOM",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-underground-transmission-engineer-u-s-remote-aecom-1138524",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-underground-transmission-engineer-u-s-remote-aecom-1138524",
-      "tags": [
-        "customer support"
-      ],
-      "description": " Company Description   Work with Us. Change the World.   At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the worldâs most complex challenges and build legacies for future generations.  There has never been a better time to be at AECOM. With accelerating infrastructure investment worldwide, our services are in great demand. We invite you to bring your bold ideas and big dreams and become part of a global team of over 50,000 planners, designers, engineers, scientists, digital innovators, program and construction managers and other professionals delivering projects that create a positive and tangible impact around the world.  We're one global team driven by our common purpose to deliver a better world. Join us.  Job Description   Job Description   AECOM is seeking an  U/G Transmission Engineer  to join our growing Energy practice in a  remote role based anywhere in the United States  . This position offers the opportunity to support the des",
-      "postedAt": "2026-12-03T14:40:13+00:00",
-      "score": 9,
-      "reasons": [
-        "skill: git",
-        "location: Remote",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "arbeitnow-support-engineer-last-mile-delivery-lille-upline-nord-139490",
+      "id": "arbeitnow-senior-software-engineer-c-net-azure-ratingen-257322",
       "source": "Arbeitnow",
-      "title": "Support Engineer - Last Mile Delivery (f/m/d)",
-      "company": "Decathlontechnology",
-      "location": "Lille, Upline, Nord",
-      "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/support-engineer-last-mile-delivery-lille-upline-nord-139490",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/support-engineer-last-mile-delivery-lille-upline-nord-139490",
+      "title": "(Senior) Software Engineer C#/.NET & Azure (m/w/d)",
+      "company": "HyPlus Technology GmbH",
+      "location": "Ratingen, Nordrhein-Westfalen, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/senior-software-engineer-c-net-azure-ratingen-257322",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/senior-software-engineer-c-net-azure-ratingen-257322",
       "tags": [
-        "Engineering"
+        "HyPlus Solutions"
       ],
-      "description": "&lt;h3 data-path-to-node=&quot;4&quot;&gt;&lt;strong data-path-to-node=&quot;4&quot; data-index-in-node=&quot;0&quot;&gt;Notre équipe Ship &amp;amp; Back recherche un·e Support Engineer (f/m/d) en CDI basé·e à Lille.&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;Au cœur de la Value Chain de Decathlon, l&#39;équipe Last Mile Delivery propulse l&#39;expérience sportive au niveau supérieur en garantissant une livraison fluide, rapide et fiable partout dans le monde. Composée d&#39;une dizaine de passionné·es du produit et de la tech, notre mission est d&#39;optimiser le cœur battant de la logistique e-commerce à travers 3 produits clés : Shipperbox (tracking et étiquettes transporteurs), RPM (référentiel des points relais) et Trackbox (assure la livraison des commandes e-commerce, leur suivi et leur performance). En rejoignant notre équipe à taille humaine, tu prendras le lead du support fonctionnel sur un périmètre stratégique, avec l&#39;ambition de garantir une performance de livraison sans faille pour des millions d&#39;utilisateur·rices.&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;TA FUTURE CONTRIBUTION&lt;/strong&gt;&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Animer et piloter le support fonctionnel et techniq",
-      "postedAt": 1796496932,
-      "score": 9,
-      "reasons": [
-        "title: node",
-        "skill: node"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-software-development-engineer-sap-fullstack-lille-upline-nord-paris-paris-375878",
-      "source": "Arbeitnow",
-      "title": "Senior Software Development Engineer SAP Fullstack (f/m/d)",
-      "company": "Decathlontechnology",
-      "location": "Lille, Upline, Nord; Paris, Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/senior-software-development-engineer-sap-fullstack-lille-upline-nord-paris-paris-375878",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/senior-software-development-engineer-sap-fullstack-lille-upline-nord-paris-paris-375878",
-      "tags": [
-        "Engineering"
-      ],
-      "description": "&lt;h3&gt;&lt;strong&gt;Notre équipe SAP delivery recherche un·e Senior software engineer basé·e à Lille ou Paris.&amp;nbsp;&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;Chez Decathlon, nous sommes guidés par notre sens qui est &quot;Move People through the wonders of sports&quot;. Notre mission est d&#39;inspirer et de permettre aux gens d&#39;entreprendre et d&#39;enrichir leur parcours sportif, qu&#39;ils soient curieux ou exigeants, débutants ou professionnels. Grâce à une conception innovante des produits, à des initiatives de développement durable et à un engagement en faveur de la satisfaction des clients sur tous les canaux, nous visons à révolutionner la façon dont les gens vivent le sport.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Au sein du domaine &lt;strong&gt;Value Chain Engineering Cross&lt;/strong&gt;, l&#39;équipe &lt;strong&gt;SAP DELIVERY&lt;/strong&gt; agit comme un centre d’expertise en intégrant les best practices et en mobilisant son expertise pour structurer et améliorer continuellement les processus de delivery, notamment lors du développement, du test et du déploiement des solutions SAP. Elle travaille en collaboration étroite avec tous les domaines de la Val",
-      "postedAt": 1796496932,
+      "description": "  Über uns:   HyPlus ist Dein Wegbegleiter im digitalen Wandel. Gemeinsam mit unseren Kund:innen entwickeln wir strukturiert, partnerschaftlich und mit klarem Fokus auf nachhaltigen Mehrwert, deren digitale DNA.  Wir begleiten Unternehmen von der Anforderungsanalyse über Architektur, Softwareentwicklung und Implementierung bis hin zum Betrieb. Mit rund 800 Kolleg:innen in Deutschland, Polen, Litauen, Rumänien und Indien verbinden wir technologische Exzellenz mit Branchenkompetenz in Automotive, Handel, Banken &amp; Versicherungen sowie dem öffentlichen Sektor.    Wir begrüßen Bewerberinnen und Bewerber, die sich bereits mit modernen KI-gestützten Entwicklungstools und generativer KI beschäftigen oder Interesse daran haben, diese sinnvoll in ihren Arbeitsalltag zu integrieren. Den reflektierten Einsatz von KI sehen wir als wertvolle Ergänzung zu technischem Know-how und eigenständigem Denken.      Konzeption und Entwicklung moderner Anwendungen für Web, Mobile, Desktop und Cloud mit aktiver Einbringung eigener Ideen    Arbeit in abwechslungsreichen Projekten mit unterschiedlichen Branchen und fachlichen Domänen sowie viel Gestaltungsspielraum    Enge Zusammenarbeit in agilen Scrum-T",
+      "postedAt": 1796646700,
       "score": 9,
       "reasons": [
         "title: software engineer",
@@ -823,60 +699,60 @@
       ]
     },
     {
-      "id": "arbeitnow-senior-sales-engineer-dach-switzerland-78500",
+      "id": "arbeitnow-fullstack-software-developer-java-angular-nuremberg-245555",
       "source": "Arbeitnow",
-      "title": "Senior Sales Engineer, DACH",
-      "company": "Horizon3Ai",
-      "location": "Switzerland",
-      "url": "https://www.arbeitnow.ch/jobs/companies/horizon3ai/senior-sales-engineer-dach-switzerland-78500",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/horizon3ai/senior-sales-engineer-dach-switzerland-78500",
+      "title": "Fullstack Software Developer (m/w/d) – Java, Angular",
+      "company": "isento GmbH",
+      "location": "Nuremberg",
+      "url": "https://www.arbeitnow.com/jobs/companies/isento-gmbh/fullstack-software-developer-java-angular-nuremberg-245555",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/isento-gmbh/fullstack-software-developer-java-angular-nuremberg-245555",
       "tags": [
-        "Sales"
+        "Software Development"
       ],
-      "description": "  Get to Know Us   Horizon3 is a fast-growing cybersecurity company dedicated to the mission of enabling organizations to proactively find and fix and verify exploitable attack vectors before criminals exploit them. Our flagship product, the NodeZeroTM platform, delivers production-safe autonomous pentests and other key assessment operations that scale across the largest internal, external, cloud, and hybrid cloud environments. NodeZero has been adopted by organizations of all sizes, from small educational institutions to government agencies and Global 100 enterprises. It is used by ITOps/SecOps teams, consulting pentesters, and MSSPs and MSPs.   We are a fusion of former U.S. Special Operations cyber operators, startup engineers, and formerly frustrated cybersecurity practitioners. We're committed to helping solve our common security problems: ineffective security tools, false positives resulting in alert fatigue, blind spots, \"checkbox” security culture, cybersecurity skills shortage, and the long lead time and expense of hiring outside consultants. Collectively, we are a team of learn it alls, committed to a culture of respect, collaboration, ownership, and results.     What You",
-      "postedAt": 1796452812,
+      "description": " Deine Rolle  Du möchtest Software ganzheitlich entwickeln und das Zusammenspiel aus modernem Frontend und stabiler Backend-Architektur aktiv prägen? Dann bist Du bei isento genau richtig.  Als Fullstack Developer verbindest Du interaktive Benutzeroberflächen in Angular und TypeScript mit performanten Services in Java und Spring Boot. Dabei geht es um moderne Cloudanwendungen, durchdachte APIs und datengetriebene Architekturen, die wir im Team konzipieren, automatisiert testen und zuverlässig betreiben.  Du arbeitest dabei in unseren eigenen, eingespielten Entwicklungsteams an anspruchsvollen Kundenprojekten oder unseren eigenen Produkten. Bei isento hast du kurze Wege und den Freiraum, Deine eigenen Ideen einzubringen und mitzugestalten.  Deine Aufgaben bei isento    Mit Deinem crossfunktionalen Team entwickelst Du eine Cloudanwendung zur Digitalisierung und Automatisierung zentraler Geschäftsprozesse    Du begleitest Deine Features über den gesamten Lebenszyklus: von der technischen Konzeption und Entwicklung über automatisierte Tests bis hin zum Deployment und Monitoring    Verständlicher Code, Unit- und Integrationstests, Code Reviews, Wissensaustausch und Pair Programming gehö",
+      "postedAt": 1796646676,
       "score": 9,
       "reasons": [
-        "title: node",
-        "skill: node"
+        "title: frontend",
+        "skill: git"
       ]
     },
     {
-      "id": "remoteok-1138559",
-      "source": "RemoteOK",
-      "title": "Principal Software Engineer, Runtime (Seattle Preferred)",
-      "company": "Docker",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-runtime-seattle-preferred-docker-1138559",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-runtime-seattle-preferred-docker-1138559",
+      "id": "arbeitnow-software-engineer-net-woerden-145203",
+      "source": "Arbeitnow",
+      "title": "Software Engineer (.NET)",
+      "company": "CCS Connects",
+      "location": "Woerden, Utrecht, Nederland",
+      "url": "https://www.arbeitnow.nl/jobs/companies/ccs-connects/software-engineer-net-woerden-145203",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/ccs-connects/software-engineer-net-woerden-145203",
       "tags": [
-        "programming"
+        "Development"
       ],
-      "description": "  About Docker   Docker is the platform at the center of how intelligent software gets built. For more than a decade, Docker has helped millions of developers and thousands of organizations build, ship, and run software consistently across any environment. Today, Docker extends that same trust to the AI era.  Docker Hardened Images  form the foundation agentic code is built on, local and cloud  Docker Sandboxes  isolate where agents run, and  Docker AI Governance  sets enterprise-wide policy. Together, they give builders and organizations the confidence to adopt any model, tool, or agent without compromising security, governance, or control.   _______________________________________________________________________     The Role   The Runtime is the common layer that runs and manages workloads, like sandboxed AI agents, for local and cloud sandboxes. It aims to expand over time to solve for other products adding more functionality as needed. This gives users a common experience and feature-set across products and allows product teams at Docker to deliver features more quickly. To achieve this the Runtime is an extensible platform designed to be robust and multiplatform from the start",
-      "postedAt": "2026-12-04T08:40:03+00:00",
-      "score": 8,
+      "description": "  Your Mission    As a Software Engineer at CCS, you'll play a key role in our modernization journey—bridging legacy systems with future-ready solutions. You’ll help deliver innovative, high-quality software that transforms how our clients operate. Modernization is not just about adopting new technologies—it’s about continuously improving how we build, learn, and grow. You love experimenting, learning by doing, and inspiring others to raise the bar.     What You’ll Do     You’ll join a team focused on modernizing our insurance back-office systems—critical components in our clients' ecosystems. Your main focus will be on  SureCore , our next-gen solution that works in tandem with  Level , our trusted legacy platform. This hybrid approach lets us evolve system functionality domain by domain. You enjoy working at the intersection of old and new tech, and you thrive on technical challenges that require creativity and collaboration.        Your Skills &amp; Experience    &nbsp;    Must-have:   &nbsp;    Strong experience with .NET    Hands-on knowledge of Domain-Driven Design (DDD)    Comfortable with Docker and container orchestration    Proficient in GitHub for version control and col",
+      "postedAt": 1796646703,
+      "score": 9,
       "reasons": [
         "title: software engineer",
-        "posted this week"
+        "skill: git"
       ]
     },
     {
-      "id": "remoteok-1138546",
-      "source": "RemoteOK",
-      "title": "Sr DevOps Engineer",
-      "company": "BeyondTrust",
-      "location": "Canada Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-devops-engineer-beyondtrust-1138546",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-sr-devops-engineer-beyondtrust-1138546",
+      "id": "arbeitnow-senior-embedded-software-engineer-delft-160576",
+      "source": "Arbeitnow",
+      "title": "Senior Embedded Software Engineer",
+      "company": "Qualinx",
+      "location": "Delft, Zuid-Holland, Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/qualinx/senior-embedded-software-engineer-delft-160576",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/qualinx/senior-embedded-software-engineer-delft-160576",
       "tags": [
-        "programming"
+        "Firmware"
       ],
-      "description": " BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. \n Our culture of flexibility, trust, and continual learning means you will be recognized for your growth, and for the impact you make on our success. You will be surrounded by people who challenge, support, and inspire you to be the best version of yourself. \n  The Role  \n As a Sr DevOps Engineer in our Software Engineering department, you will collaborate with our Engineering and Technical Support teams. We are looking for a passionate and motivated Senior Dev Ops Engineer who enjoys the challenge of solving tough problems in a dynamic environment. This individual thrives at problem solving, getting to the root cause within software or the environment in which it runs, and is motivated by doing what is right for our products and our customers. \n  What Youâll Do  \n \n Work directly with the engineering team, quality assurance, and operations professionals to determine requirements and implement solutions to maintain the operations of cloud products. \n Continually maintain detailed tracking of work activities, risk, and futu",
-      "postedAt": "2026-12-04T04:40:11+00:00",
-      "score": 8,
+      "description": "  Join our cutting-edge start-up adventure!    Who are we?     Join the Revolution in GNSS and IoT Connectivity   At&nbsp; Qualinx , we’re not just building chips, we’re engineering the future fabric of the connected world. As a pioneering semiconductor scale-up, we’re transforming how devices connect, communicate, and operate through our ground-breaking Digital RF technology. Our mission goes beyond ultra-low power GNSS: we’re redefining what’s possible in adaptive, scalable, and intelligent connectivity for the Internet of Things.  Born from deep-tech innovation at TU Delft, our team of visionary engineers and bold thinkers is tackling the toughest challenges in GNSS and IoT, starting with power consumption and expanding into dynamic, context-aware solutions that adapt to any environment or use case. We’ve already achieved what many thought impossible: the world’s most advanced GNSS chipset. But that’s just the beginning.  At Qualinx, we believe that the future of connectivity lies in precision, efficiency, and adaptability. Our ambition is to become the invisible thread that seamlessly interconnects billions of devices: powering a smarter, more responsive world.     What Sets Us",
+      "postedAt": 1796646702,
+      "score": 9,
       "reasons": [
         "title: software engineer",
-        "posted this week"
+        "skill: git"
       ]
     }
   ]

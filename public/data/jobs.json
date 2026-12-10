@@ -1,8 +1,8 @@
 {
-  "scannedAt": "2026-12-09T18:42:33.189Z",
+  "scannedAt": "2026-12-10T20:36:18.009Z",
   "profileHeadline": "Software developer open to remote and Kenya-based roles",
   "sourceErrors": [],
-  "count": 31,
+  "count": 26,
   "jobs": [
     {
       "id": "remoteok-1138680",
@@ -360,23 +360,31 @@
       ]
     },
     {
-      "id": "arbeitnow-senior-net-developer-luzern-315308",
-      "source": "Arbeitnow",
-      "title": "Senior .NET Developer",
-      "company": "SwissPeak Partners GmbH",
-      "location": "Luzern, Luzern, Switzerland",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-net-developer-luzern-315308",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-net-developer-luzern-315308",
+      "id": "remoteok-1138786",
+      "source": "RemoteOK",
+      "title": "Partnerships Manager",
+      "company": "Deblock",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-partnerships-manager-deblock-1138786",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-partnerships-manager-deblock-1138786",
       "tags": [
-        "Software Engineering"
+        "exec",
+        "finance",
+        "ruby",
+        "ads",
+        "mobile",
+        "marketing",
+        "golang"
       ],
-      "description": " Wir suchen einen erfahrenen Senior .NET Developer für ein etabliertes Schweizer IT-Dienstleistungsunternehmen im Raum Bern. Du arbeitest in einem motivierten SCRUM-Team an anspruchsvollen Kundenprojekten und übernimmst Verantwortung für Architektur, Codequalität und technische Entscheidungen.     Aufgaben       Entwicklung und Weiterentwicklung von Backend-Services und APIs auf Basis von .NET Core    Mitarbeit an Frontend-Komponenten mit Blazor oder Razor    Design und Umsetzung von Microservices- und Integrationsarchitekturen    Sicherstellung von Codequalität durch automatisierte Tests und Code Reviews    Aktive Mitgestaltung von Architekturentscheidungen im Team               Anforderungen       Mehr als 5 Jahre Erfahrung in der Softwareentwicklung mit .NET    Fundierte Kenntnisse in .NET Core, Entity Framework, Blazor und REST APIs    Erfahrung mit Microsoft Azure und Azure DevOps    Kenntnisse in Microservices und Integrationsarchitekturen    Kenntnisse in Kubernetes, Kafka, xUnit oder API Kana von Vorteil    Erfahrung mit agilen Methoden (Scrum, Kanban oder SAFe)    Sehr gute Deutschkenntnisse       Was dich erwartet       Festanstellung bei einem stabilen, finanzstarken Unt",
-      "postedAt": 1796820703,
-      "score": 15,
+      "description": " Deblock is the fastest growing consumer fintech in Europe and is on a mission to give everyone full control of their money. We combine banking-grade compliance with on-chain technology to build a radically better way to save, spend and invest across euros and digital assets.  Weâre building a fully integrated on-chain bank: a current account and card, a self-custodial wallet in the same app, stablecoin rails, investment products, and our own compliance and risk infrastructure. Weâre authorised as an EMI by the ACPR and were the first French fintech licensed under MiCA by the AMF. Since launching in France in 2024, weâve expanded across the EEA and weâre just getting started.   ð¨âð» What youâll be working on  Build and run a B2B2C partner pipeline: source brands, negotiate performance-based deals, launch co-marketing campaigns, and decide renewals on retention and revenue per user.  Grow and activate our affiliate and ambassador programmes. Recruit, reactivate and reward the people who bring in users who activate and stay.  Build an influencer programme across France and Italy, from large names to niche creators, with clear cost and quality targets for every partne",
+      "postedAt": "2026-12-09T00:00:17+00:00",
+      "score": 18,
       "reasons": [
-        "title: frontend",
-        "title: software engineer",
-        "skill: rest api"
+        "title: react",
+        "skill: react",
+        "skill: git",
+        "location: Remote",
+        "posted this week"
       ]
     },
     {
@@ -452,11 +460,10 @@
       ],
       "description": "  Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA, Microsoft, and Salesforce, rely on Grafana Labs. We are a 100% remote company with team members across 40+ countries, backed by leading investors including Lightspeed Venture Partners, Sequoia Capital, GIC, Coatue, J.P. Morgan, CapitalG, and Lead Edge Capital. Learn more at    grafana.com    and follow us on    LinkedIn    and    X    .  \n Weâre scaling fast and staying true to what makes us different: an open-source legacy, a global collaborative culture, and a passion for meaningful work. Our team thrives in an innovation-driven environment where transparency, autonomy, and trust fuel ",
       "postedAt": "2026-12-07T03:00:05+00:00",
-      "score": 12,
+      "score": 10,
       "reasons": [
         "title: software engineer",
-        "location: Remote",
-        "posted this week"
+        "location: Remote"
       ]
     },
     {
@@ -472,127 +479,98 @@
       ],
       "description": "  Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA, Microsoft, and Salesforce, rely on Grafana Labs. We are a 100% remote company with team members across 40+ countries, backed by leading investors including Lightspeed Venture Partners, Sequoia Capital, GIC, Coatue, J.P. Morgan, CapitalG, and Lead Edge Capital. Learn more at    grafana.com    and follow us on    LinkedIn    and    X    .  \n Weâre scaling fast and staying true to what makes us different: an open-source legacy, a global collaborative culture, and a passion for meaningful work. Our team thrives in an innovation-driven environment where transparency, autonomy, and trust fuel ",
       "postedAt": "2026-12-07T02:40:04+00:00",
-      "score": 12,
+      "score": 10,
       "reasons": [
         "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-software-engineer-in-machine-learning-zurich-455295",
+      "source": "Arbeitnow",
+      "title": "Software Engineer in Machine Learning",
+      "company": "Cradlebio",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/cradlebio/software-engineer-in-machine-learning-zurich-455295",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/cradlebio/software-engineer-in-machine-learning-zurich-455295",
+      "tags": [
+        "Software"
+      ],
+      "description": " This is Cradle  Proteins are the molecular machines of life, used for many therapeutic, diagnostic, chemical, agricultural and food applications. Designing and optimizing proteins takes a lot of expert knowledge and manual effort, through the use of custom computational and biological tools.   Machine learning is revolutionizing this space, by enabling high-fidelity protein models. At Cradle, we are building ML systems for lab-in-the-loop protein discovery and optimization. Our SaaS platform is used in production by half of the 30 largest pharma companies, the top 2 industrial biotech firms, and the top 3 ag-tech companies, with lab validation across 30+ partnerships.  We're an experienced team of just over 100 people. We've built many successful products before and have enough funding for multiple years of runway. We are distributed across three offices in Amsterdam, Boston, and Zurich, alongside a few remote colleagues.  We offer our employees a very competitive salary, a generous equity stake in the company and a wide range of benefits and career progression opportunities.    The role of Software Engineer in ML sits at the intersection of applied ML research and our production ",
+      "postedAt": 1796884817,
+      "score": 10,
+      "reasons": [
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "remoteok-1138817",
+      "source": "RemoteOK",
+      "title": "Field Marketing Associate",
+      "company": "Skydio",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-field-marketing-associate-skydio-1138817",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-field-marketing-associate-skydio-1138817",
+      "tags": [
+        "infosec",
+        "technical",
+        "customer support",
+        "dev",
+        "marketing",
+        "travel",
+        "exec",
+        "finance",
+        "admin",
+        "ops",
+        "sales",
+        "golang",
+        "medical",
+        "full time",
+        "digital nomad"
+      ],
+      "description": " Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession to empower a broader, more diverse audience of drone users, from  utility inspectors  to  first responders ,  soldiers in battlefield scenarios , and  beyond .   About the role:  We're seeking an enthusiastic and skilled Field Marketing Associate to serve as one of the faces of Skydio's marketing roadshow. You'll be one half of a two-person roadshow team, working alongside a Field Marketing Manager who leads the team's day-to-day operations and equipment. You'll travel across your region in our roadshow vehicle to support field marketing events, deliver product demos, and engage with customers and partners. The ideal candidate brings technical aptitude, strong interpersonal skills, and a passion for showing off cutting-edge drone technology.  This is a frontline marketing role. You'll be in front of prospective customers, showcasing technology live and sometimes on yo",
+      "postedAt": "2026-12-09T16:00:11+00:00",
+      "score": 9,
+      "reasons": [
+        "skill: git",
         "location: Remote",
         "posted this week"
       ]
     },
     {
-      "id": "remoteok-1138728",
+      "id": "remoteok-1138807",
       "source": "RemoteOK",
-      "title": "Full Stack Java Engineer",
-      "company": "Miratech",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728",
-      "tags": [
-        "programming"
-      ],
-      "description": " Company Description  Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small players, we stay at the leading edge of technology, remain nimble even as a global leader, and create technology that helps our clients further enhance their business. We are a values-drivenÂ organizationÂ and our culture of Relentless Performance has enabled over 99% ofÂ Miratech'sÂ engagements to succeed by meeting or exceeding our scope, schedule, and/or budgetÂ objectivesÂ since ourÂ inceptionÂ in 1989.Â  \nMiratech has coverage across 5 continents andÂ operatesÂ in over 25 countries around the world. Miratech retainsÂ nearly 1000Â full-time professionals, and our annual growth rate exceeds 25%.  Job Description  We are looking for a  Full Stack Engineer  to design, develop, and support scalable cloud-native applications that power Workforce Management (WFM), Customer Experience (CX), and operational business processes. You will use Java and Spring Boot to develop scalable backend se",
-      "postedAt": "2026-12-07T19:20:08+00:00",
-      "score": 11,
-      "reasons": [
-        "title: full stack",
-        "skill: git",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "remoteok-1138632",
-      "source": "RemoteOK",
-      "title": "Staff Software Engineer, Developer Success",
-      "company": "Twilio",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-developer-success-twilio-1138632",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-developer-success-twilio-1138632",
-      "tags": [
-        "programming"
-      ],
-      "description": "   Who we areÂ   \n At Twilio, weâre shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to Â hundreds of thousands of businessesÂ  and empower millions of developers worldwide to craft personalized customer experiences. \n Our dedication to  remote-first work , and strong culture of connection and global inclusion means that no matter your location, youâre part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, weâre acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.  .  \n  Hiring and how we work  \n We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!Â  \n Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.  .        See yourself at Twilio  \n Join the team as Twilio's next Staff Software Engineer for Stytch, where you'll shape the next generation of identity products. \n  About the job  \n The",
-      "postedAt": "2026-12-06T00:20:04+00:00",
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-software-engineer-berlin-105256",
-      "source": "Arbeitnow",
-      "title": "Senior Software Engineer",
-      "company": "Coinbase",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/coinbase/senior-software-engineer-berlin-105256",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/coinbase/senior-software-engineer-berlin-105256",
-      "tags": [
-        "Engineering - Backend"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Coinbase is seeking experienced backend engineers to join our team to build out the next generation of crypto-forward prod",
-      "postedAt": 1796831729,
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-software-engineer-backend-identity-international-73701",
-      "source": "Arbeitnow",
-      "title": "Senior Software Engineer, Backend (Identity International)",
-      "company": "Affirm",
+      "title": "ðï¸Affiliate Manager Sales Manager Job Code 179582160868857",
+      "company": "Coconut",
       "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/affirm/senior-software-engineer-backend-identity-international-73701",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/affirm/senior-software-engineer-backend-identity-international-73701",
+      "url": "https://remoteOK.com/remote-jobs/remote-affiliate-manager-sales-manager-job-code-179582160868857-coconut-1138807",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-affiliate-manager-sales-manager-job-code-179582160868857-coconut-1138807",
       "tags": [
-        "Checkout"
+        "dev",
+        "exec",
+        "technical",
+        "customer support",
+        "testing",
+        "marketing",
+        "web dev",
+        "video",
+        "api",
+        "microsoft",
+        "excel",
+        "sales",
+        "medical",
+        "recruiter",
+        "full time",
+        "digital nomad"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;Affirm’s Identity team is mission-critical to the customer checkout experience. When a customer chooses Affirm, one of the first steps is an identity check, and our ability to make the right decision directly impacts conversion, revenue, fraud exposure, and regulatory compliance.&amp;nbsp;Our team owns Identity for all markets outside North America, playing a key role in Affirm’s international expansion. We are responsible for KYC, user lifecycle management, and identity decisioning across multiple regulatory environments. This work is about shaping how Affirm adapts its core Identity platform to new market dynamics, customer expectations, and compliance requirements.&lt;/p&gt;\n&lt;p&gt;We are a team of six engineers based across Spain and Poland. We are looking for a Senior Software Engineer who can turn ambiguous business and customer problems into reliable, well-designed technical solutions.&lt;/p&gt;\n&lt;p&gt;In this role",
-      "postedAt": 1796831720,
-      "score": 10,
+      "description": " At Coconut ð¥¥, we connect founders and businesses with top-tier remote talent while prioritizing meaningful, reliable partnerships. We believe success happens when everyone wins. Clients achieve their goals, and our virtual professionals find purpose and growth in their work. We're currently looking for top talent to fill the role below:   Role: Affiliate Manager / Sales Manager  Monthly Rate: $1800-2200  Availability:Â  40 hours/week  Time Zone: PST  ==================================================  To streamline your application, please carefully review and complete ALL THREE items below before proceeding to the application form.    What to Prepare:  1ï¸â£ English Proficiency Rating â You will need to enter your CEFR English proficiency level in the application form. If youâre unsure of your rating, you can take a quick assessment here: EF SET Quick Check.  2ï¸â£ Coconut VA Profile (Resume) â Before submitting your application, please create your Coconut VA profile using this template: Coconut VA Profile Template. â ï¸â ï¸â ï¸ YOUR RESUME MUST FOLLOW THIS FORMAT AND SHOULD BE IN ENGLISH. This is a test of how keen you are with details and how well you follow ",
+      "postedAt": "2026-12-09T08:00:08+00:00",
+      "score": 9,
       "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-remote-software-test-engineer-bern-497135",
-      "source": "Arbeitnow",
-      "title": "Software Test Engineer",
-      "company": "SwissPeak Partners GmbH",
-      "location": "Remote job · Remote",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-497135",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-497135",
-      "tags": [
-        "Software Engineering",
-        "Remote"
-      ],
-      "description": " Wir rekrutieren einen Software Test Engineer (m/w/d) für ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt.  Du testest im Sprint mit und verantwortest gleichzeitig die Teststrategie, das Testkonzept und die Testplanung. Du koordinierst die UAT mit dem Fachbereich und bringst Qualitätsstandards in ein Team, das seine Testing-Reife gerade aufbaut. Der Fokus liegt überwiegend auf manuellem Testing, mit der Möglichkeit, später in die Automatisierung hineinzuwachsen.     Must-have Anforderungen     Mehrjährige Erfahrung im Software-Testing in agilen Umgebungen, sicher im Testfalldesign und in der Erstellung von Testkonzepten    Erfahrung mit Azure DevOps (Boards, Test Plans) oder Jira Xray    Erfahrung im Testing konfigurierter Business-Plattformen, idealerweise Dynamics 365 (CE/CRM) oder Power Platform    Sehr gutes Deutsch und fliessendes Englisch       Nice-to-have Anforderungen     ISTQB Zertifizierung    Kenntnisse in Power Platform oder Azure       Das erwartet dich     Flexibler Homeoffice-Anteil, du entscheidest frei, ob du von zu Hause oder im Büro arbeites",
-      "postedAt": 1796820703,
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-software-engineer-data-rotterdam-307528",
-      "source": "Arbeitnow",
-      "title": "Senior Software Engineer - Data",
-      "company": "All Your BI",
-      "location": "Rotterdam, Zuid-Holland, Netherlands",
-      "url": "https://www.arbeitnow.nl/jobs/companies/all-your-bi/senior-software-engineer-data-rotterdam-307528",
-      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/all-your-bi/senior-software-engineer-data-rotterdam-307528",
-      "tags": [
-        "Products & Labs"
-      ],
-      "description": " Maybe you call yourself a Senior Data Engineer, a Senior Software Engineer, a pipeline architect, a \"why-is-this-TOS-data-a-mess\" specialist… or maybe you just call yourself Sam.    Whatever you call yourself, you'll join Terminal.exe, All Your BI's AI-native data platform for container terminal operators, and build the core of it: the pipelines and data model that turn fragmented, hard-to-trust terminal data into something operators run their day on.    What you get      A salary between €85,000-€99,000 per year, including holiday allowance, based on your experience. We use salary zones, so the range may be lower elsewhere in Europe. If you are applying from outside of the Netherlands, the salary range will be shared before your first interview.        €5,000 a year for your own growth, with a real say in how you spend it.      25 vacation days + the option to buy up to 10 more + local public holidays + the option of a sabbatical up to 4 months.      Two trips abroad a year with the whole team + occasional drinks and team outings.      €500 home-office budget and a great laptop.      A well-earned \"Hey, well done Buddy!\", so now and then.      We're remote-first, but this role is",
-      "postedAt": 1796820697,
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
+        "skill: git",
+        "location: Remote",
+        "posted this week"
       ]
     },
     {
@@ -738,57 +716,56 @@
       ]
     },
     {
-      "id": "remoteok-1138718",
+      "id": "remoteok-1138728",
       "source": "RemoteOK",
-      "title": "Early Years Product Specialist",
-      "company": "NECSWS",
-      "location": "UK Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-early-years-product-specialist-necsws-1138718",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-early-years-product-specialist-necsws-1138718",
+      "title": "Full Stack Java Engineer",
+      "company": "Miratech",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728",
       "tags": [
-        "product"
+        "programming"
       ],
-      "description": " Company Description  Come join us and make a difference in the world!  Discover more at www.necsws.comÂ    NO AGENCIES PLEASE    Role can be remote or Hybrid, Subject to LocationÂ    Job Description  As a Early Years Product Specialist, you will help shape and deliver digital products that support Early Years Funding and related services within a regulated UK public-sector context. You will work across customers, product, design and engineering teams to understand user needs, interpret statutory and operational requirements, and translate them into clear, actionable and testable product requirements.  The role combines strong business analysis practice with domain expertise in Early Years and local authority processes. You will play a key part in ensuring that solutions are user-centred, operationally effective, compliant with relevant statutory guidance, and aligned to product strategy and delivery priorities.  You will contribute across the product lifecycle, from discovery and analysis through to delivery, validation and continuous improvement.   Core Responsibilities    Work with customers, users and internal teams to understand current processes, pain points, policy intent an",
-      "postedAt": "2026-12-07T16:00:35+00:00",
+      "description": " Company Description  Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small players, we stay at the leading edge of technology, remain nimble even as a global leader, and create technology that helps our clients further enhance their business. We are a values-drivenÂ organizationÂ and our culture of Relentless Performance has enabled over 99% ofÂ Miratech'sÂ engagements to succeed by meeting or exceeding our scope, schedule, and/or budgetÂ objectivesÂ since ourÂ inceptionÂ in 1989.Â  \nMiratech has coverage across 5 continents andÂ operatesÂ in over 25 countries around the world. Miratech retainsÂ nearly 1000Â full-time professionals, and our annual growth rate exceeds 25%.  Job Description  We are looking for a  Full Stack Engineer  to design, develop, and support scalable cloud-native applications that power Workforce Management (WFM), Customer Experience (CX), and operational business processes. You will use Java and Spring Boot to develop scalable backend se",
+      "postedAt": "2026-12-07T19:20:08+00:00",
       "score": 9,
       "reasons": [
-        "skill: git",
-        "location: Remote",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "arbeitnow-ai-software-engineer-munich-192565",
-      "source": "Arbeitnow",
-      "title": "AI Software Engineer (m/w/d)",
-      "company": "Cyrus Digital GmbH",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/cyrus-digital-gmbh/ai-software-engineer-munich-192565",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/cyrus-digital-gmbh/ai-software-engineer-munich-192565",
-      "tags": [
-        "Data Scientist"
-      ],
-      "description": "  AI Software Engineer  (m/w/d)    Bis zu 10.000 € OTE   Du liebst AI, baust schon heute eigene Workflows, Automationen oder kleine Applikationen und suchst einen Ort, an dem du dich in diesem Bereich voll entfalten kannst? Dann bist du bei uns richtig. Bei uns baust du Tools, die verändern, wie Menschen im Marketing arbeiten.  Cyrus Digital ist eine Boutique-Agentur für Performance Marketing im E-Commerce. Wir betreuen renommierte D2C-Brands, darunter Luxusbetten24, Pammys, Freiluftkind und viele mehr. Ein großer Teil unserer Arbeit läuft bereits über einen eigenen Stack an AI-Tools, die wir selbst entwickelt haben und täglich einsetzen. Jetzt suchen wir jemanden, der diesen Stack mit uns aufs nächste Level bringt. Das Ziel ist vollständig agentisches Marketing, von der Analyse bis zur fertigen Kampagne.  Du arbeitest direkt mit dem Gründer zusammen, in einem Design-Office im Herzen Schwabings direkt an der LMU, mit allem, was du brauchst, um richtig loszulegen.   Aufgaben     Weiterentwicklung unseres internen Tool-Stacks    Entwicklung neuer AI-gestützter SaaS-Lösungen für agentisches Marketing    Automatisierung und Optimierung unserer Arbeitsabläufe    Verbesserung unserer IT-",
-      "postedAt": 1796826657,
-      "score": 9,
-      "reasons": [
-        "title: software engineer",
+        "title: full stack",
         "skill: git"
       ]
     },
     {
-      "id": "arbeitnow-developpeur-full-stack-ia-h-f-paris-420989",
+      "id": "arbeitnow-developpeurse-web-senior-architecte-cloud-biot-494423",
       "source": "Arbeitnow",
-      "title": "Développeur Full-Stack IA (H/F)",
-      "company": "Meteoria",
-      "location": "Paris, Île-de-France, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/meteoria/developpeur-full-stack-ia-h-f-paris-420989",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/meteoria/developpeur-full-stack-ia-h-f-paris-420989",
+      "title": "Développeur(se) web senior (Architecte Cloud)",
+      "company": "Quantificare - Quartier Latin",
+      "location": "Biot",
+      "url": "https://www.arbeitnow.fr/jobs/companies/quantificare-quartier-latin/developpeurse-web-senior-architecte-cloud-biot-494423",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/quantificare-quartier-latin/developpeurse-web-senior-architecte-cloud-biot-494423",
       "tags": [
-        "Pôle Tech"
+        "Software Development"
       ],
-      "description": " Demande à ChatGPT quel outil choisir pour ton prochain projet. Sa réponse cite certaines marques, en oublie d'autres, et s'appuie sur des sources bien précises.  C'est exactement ce que Meteoria fait : analyser chaque jour plus de 10 millions de prompts pour montrer aux marques ce que les IA disent d'elles.  Tu veux construire, de bout en bout, la plateforme qui aide les marques à comprendre et à influencer les réponses des IA ?  Meteoria recrute son Développeur Full-Stack IA H/F en CDI à Paris.   Meteoria, c'est quoi ?   Chez Meteoria, nous aidons les marques à mesurer et à optimiser leur présence dans les réponses des IA. Notre plateforme est utilisée par des PME, des agences, des scale-ups et de grands groupes internationaux. Elle couvre de nombreux usages : suivi des prompts, réputation, sources, concurrents, recommandations, contenus et rapports. Après la France, nous nous lançons en Europe et en Amérique Latine.   Concrètement, je ferai quoi ?     Développer des fonctionnalités produit de bout en bout, du schéma Prisma au composant React, pour faire avancer la plateforme utilisée par nos clients    Partir du besoin utilisateur avec le Product pour proposer la solution la plu",
-      "postedAt": 1796830289,
+      "description": " QuantifiCare, société innovante, est un acteur incontournable sur la scène internationale en imagerie 3D/2D et recherche clinique. Elle offre une activité de service dédiée aux plus grandes sociétés pharmaceutiques dans le traitement d'imagerie médicale pour les essais cliniques et médecins.    Depuis sa création en 2001, la société s'est rapidement étendue vers l’international avec une implantations aux Etats-Unis.   Nous recrutons un(e) développeur(se) web senior, à temps plein, avec un profil d'architecte cloud, pour concevoir, construire et exploiter des solutions cloud performantes pour nos applications web. Vous serez garant(e) des performances et de leur disponibilité, tout en restant opérationnel(le) sur Node.js et Angular.  Vous rejoindrez l'équipe WebDev et travaillerez au quotidien avec les autres développeurs, le product owner et l'équipe des opérations cliniques, dans le cadre de la direction technique définie par notre CTO. Vous accompagnerez également nos développeurs juniors.   Responsabilités     Contribuer à la conception de notre architecture cloud (calcul, stockage, réseau, API, PostgreSQL) en arbitrant entre performance, disponibilité, sécurité et coût, et con",
+      "postedAt": 1796896851,
+      "score": 9,
+      "reasons": [
+        "title: node",
+        "skill: node"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-front-end-consultant-react-utrecht-194889",
+      "source": "Arbeitnow",
+      "title": "Senior Front End Consultant (React)",
+      "company": "Conflux",
+      "location": "Utrecht, Utrecht, Nederland",
+      "url": "https://www.arbeitnow.nl/jobs/companies/conflux/senior-front-end-consultant-react-utrecht-194889",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/conflux/senior-front-end-consultant-react-utrecht-194889",
+      "tags": [
+        "Divotion"
+      ],
+      "description": "  Leid complexe React-omgevingen naar een hoger niveau.  Als Senior Front-end Development Consultant bij Divotion ben jij inhoudelijk richtinggevend binnen React-trajecten. Je helpt organisaties met complexe front-end vraagstukken en tilt architectuur, schaalbaarheid en codekwaliteit naar enterprise-niveau.  Je combineert technische diepgang met adviesvaardigheden en neemt eigenaarschap in klantomgevingen waar performance, maintainability en lange termijn doorontwikkeling centraal staan.   Wat ga je doen?  Je werkt aan strategische React-trajecten bij klanten waar schaalbaarheid, performance en stabiliteit cruciaal zijn. Je fungeert als technisch sparringpartner voor zowel developers als stakeholders.     Concreet:     Ontwerpen en realiseren van enterprise-grade React-architecturen    Opzetten en bewaken van front-end standaarden en design systems    Implementeren van schaalbare state management-oplossingen (Redux, Zustand, etc.)    Adviseren over tooling, CI/CD, testingstrategie en performance-optimalisatie    Reviewen van code en coachen van collega-developers    Samenwerken met backend, UX en DevOps op architectuurniveau    Actief bijdragen aan knowledge sharing binnen Divotion",
+      "postedAt": 1796905881,
       "score": 9,
       "reasons": [
         "title: react",
@@ -796,60 +773,22 @@
       ]
     },
     {
-      "id": "arbeitnow-developpeur-web-junior-cloud-data-h-f-biot-158789",
-      "source": "Arbeitnow",
-      "title": "Développeur web junior (Cloud & Data) H/F",
-      "company": "Quantificare - Quartier Latin",
-      "location": "Biot",
-      "url": "https://www.arbeitnow.fr/jobs/companies/quantificare-quartier-latin/developpeur-web-junior-cloud-data-h-f-biot-158789",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/quantificare-quartier-latin/developpeur-web-junior-cloud-data-h-f-biot-158789",
+      "id": "remoteok-1138822",
+      "source": "RemoteOK",
+      "title": "Senior Platform Engineer, Postgres Branching",
+      "company": "ClickHouse",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-platform-engineer-postgres-branching-clickhouse-1138822",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-platform-engineer-postgres-branching-clickhouse-1138822",
       "tags": [
-        "Software Development"
+        "programming"
       ],
-      "description": " QuantifiCare, société innovante, est un acteur incontournable sur la scène internationale en imagerie 3D/2D et recherche clinique. Elle offre une activité de service dédiée aux plus grandes sociétés pharmaceutiques dans le traitement d'imagerie médicale pour les essais cliniques et médecins.    Depuis sa création en 2001, la société s'est rapidement étendue vers l’international avec une implantations aux Etats-Unis.   Nous recrutons un(e) développeur(se) web junior, à temps plein en CDI pour développer les fonctionnalités de nos applications web et traiter des données dans le cloud (Node.js, Angular, PostgreSQL, AWS), avec l'appui de l'équipe WebDev.  Vous travaillerez au quotidien avec les développeurs, le product owner et l'équipe des opérations cliniques.   POSTES ET MISSIONS   Développer et maintenir des fonctionnalités de nos applications web (back end Node.js, front end Angular), avec du code testé et des pull requests.  Corriger des bugs et investiguer leurs causes racines à l'aide des logs, des outils de développement et de la base de données.  Concevoir et exécuter des traitements de données dans le cloud (Lambda, traitements par lots planifiés) qui ingèrent, transforment",
-      "postedAt": 1796826658,
-      "score": 9,
+      "description": " About the Managed Postgres team  The Managed Postgres team is building a high-performance, reliable PostgreSQL service within ClickHouse Cloud. We give developers a familiar PostgreSQL experience, remove operational burden, and connect transactional Postgres workloads with real-time analytics in ClickHouse. The team owns provisioning, high availability, backup and recovery, upgrades, observability, performance, security, and developer experience.    About the role  We are looking for a Senior Platform Engineer to expand the team and push forward the core database branching architecture inside ClickHouse Managed Postgres. In this role, you will drive platform automation, deep observability, system reliability, and large-scale infrastructure operations.  We don't expect you to be an expert in every technology we use. We're looking for engineers with deep expertise in one or more areas of infrastructure engineering, strong software engineering fundamentals, and the curiosity and ability to work across the entire stack.    What you will do    Architect and build the underlying infrastructure, storage layers, and orchestration for instant database branching.    Design and build automat",
+      "postedAt": "2026-12-09T18:40:16+00:00",
+      "score": 8,
       "reasons": [
-        "title: node",
-        "skill: node"
-      ]
-    },
-    {
-      "id": "arbeitnow-graduate-fpga-engineer-2027-start-amsterdam-467154",
-      "source": "Arbeitnow",
-      "title": "Graduate FPGA Engineer (2027 Start)",
-      "company": "Optiverus",
-      "location": "Amsterdam",
-      "url": "https://www.arbeitnow.nl/jobs/companies/optiverus/graduate-fpga-engineer-2027-start-amsterdam-467154",
-      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/optiverus/graduate-fpga-engineer-2027-start-amsterdam-467154",
-      "tags": [
-        "Hardware"
-      ],
-      "description": "&lt;p data-local-id=&quot;6618a4c09482&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot; data-pm-slice=&quot;1 1 []&quot;&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p data-renderer-start-pos=&quot;1&quot; data-local-id=&quot;f161c5e0e159&quot;&gt;As an &lt;span data-highlighted=&quot;true&quot; data-vc=&quot;highlighted-text&quot;&gt;FPGA&lt;/span&gt; Engineer, you’ll work side-by-side with teammates to build real-world applications that power a global trading firm. You’ll create solutions with nanosecond response times, highly parallelized algorithms, and customized low-level networking that solve business challenges effectively and efficiently. Collaborating closely with our business, you’ll have in-depth insight into a problem before developing the solution.&lt;/p&gt;\n&lt;p data-renderer-start-pos=&quot;431&quot; data-local-id=&quot;adba195f4739&quot;&gt;Optiver is building with cutting edge AI technology in the most competitive, data rich landscapes in the world: financial markets. Our &lt;span data-highlighted=&quot;true&quot; data-vc=&quot;highlighted-text&quot;&gt;FPGA&lt;/span&gt; engineers us",
-      "postedAt": 1796799332,
-      "score": 9,
-      "reasons": [
-        "title: node",
-        "skill: node"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-fullstack-developer-hilversum-191966",
-      "source": "Arbeitnow",
-      "title": "Senior Fullstack Developer",
-      "company": "DPG Media",
-      "location": "Hilversum, Noord-Holland, Nederland",
-      "url": "https://www.arbeitnow.nl/jobs/companies/dpg-media/senior-fullstack-developer-hilversum-191966",
-      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/dpg-media/senior-fullstack-developer-hilversum-191966",
-      "tags": [
-        "Online Services - Independer"
-      ],
-      "description": "  As a full-stack developer you work hard on making   Independer.nl   better, faster and responsive. You don't do this alone, but always within one of our 9 (international) scrum teams. Our multidisciplinary teams consist of developers (front and back end), testers, designers and product owners. Together you tackle several major key projects and our ongoing migration to the cloud.  You can count on working with tools and techniques like C#, .NET 10, Angular 19 onwards, TypeScript (JavaScript), Nx and SASS. And after our migration to the cloud we're focusing on Azure, App Services en YAML pipelines.     Specifically:       You want to make a valuable contribution to the website    – you contribute from your expertise, plan and execute own tasks, respect the 'Definition of Ready' and the 'Definition of Done'. You understand stakeholder and customer requirements.       You want to grow your expertise    – we help by providing an environment where you are allowed to make mistakes, a personal growth budget, lots of freedom and colleagues you can learn from.       You strive for predictability &amp; stability    – you deliver reliable, high quality software. You bring working software to",
-      "postedAt": 1796765520,
-      "score": 9,
-      "reasons": [
-        "title: javascript",
-        "skill: javascript"
+        "title: software engineer",
+        "posted this week"
       ]
     }
   ]

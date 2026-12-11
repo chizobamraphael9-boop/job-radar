@@ -1,59 +1,30 @@
 {
-  "scannedAt": "2026-12-10T20:36:18.009Z",
+  "scannedAt": "2026-12-11T21:43:16.796Z",
   "profileHeadline": "Software developer open to remote and Kenya-based roles",
   "sourceErrors": [],
-  "count": 26,
+  "count": 29,
   "jobs": [
     {
-      "id": "remoteok-1138680",
-      "source": "RemoteOK",
-      "title": "Software Engineer",
-      "company": "BHG Financial",
-      "location": "Remote, Florida",
-      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680",
+      "id": "arbeitnow-developpeur-full-stack-java-react-circularity-repair-paris-paris-57506",
+      "source": "Arbeitnow",
+      "title": "Développeur Full Stack (Java/React) - Circularity _ Repair",
+      "company": "Decathlontechnology",
+      "location": "Paris, Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/developpeur-full-stack-java-react-circularity-repair-paris-paris-57506",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/developpeur-full-stack-java-react-circularity-repair-paris-paris-57506",
       "tags": [
-        "dev",
-        "design",
-        "c sharp",
-        "react",
-        "redis",
-        "front end",
-        "education",
-        "full stack",
-        "docker",
-        "technical",
-        "customer support",
-        "testing",
-        "marketing",
-        "web dev",
-        "quality assurance",
-        "finance",
-        "c",
-        "git",
-        "typescript",
-        "api",
-        "microsoft",
-        "exec",
-        "ops",
-        "excel",
-        "stats",
-        "medical",
-        "engineer",
-        "recruiter",
-        "backend",
-        "digital nomad"
+        "Engineering"
       ],
-      "description": " Are you ready to join a growing team that puts a premium on productivity and has an award-winning culture centered around transforming talented employees into effective business leaders? Then BHG Financial is the place for you.&nbsp; \n &nbsp; \n In 2001, we started with an idea, an opportunity, and $25,000. Back then, our focus was strictly â¨on serving those in the medical industry. With healthcare in our heritage, we soon expanded â¨to serve high-earning professionals in many â¨other industries, providing all with leading-edge financial solutions, including our extensive network of community banks. \n &nbsp; \n Today, BHG Financial has firmly established â¨its legacy as a leader in the financial services space. Founded on the philosophy of a better way to borrow, we are dedicated to helping accomplished professionals, small businesses, and institutions build upon their success through innovative financial solutions, a hassle-free process, and personalized concierge service. \n &nbsp; \n Our relentless commitment to the success of our customers is part of what has made BHG Financial thrive. We take a 360-degree view of our customers to tailor the best solutions for their financial",
-      "postedAt": "2026-12-06T16:00:20+00:00",
-      "score": 28,
+      "description": "&lt;p&gt;&lt;/p&gt;\n&lt;h3 class=&quot;first-token&quot; data-path-to-node=&quot;0&quot;&gt;&lt;span class=&quot;&quot;&gt;Notre &lt;/span&gt;&lt;strong data-path-to-node=&quot;0&quot; data-index-in-node=&quot;6&quot;&gt;équipe Repair Digital&lt;/strong&gt; recherche un·e &lt;strong data-path-to-node=&quot;0&quot; data-index-in-node=&quot;43&quot;&gt;Développeur·se Full Stack Senior (Java / React)&lt;/strong&gt; basé·e à &lt;strong data-path-to-node=&quot;0&quot; data-index-in-node=&quot;100&quot;&gt;Lille ou Paris&lt;/strong&gt;.&lt;/h3&gt;\n&lt;p&gt;Au cœur de la stratégie d’économie circulaire de Decathlon, l&#39;équipe Repair Digital a pour objectif de favoriser l’entretien et la réparation des produits sportifs dans nos ateliers grâce à une suite d’applications dédiées. Nous concevons et opérons des expériences à fort impact, tant pour les clients Decathlon que pour les collaborateurs en magasin et atelier.&lt;/p&gt;\n&lt;p&gt;Afin d&#39;accompagner notre passage à l’échelle, nous concevons une nouvelle expérience utilisateur et accélérons son déploiement à l&#39;international.&lt;/p&gt;\n&lt;p&gt;En tant que Développeur Full Stack Senior, vous participerez activement à la concep",
+      "postedAt": 1797015329,
+      "score": 27,
       "reasons": [
         "title: react",
-        "title: software engineer",
         "title: full stack",
+        "title: node",
         "skill: react",
         "skill: git",
-        "location: Remote"
+        "skill: node"
       ]
     },
     {
@@ -292,6 +263,28 @@
       ]
     },
     {
+      "id": "remoteok-1138851",
+      "source": "RemoteOK",
+      "title": "Senior Design Engineer",
+      "company": "Coder Technologies Inc.",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-design-engineer-coder-technologies-inc-1138851",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-design-engineer-coder-technologies-inc-1138851",
+      "tags": [
+        "design"
+      ],
+      "description": "  What you'll do here     Make our design system legible to AI: tokens, component docs and context that agents actually use    Build and maintain the skills, rules and context files that make agent-written UI follow that system by default    Enable designers and engineers to ship simple UI changes on their own, with no other human in the loop without compromising quality    Review AI-generated frontend code critically. When it falls short, fix the skill, the  AGENTS.md  or guardrail, not just the PR    Build prototypes with AI and take them from idea or mockup to merged PR, stepping in by hand when needed. Partner closely with frontend engineers    Own accessibility: automated checks where possible, hands-on fixes where not    Add craft to the product through motion and micro-interactions that make Coder a joy to use    Partner closely with Product Designers and own selected projects end to end     What we're looking for     5+ years building production web interfaces, with a portfolio of shipped work that shows both design and engineering craft    Strong React, TypeScript and CSS: deep enough to spot what's wrong in AI-written code and fix it by hand. Tailwind and Storybook are a ",
+      "postedAt": "2026-12-10T15:20:17+00:00",
+      "score": 20,
+      "reasons": [
+        "title: frontend",
+        "title: react",
+        "skill: react",
+        "skill: css",
+        "posted this week"
+      ]
+    },
+    {
       "id": "remotive-2091212",
       "source": "Remotive",
       "title": "Produktspezialist:in (German-speaking)",
@@ -388,6 +381,87 @@
       ]
     },
     {
+      "id": "arbeitnow-full-stack-software-engineer-map-route-london-112039",
+      "source": "Arbeitnow",
+      "title": "Full Stack Software Engineer - Map & Route",
+      "company": "Wayve",
+      "location": "London, United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/wayve/full-stack-software-engineer-map-route-london-112039",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/wayve/full-stack-software-engineer-map-route-london-112039",
+      "tags": [
+        "Vehicle SW Engineering"
+      ],
+      "description": "         Before the detail, here's the challenge you'd help us solve.    We build the embodied intelligence that moves real vehicles safely, and the ecosystem a billion machines will run on in the future. Very few people in AI can say this. Every role here, whatever the team, plugs into that.    Here’s what this particular role covers.      🛠️ About our Map &amp; Route Team   Our Map &amp; Route team sits within Wayve’s Automotive Platforms division in Vehicle Software Engineering, and builds the geospatial foundations behind our AI driver. Working with global-scale data, the team turns road-network and navigation data into reliable products used across Wayve, building geospatial services and data products to support company operations. We work with our model development, experimentation, and evaluation platforms to build an AI driver that uses maps and navigation data like an expert human driver by using map information to enhance training and evaluation of performance. We are a full-stack team owning mapping end to end, getting to touch work that is infrastructure, data engineering, data science, backend and frontend.      🧠 Your day-to-day     Build full-stack applications and",
+      "postedAt": 1797014414,
+      "score": 18,
+      "reasons": [
+        "title: frontend",
+        "title: software engineer",
+        "title: full stack"
+      ]
+    },
+    {
+      "id": "arbeitnow-software-engineer-repair-engineering-paris-paris-115330",
+      "source": "Arbeitnow",
+      "title": "Software Engineer - REPAIR [Engineering] (f/m/d)",
+      "company": "Decathlontechnology",
+      "location": "Paris, Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/software-engineer-repair-engineering-paris-paris-115330",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/software-engineer-repair-engineering-paris-paris-115330",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;h2 data-pm-slice=&quot;1 1 []&quot;&gt;Notre équipe REPAIR recherche un·e Software Engineer (f/m/d) en alternance basé·e à Paris (27 Canal)&lt;/h2&gt;\n&lt;p&gt;Au cœur de la transition écologique de Decathlon, l&#39;équipe Circularity / REPAIR développe les solutions digitales qui accompagnent l&#39;entretien et la réparation des équipements sportifs en magasin comme à la maison. Notre équipe a un impact direct sur la durée de vie de nos produits et la réduction de notre empreinte environnementale à l&#39;échelle mondiale. Ton défi : contribuer à bâtir des applications performantes, durables et intuitives pour rendre le sport durable et accessible au plus grand nombre !&lt;/p&gt;\n&lt;h3&gt;TA FUTURE CONTRIBUTION&lt;/h3&gt;\n&lt;p&gt;Intégré·e au sein de l&#39;une de nos feature teams et accompagné·e au quotidien par ton tuteur / ta tutrice et tes coéquipier·ères, tu participeras pleinement à la vie de l&#39;équipe tout en montant progressivement en compétence en lien avec ton programme de formation :&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;&lt;strong&gt;Développement Full Stack :&lt;/strong&gt; Participer à la conception, au développement et à la m",
+      "postedAt": 1797015329,
+      "score": 15,
+      "reasons": [
+        "title: software engineer",
+        "title: full stack",
+        "skill: git"
+      ]
+    },
+    {
+      "id": "arbeitnow-mission-critical-software-engineer-angular-schiphol-rijk-95150",
+      "source": "Arbeitnow",
+      "title": "Mission Critical Software Engineer (Angular)",
+      "company": "Schubergphilis",
+      "location": "Schiphol-Rijk",
+      "url": "https://www.arbeitnow.nl/jobs/companies/schubergphilis/mission-critical-software-engineer-angular-schiphol-rijk-95150",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/schubergphilis/mission-critical-software-engineer-angular-schiphol-rijk-95150",
+      "tags": [
+        "Technology"
+      ],
+      "description": "&lt;blockquote&gt;Build the software that keeps Schuberg Philis running.&lt;/blockquote&gt;\n&lt;p&gt;At Schuberg Philis, we design, build, and run mission-critical systems that our customers rely on every day. From infrastructure to cloud-native platforms, we build every layer for reliability. We work shoulder to shoulder with our customers so their most important operations keep running, however complex the challenge.&lt;/p&gt;\n&lt;p&gt;Our own organization needs that same care. Our backbone team is a small, tightly knit DevOps team responsible for the digital core of Schuberg Philis: the applications our colleagues in sales, finance, and people planning use every day. We&#39;re looking for a senior frontend developer who&#39;ll help this team build better software and raise how we develop it.&lt;/p&gt;\n&lt;p&gt;What you will do&lt;/p&gt;\n&lt;p&gt;You&#39;ll work in a DevOps team where everyone keeps a wide overview and shares responsibility for the result.&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Build and improve frontend applications for our digital core with modern Angular.&lt;/li&gt;\n&lt;li&gt;Work directly with colleagues in sales, finance, and people planning to turn their needs into",
+      "postedAt": 1797004522,
+      "score": 15,
+      "reasons": [
+        "title: frontend",
+        "title: software engineer",
+        "skill: git"
+      ]
+    },
+    {
+      "id": "arbeitnow-remote-senior-voice-routing-specialist-amsterdam-35365",
+      "source": "Arbeitnow",
+      "title": "Senior Voice Routing Specialist",
+      "company": "Talk360",
+      "location": "Remote job · Remote",
+      "url": "https://www.arbeitnow.nl/jobs/companies/talk360/remote-senior-voice-routing-specialist-amsterdam-35365",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/talk360/remote-senior-voice-routing-specialist-amsterdam-35365",
+      "tags": [
+        "Product",
+        "Remote"
+      ],
+      "description": "  The Challenge   We connect over 500’000 callers in 190 countries: that represents 36,000 calling corridors and over 100 million calling minutes. We work with various global suppliers optimising for call quality. It’s complex. Each calling corridor has its own quality quirks and legal and regulatory rules to work within. We want someone to own call quality and routing holistically across all of it: routing daily to optimize what's happening right now, while watching the data for the long-term trends that tell us where to fix things next.    A failed call is not a metric to us. It's someone not hearing their mother's voice or its an important business call that fails. We also have real ambitions to scale calling well beyond where we are today, so this complexity isn't going anywhere. It's only going to grow.    Talk360 has been profitable since 2025, expanding beyond our core calling app into embedded, B2B2C calling for partners. We are lean, around 30 people globally, spread across the Netherlands, South Africa, Nigeria, Suriname, Turkey, Egypt, Kenya, Ukraine, and beyond. That means this role has real scope from day one: no layers between you and the decisions that matter, and no",
+      "postedAt": 1797003086,
+      "score": 12,
+      "reasons": [
+        "location: Remote",
+        "location: Kenya",
+        "location: Africa"
+      ]
+    },
+    {
       "id": "remoteok-1138762",
       "source": "RemoteOK",
       "title": "Platform Software Engineer - Staff/Principal",
@@ -400,11 +474,10 @@
       ],
       "description": " At Seeq, we develop advanced analytics solutions for industrial process data, enabling companies in pharmaceuticals, energy, and manufacturing to derive actionable insights. Our innovative products integrate cutting-edge technologies and data-processing capabilities, connecting to complex data sources and delivering impactful analytics.Â   As a fully remote company, Seeq fosters collaboration using tools like Zoom, Slack, and our own Qube Virtual Office. With a focus on agile principles, our team of talented engineers is dedicated to building products that exceed customer expectations while nurturing a supportive, collaborative environment.Â   Â    What You Will Do  As a Software Engineer - Platform, you will be instrumental in designing and building our internal platform:Â  the infrastructure and services that other engineering teams at Seeq use to deploy and operate our software products. Working as a key technical leader, you will collaborate closely with cross-functional teams including product management and fellow engineers to architect and implement robust and secure internal platform components.Â  Â  You will focus on enhancing the internal platform to provide common servi",
       "postedAt": "2026-12-08T09:20:21+00:00",
-      "score": 12,
+      "score": 10,
       "reasons": [
         "title: software engineer",
-        "location: Remote",
-        "posted this week"
+        "location: Remote"
       ]
     },
     {
@@ -420,11 +493,10 @@
       ],
       "description": "   Who we areÂ   \n At Twilio, weâre shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to Â hundreds of thousands of businessesÂ  and empower millions of developers worldwide to craft personalized customer experiences. \n Our dedication to  remote-first work , and strong culture of connection and global inclusion means that no matter your location, youâre part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, weâre acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.  .  \n  Hiring and how we work  \n We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!Â  \n Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.  .        See yourself at Twilio  \n Join the team as Twilioâs next Architect on our Data Substrate team \n Â  \n  About the job  \n Twilio runs on data, and the platform underneath it is e",
       "postedAt": "2026-12-08T03:00:16+00:00",
-      "score": 12,
+      "score": 10,
       "reasons": [
         "title: software engineer",
-        "location: Remote",
-        "posted this week"
+        "location: Remote"
       ]
     },
     {
@@ -440,68 +512,113 @@
       ],
       "description": "   Who we areÂ   \n At Twilio, weâre shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to Â hundreds of thousands of businessesÂ  and empower millions of developers worldwide to craft personalized customer experiences. \n Our dedication to  remote-first work , and strong culture of connection and global inclusion means that no matter your location, youâre part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, weâre acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.  .  \n  Hiring and how we work  \n We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!Â  \n Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.  .        See yourself at Twilio  \n Join the team as our next Staff Software Engineer in the Enterprise AI Engineering team. \n  About the job  \n Twilio is undergoing a major business tran",
       "postedAt": "2026-12-08T02:20:12+00:00",
-      "score": 12,
+      "score": 10,
       "reasons": [
         "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-software-engineering-manager-london-162125",
+      "source": "Arbeitnow",
+      "title": "Senior Software Engineering Manager",
+      "company": "Connectwise",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/connectwise/senior-software-engineering-manager-london-162125",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/connectwise/senior-software-engineering-manager-london-162125",
+      "tags": [
+        "Product Engineering"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;em&gt;ConnectWise is an industry and Global leading software company&lt;/em&gt;&lt;em&gt; with over 3,000 colleagues in North America, EMEA and APAC. As a community-driven software company dedicated to the success of technology solution providers, our suite helps &lt;/em&gt;&lt;em&gt;over 45,000 of our partners manage their businesses better, sell more efficiently, automate service delivery, and remotely control technology so they can consistently deliver amazing customer experiences.&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;Our company is powered by our connections, our colleagues, and our community. And, we accept all kinds. &lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;Game-changers, innovators, culture-lovers—and humankind.&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;We invite discovery and debate. We recognize key moments as milestones. &lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;We see you and value you for your unique contributions. Our inclusive, positive culture lays the foundation to ensure every colleague is valued for their perspectives and skills, giving you the choice of how YOU make a difference.&lt;/em&gt;&lt;/p&gt;\n&lt;p&g",
+      "postedAt": 1797004524,
+      "score": 10,
+      "reasons": [
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-software-engineering-manager-search-relevance-elasticsearch-448623",
+      "source": "Arbeitnow",
+      "title": "Software Engineering Manager - Search Relevance - Elasticsearch",
+      "company": "Elastic",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.ch/jobs/companies/elastic/software-engineering-manager-search-relevance-elasticsearch-448623",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/elastic/software-engineering-manager-search-relevance-elasticsearch-448623",
+      "tags": [
+        "Platform - Elasticsearch"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.&lt;/p&gt;&lt;/div&gt;&lt;h3&gt;&lt;strong&gt;What is The Role&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;The Elasticsearch Search Relevance team builds the retrieval core of Elasticsearch: lexical, vector and hybrid search, and the relevance features on top of them. Our current priorities are making ES|QL the primary query interface for search, making vector search cheaper at scale (quantization, disk-resident indexes, automatic tuning), improving hybrid retrieval beyond today&#39;s fusion methods, and making relevance",
+      "postedAt": 1796961324,
+      "score": 10,
+      "reasons": [
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "remoteok-1138848",
+      "source": "RemoteOK",
+      "title": "Business Operations & Admin Coordinator",
+      "company": "D2B",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848",
+      "tags": [
+        "hr",
+        "coordinator",
+        "customer support",
+        "marketing",
+        "accounting",
+        "payroll",
+        "finance",
+        "php",
+        "admin",
+        "exec",
+        "content writing",
+        "ops",
+        "sales",
+        "ecommerce",
+        "shopify"
+      ],
+      "description": "   Position\t\t\t\t: Business Operations &amp; Admin CoordinatorÂ   Salary\t\t\t\t: PHP 65,000 - PHP 75,000  Working Hours &amp; Conditions: Observing AU business hours  Holidays\t\t\t\t: Observing AU holidays    ROLE OVERVIEW:  Our Client is a well-established, artisanal group of food, wine, and hospitality businesses spanning certified organic fresh food production, a signature restaurant and cooking school, and a biodynamic vineyard. With a 20-year legacy and a passionate team of around 20 staff at peak, the group is poised for growth as the Owner shifts focus toward hands-on agricultural operations. As the Business Operations &amp; Administration Coordinator, you will act as the Ownerâs trusted \"left hand,\" taking full ownership of finance administration, HR support, product coordination, and digital marketing so the entire business runs seamlessly across every channel.     RESPONSIBILITIES:   Track supplier bills, invoices, and payments across multiple business entities in Xero, organizing records for external bookkeepers and accountants while chasing missing documentation.  Compile clear weekly and monthly summaries of sales, costs, inventory, and outstanding items using Xero, Lightspe",
+      "postedAt": "2026-12-10T08:01:04+00:00",
+      "score": 9,
+      "reasons": [
+        "skill: git",
         "location: Remote",
         "posted this week"
       ]
     },
     {
-      "id": "remoteok-1138691",
+      "id": "remoteok-1138826",
       "source": "RemoteOK",
-      "title": "Senior Software Engineer - Databases SRE | Gemany | Remote",
-      "company": "Grafana Labs",
-      "location": "Europe",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-gemany-remote-grafana-labs-1138691",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-gemany-remote-grafana-labs-1138691",
+      "title": "Forward Deployed Product Manager New Verticals",
+      "company": "Midstream Health",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826",
       "tags": [
-        "devops"
+        "product manager",
+        "exec",
+        "sys admin",
+        "dev",
+        "travel",
+        "finance",
+        "c",
+        "senior",
+        "ops",
+        "medical",
+        "engineer",
+        "digital nomad"
       ],
-      "description": "  Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA, Microsoft, and Salesforce, rely on Grafana Labs. We are a 100% remote company with team members across 40+ countries, backed by leading investors including Lightspeed Venture Partners, Sequoia Capital, GIC, Coatue, J.P. Morgan, CapitalG, and Lead Edge Capital. Learn more at    grafana.com    and follow us on    LinkedIn    and    X    .  \n Weâre scaling fast and staying true to what makes us different: an open-source legacy, a global collaborative culture, and a passion for meaningful work. Our team thrives in an innovation-driven environment where transparency, autonomy, and trust fuel ",
-      "postedAt": "2026-12-07T03:00:05+00:00",
-      "score": 10,
+      "description": "  Opportunity   We're looking for a Forward Deployed Product Manager to help define what's next for Midstream, identifying and building new product opportunities that expand the value we deliver to health systems.  You'll work directly with CFOs and senior finance leaders at some of the country's largest health systems to understand their most pressing financial challenges, uncover untapped opportunities, and translate those insights into new product capabilities.  This is a true 0-to-1 opportunity for someone who enjoys operating at the intersection of product, business strategy, and customer discovery. You'll have significant ownership in shaping where Midstream goes next, from identifying the right problems to solve to validating and building solutions that can scale across health systems.   How you'll make an impact    Identify and validate new product opportunities   Lead discovery with CFOs and senior finance leaders to develop a deep understanding of their priorities, financial challenges, and unmet needs. Evaluate new market opportunities, validate hypotheses, and build compelling business cases for where Midstream should invest next.   Build trusted relationships with heal",
+      "postedAt": "2026-12-10T00:00:13+00:00",
+      "score": 9,
       "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "remoteok-1138690",
-      "source": "RemoteOK",
-      "title": "Senior Software Engineer - Databases SRE | Sweden | Remote",
-      "company": "Grafana Labs",
-      "location": "Europe",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-sweden-remote-grafana-labs-1138690",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-sweden-remote-grafana-labs-1138690",
-      "tags": [
-        "devops"
-      ],
-      "description": "  Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA, Microsoft, and Salesforce, rely on Grafana Labs. We are a 100% remote company with team members across 40+ countries, backed by leading investors including Lightspeed Venture Partners, Sequoia Capital, GIC, Coatue, J.P. Morgan, CapitalG, and Lead Edge Capital. Learn more at    grafana.com    and follow us on    LinkedIn    and    X    .  \n Weâre scaling fast and staying true to what makes us different: an open-source legacy, a global collaborative culture, and a passion for meaningful work. Our team thrives in an innovation-driven environment where transparency, autonomy, and trust fuel ",
-      "postedAt": "2026-12-07T02:40:04+00:00",
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-software-engineer-in-machine-learning-zurich-455295",
-      "source": "Arbeitnow",
-      "title": "Software Engineer in Machine Learning",
-      "company": "Cradlebio",
-      "location": "Zürich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/cradlebio/software-engineer-in-machine-learning-zurich-455295",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/cradlebio/software-engineer-in-machine-learning-zurich-455295",
-      "tags": [
-        "Software"
-      ],
-      "description": " This is Cradle  Proteins are the molecular machines of life, used for many therapeutic, diagnostic, chemical, agricultural and food applications. Designing and optimizing proteins takes a lot of expert knowledge and manual effort, through the use of custom computational and biological tools.   Machine learning is revolutionizing this space, by enabling high-fidelity protein models. At Cradle, we are building ML systems for lab-in-the-loop protein discovery and optimization. Our SaaS platform is used in production by half of the 30 largest pharma companies, the top 2 industrial biotech firms, and the top 3 ag-tech companies, with lab validation across 30+ partnerships.  We're an experienced team of just over 100 people. We've built many successful products before and have enough funding for multiple years of runway. We are distributed across three offices in Amsterdam, Boston, and Zurich, alongside a few remote colleagues.  We offer our employees a very competitive salary, a generous equity stake in the company and a wide range of benefits and career progression opportunities.    The role of Software Engineer in ML sits at the intersection of applied ML research and our production ",
-      "postedAt": 1796884817,
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
+        "skill: git",
+        "location: Remote",
+        "posted this week"
       ]
     },
     {
@@ -574,148 +691,6 @@
       ]
     },
     {
-      "id": "remoteok-1138780",
-      "source": "RemoteOK",
-      "title": "Paid Media Specialist",
-      "company": "Noventra Group Europe",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-paid-media-specialist-noventra-group-europe-1138780",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-paid-media-specialist-noventra-group-europe-1138780",
-      "tags": [
-        "marketing",
-        "ads",
-        "facebook ads",
-        "google ads"
-      ],
-      "description": " Drive digital growth for Europe's most iconic luxury brands through Meta Ads and Google Ads â as Noventra Group expands across Asia and the Americas.  View Role Brief  [Apply for this Role]    Compensation  $65k â $85k  per year Â· based on experience  Location  Remote  worldwide Â· all time zones  Benefits  EU Standard  holidays Â· leave Â· policy  Schedule  Full / Part  flexible Â· your availability  About Noventra  ## Who We Are &amp; What You'll Do  Noventra Group works with selected brands, retail partners, and commercial channels across Europe, with a focus on retail partnership, product sourcing, brand development, and commercial market expansion.  As our brand partners accelerate their e-commerce and digital presence across new markets, we are hiring experienced Paid Media Specialists to plan, execute, and optimize high-impact paid advertising campaigns across Meta Ads and Google Ads â driving measurable growth for luxury retail brands.  What You'll Do  ## Responsibilities  * Plan, launch, and optimize paid campaigns for luxury retail brands across Meta Ads and Google Ads * Manage significant ad budgets with a focus on ROAS, CPA, and revenue growth * Develop audience",
-      "postedAt": "2026-12-08T18:15:49+00:00",
-      "score": 9,
-      "reasons": [
-        "skill: git",
-        "location: Remote",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "remoteok-1138775",
-      "source": "RemoteOK",
-      "title": "Account Manager, Local Lead Generation",
-      "company": "BAD Marketing",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-account-manager-local-lead-generation-bad-marketing-1138775",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-account-manager-local-lead-generation-bad-marketing-1138775",
-      "tags": [
-        "marketing"
-      ],
-      "description": "  Account Manager, Local Lead Generation (Remote)    Job Description    We're hiring an Account Manager to help local businesses grow with lead generation through Meta, Google, and local SEO. This is a chance to grow your career in digital marketing on a fast-paced team that has fun. If you're organized, good with people, and want to learn, we want to hear from you.    About BAD Marketing    We're a team of 200+ creatives and leaders building one of the world's largest growth marketing agencies. The mission is to help clients grow profitably and give them an unmatched experience while we do it.    We work in local lead generation, e-commerce, and info marketing. This role sits in our Local Lead Generation department. That's where we help automotive shops, home service companies, and other local businesses get more leads and more booked jobs.    We win with bold strategies, and we invest heavily in our people through training, career growth, and a team that works together. Your career fulfillment matters to us just as much as your performance.    About This Role    This is a fully remote, full-time role. You'll report to the District Manager of our Local Lead Generation department. ",
-      "postedAt": "2026-12-08T16:40:35+00:00",
-      "score": 9,
-      "reasons": [
-        "skill: git",
-        "location: Remote",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "remoteok-1138772",
-      "source": "RemoteOK",
-      "title": "Associate Director of Clinical Product Strategy",
-      "company": "Ro",
-      "location": "New York, NY or Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-associate-director-of-clinical-product-strategy-ro-1138772",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-associate-director-of-clinical-product-strategy-ro-1138772",
-      "tags": [
-        "exec",
-        "design",
-        "education",
-        "technical",
-        "customer support",
-        "testing",
-        "marketing",
-        "senior",
-        "legal",
-        "medical",
-        "recruiter",
-        "engineer",
-        "digital nomad"
-      ],
-      "description": " Ro is a direct-to-patient healthcare company with a mission of helping patients achieve their health goals by delivering the easiest, most effective care possible. Ro is the only company to offer nationwide telehealth, labs, and pharmacy services. This is enabled by Ro's vertically integrated platform that helps patients achieve their goals through a convenient, end-to-end healthcare experience spanning from diagnosis, to delivery of medication, to ongoing care. Since 2017, Ro has helped millions of patients in nearly every single county in the United States, including 99% of primary care deserts. \n &nbsp; \n Ro is consistently recognized as a top workplace in Health Care, in New York, and for Women and Parentsâearning more than 20 honors from Fortune, Great Place to Work, and PEOPLE since 2021. In 2026 alone, we ranked in the top 10 among medium workplaces in Health Care and for Women.     As an Associate Director of Clinical Product Strategy, you will help build the next generation of technology-enabled healthcare at Ro. You will bring together deep clinical expertise, product thinking, and a builderâs mindset to identify problems worth solving and turn them into products and",
-      "postedAt": "2026-12-08T16:00:05+00:00",
-      "score": 9,
-      "reasons": [
-        "skill: git",
-        "location: Remote",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "remoteok-1138770",
-      "source": "RemoteOK",
-      "title": "Entry Level Market Specialist ( Full Training Provide",
-      "company": "HILLSIDE ASSETS LIMITED",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770",
-      "tags": [
-        "other",
-        "crypto",
-        "finance",
-        "remote",
-        "remote work",
-        "analyst",
-        "web3",
-        "bitcoin"
-      ],
-      "description": "    Apply URL*    https://hillside-assets.com/work/remoteok     HILLSIDE ASSETS LIMITED is an international company working with digital assets, market research, and data-driven trading solutions. We are building a team of specialists who want to understand how markets operate in practice and develop professional skills in a real market environment.  We are opening an  Entry-Level Market Specialist  position for candidates who are starting their career in the market space and are interested in analytics, market behavior, and structured decision-making. No prior professional experience is required â training and guidance are provided.    Your Responsibilities   Assist in day-to-day market operations with mentor supervision.  Observe and support trading processes on digital asset markets.  Monitor price movements, liquidity, and market signals.  Collect and organize internal data related to market activity.  Review market news, indicators, and price charts.  Work with analytical platforms and internal tools.  Participate in team discussions and gradually develop market intuition.     What We Offer   Opportunity to join an early-stage international company.  Fully remote work â no",
-      "postedAt": "2026-12-08T15:23:45+00:00",
-      "score": 9,
-      "reasons": [
-        "skill: git",
-        "location: Remote",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "remoteok-1138752",
-      "source": "RemoteOK",
-      "title": "Labor Compliance Specialist - Construction",
-      "company": "AECOM",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-labor-compliance-specialist-construction-aecom-1138752",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-labor-compliance-specialist-construction-aecom-1138752",
-      "tags": [
-        "other"
-      ],
-      "description": " Company Description   Work with Us. Change the World.   At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the worldâs most complex challenges and build legacies for future generations.  There has never been a better time to be at AECOM. With accelerating infrastructure investment worldwide, our services are in great demand. We invite you to bring your bold ideas and big dreams and become part of a global team of over 50,000 planners, designers, engineers, scientists, digital innovators, program and construction managers and other professionals delivering projects that create a positive and tangible impact around the world.  We're one global team driven by our common purpose to deliver a better world. Join us.  Job Description   AECOM Hunt Â is seeking a Labor Compliance Specialist to join the Hunt Construction group. This position provides a flexible remote work arrangement and will be supporting the Indianapolis, Indiana office location.",
-      "postedAt": "2026-12-08T06:20:07+00:00",
-      "score": 9,
-      "reasons": [
-        "skill: git",
-        "location: Remote",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "remoteok-1138747",
-      "source": "RemoteOK",
-      "title": "Retail Business Development Manager",
-      "company": "NielsenIQ",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-retail-business-development-manager-nielseniq-1138747",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-retail-business-development-manager-nielseniq-1138747",
-      "tags": [
-        "sales"
-      ],
-      "description": " Company Description  Location: Remote in US, must be based in US at time of application  R26_0027239  #LI-Remote  Job Description  NIQ Product Intelligence (formerly Brandbank) helps retailers and brands deliver accurate, complete and actionable product information across digital and physical commerce. We are seeking a commercially driven Retail Business Development Manager to expand our US retailer network, win new business and help customers unlock the value of trusted product data.  This is a hands-on individual contributor opportunity for a consultative sales professional who thrives on opening doors, building executive relationships and converting complex opportunities into measurable commercial outcomes. You will connect retailer challenges with solutions spanning product content, enriched attributes, data syndication and emerging AI-enabled commerce use cases.   Key responsibilities    Own the full new-business sales cycle, from territory planning, prospecting and discovery through proposal, negotiation and close  Acquire new retail partners across grocery, mass merchandise, convenience, drug, specialty and digital commerce channels  Develop account strategies and multi-thr",
-      "postedAt": "2026-12-08T04:40:09+00:00",
-      "score": 9,
-      "reasons": [
-        "skill: git",
-        "location: Remote",
-        "posted this week"
-      ]
-    },
-    {
       "id": "remoteok-1138728",
       "source": "RemoteOK",
       "title": "Full Stack Java Engineer",
@@ -735,41 +710,99 @@
       ]
     },
     {
-      "id": "arbeitnow-developpeurse-web-senior-architecte-cloud-biot-494423",
+      "id": "arbeitnow-embedded-software-engineer-kerpen-493628",
       "source": "Arbeitnow",
-      "title": "Développeur(se) web senior (Architecte Cloud)",
-      "company": "Quantificare - Quartier Latin",
-      "location": "Biot",
-      "url": "https://www.arbeitnow.fr/jobs/companies/quantificare-quartier-latin/developpeurse-web-senior-architecte-cloud-biot-494423",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/quantificare-quartier-latin/developpeurse-web-senior-architecte-cloud-biot-494423",
+      "title": "Embedded Software Engineer (m/w/d)",
+      "company": "Quaker Houghton",
+      "location": "Kerpen",
+      "url": "https://www.arbeitnow.com/jobs/companies/quaker-houghton/embedded-software-engineer-kerpen-493628",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/quaker-houghton/embedded-software-engineer-kerpen-493628",
       "tags": [
-        "Software Development"
+        "Embedded Systems",
+        "Firmware Development"
       ],
-      "description": " QuantifiCare, société innovante, est un acteur incontournable sur la scène internationale en imagerie 3D/2D et recherche clinique. Elle offre une activité de service dédiée aux plus grandes sociétés pharmaceutiques dans le traitement d'imagerie médicale pour les essais cliniques et médecins.    Depuis sa création en 2001, la société s'est rapidement étendue vers l’international avec une implantations aux Etats-Unis.   Nous recrutons un(e) développeur(se) web senior, à temps plein, avec un profil d'architecte cloud, pour concevoir, construire et exploiter des solutions cloud performantes pour nos applications web. Vous serez garant(e) des performances et de leur disponibilité, tout en restant opérationnel(le) sur Node.js et Angular.  Vous rejoindrez l'équipe WebDev et travaillerez au quotidien avec les autres développeurs, le product owner et l'équipe des opérations cliniques, dans le cadre de la direction technique définie par notre CTO. Vous accompagnerez également nos développeurs juniors.   Responsabilités     Contribuer à la conception de notre architecture cloud (calcul, stockage, réseau, API, PostgreSQL) en arbitrant entre performance, disponibilité, sécurité et coût, et con",
-      "postedAt": 1796896851,
+      "description": " Bei Quaker Houghton ermöglichen wir die wesentlichen Dinge des täglichen Lebens und schaffen neue Wege für eine bessere Zukunft. Als führendes Unternehmen im Bereich Forschung und Entwicklung der Branche vereinen wir mehr als 360 Forschende, Ingenieurinnen und Ingenieure sowie technische Fachkräfte in 11 Innovationszentren weltweit.  Als Teil von Quaker Houghton, einem weltweit führenden Unternehmen für industrielle Prozessflüssigkeiten und -technologien, entwickelt die  Grindaix GmbH  innovative Mess- und Analysesysteme für industrielle Anwendungen im Rahmen unserer  QH FLUID INTELLIGENCE™ -Initiative. Unsere Technologien unterstützen Kundinnen und Kunden dabei, kritische industrielle und chemische Prozesse durch fortschrittliche Sensorik und digitale Lösungen zu überwachen, zu messen und zu optimieren.  Als  Embedded Software Engineer (m/w/d)  arbeiten Sie eng mit unserem Sensor Technology Center of Innovation zusammen und entwickeln Sensorsysteme der nächsten Generation für industrielle Anwendungen in der Fertigung sowie für chemische Prozessanwendungen. Angetrieben durch unsere ambitionierte Digitalisierungs- und Nachhaltigkeitsagenda leisten Sie einen wichtigen Beitrag zu inn",
+      "postedAt": 1796999456,
       "score": 9,
       "reasons": [
-        "title: node",
-        "skill: node"
+        "title: software engineer",
+        "skill: git"
       ]
     },
     {
-      "id": "arbeitnow-senior-front-end-consultant-react-utrecht-194889",
+      "id": "arbeitnow-tech-lead-c-london-163314",
       "source": "Arbeitnow",
-      "title": "Senior Front End Consultant (React)",
-      "company": "Conflux",
-      "location": "Utrecht, Utrecht, Nederland",
-      "url": "https://www.arbeitnow.nl/jobs/companies/conflux/senior-front-end-consultant-react-utrecht-194889",
-      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/conflux/senior-front-end-consultant-react-utrecht-194889",
+      "title": "Tech Lead - C++",
+      "company": "Flowtraders",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/flowtraders/tech-lead-c-london-163314",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/flowtraders/tech-lead-c-london-163314",
       "tags": [
-        "Divotion"
+        "Product Development"
       ],
-      "description": "  Leid complexe React-omgevingen naar een hoger niveau.  Als Senior Front-end Development Consultant bij Divotion ben jij inhoudelijk richtinggevend binnen React-trajecten. Je helpt organisaties met complexe front-end vraagstukken en tilt architectuur, schaalbaarheid en codekwaliteit naar enterprise-niveau.  Je combineert technische diepgang met adviesvaardigheden en neemt eigenaarschap in klantomgevingen waar performance, maintainability en lange termijn doorontwikkeling centraal staan.   Wat ga je doen?  Je werkt aan strategische React-trajecten bij klanten waar schaalbaarheid, performance en stabiliteit cruciaal zijn. Je fungeert als technisch sparringpartner voor zowel developers als stakeholders.     Concreet:     Ontwerpen en realiseren van enterprise-grade React-architecturen    Opzetten en bewaken van front-end standaarden en design systems    Implementeren van schaalbare state management-oplossingen (Redux, Zustand, etc.)    Adviseren over tooling, CI/CD, testingstrategie en performance-optimalisatie    Reviewen van code en coachen van collega-developers    Samenwerken met backend, UX en DevOps op architectuurniveau    Actief bijdragen aan knowledge sharing binnen Divotion",
-      "postedAt": 1796905881,
+      "description": "&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Flow Traders is looking for a Senior C++ Software Engineer (Tech Lead) to lead the architecture of the order execution platform that carries our algorithmic and systematic trading to the market. Order execution is where every trading decision meets the market. Venue connectivity, order lifecycle handling and a deep understanding of exchange behavior directly shape our execution quality and market share, and connectivity is a critical capability for most pillars of our long-term strategy.&lt;/p&gt;\n&lt;p&gt;This is an opportunity to set the technical direction of our ordering system across up to a hundred exchange connectors in traditional finance and digital assets, to drive its global rollout, and to raise the capability of the team around you.&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;/p&gt;\n&lt;h2&gt;What you will do&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Lead development and set the technical direction to scale, standardise and improve our execution pipeline, preserving our market share&lt;/li&gt;\n&lt;li&gt;Strengthen platform stability and performance to enable further expansion of our core ETF business, including a modern benchmark to replace a 10-year-",
+      "postedAt": 1797015329,
       "score": 9,
       "reasons": [
-        "title: react",
-        "skill: react"
+        "title: software engineer",
+        "skill: git"
+      ]
+    },
+    {
+      "id": "arbeitnow-software-engineer-expenses-team-zurich-73807",
+      "source": "Arbeitnow",
+      "title": "Software Engineer - Expenses Team",
+      "company": "BLP Digital AG",
+      "location": "Zurich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/blp-digital-ag/software-engineer-expenses-team-zurich-73807",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/blp-digital-ag/software-engineer-expenses-team-zurich-73807",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "  Join BLP and help make the world’s business processes autonomous!    Our agentic platform helps finance and operations teams worldwide remove manual work from their core business processes, so work runs end-to-end with greater control and significant productivity gains.   Today, over 550 enterprise customers use BLP across 1,300+ deployed projects. In the processes we automate, customers achieve productivity improvements of 5 to 10 times.   To date, BLP remains majority employee-owned, with Goldman Sachs holding a minority stake as a growth investor. Our success is driven by deep expertise in technology and business processes, a superior product with strong product-market fit, reflected in an expanding customer base that includes Fortune 500 companies.   BLP is one of Switzerland's fastest-growing SaaS scale-ups; we are now entering our next phase of growth. From our headquarters on Zürich's Bahnhofstrasse, we're expanding globally, with a growing presence across Europe and North America.    Join us and help make autonomous operations the new standard.        About the role     End-to-end expense automation:  You’d work on a web app, and the BLP company card, where receipts are c",
+      "postedAt": 1797003613,
+      "score": 9,
+      "reasons": [
+        "title: software engineer",
+        "skill: git"
+      ]
+    },
+    {
+      "id": "arbeitnow-software-engineering-consultant-zurich-42483",
+      "source": "Arbeitnow",
+      "title": "Software Engineering Consultant",
+      "company": "Netlight",
+      "location": "Zurich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/netlight/software-engineering-consultant-zurich-42483",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/netlight/software-engineering-consultant-zurich-42483",
+      "tags": [
+        "Zurich"
+      ],
+      "description": " \n  What does it mean to be a Consultant at Netlight?  \n  Join the Netlight Zurich team as a consultant and be a part of shaping the software products and technical solutions of today and tomorrow alongside your colleagues and clients. Our focus is not just on the digital product, but also on the team and the business impact. You'll have the ownership to carve your own career path, choosing from a range of clients and roles based on your personal experience, strengths, interests, and market demand. Our projects encompass a wide technical spectrum, including&nbsp;  AI Engineering, Data Engineering, Cloud Solutions, Infrastructure, DevOps and more.&nbsp;  Instead of predefined roles, we tailor positions to fit individuals.   \n &nbsp; \n  At Netlight, you define your career path, clients you engage with, your role (based on your strengths, interests, and experience), and your connections with mentors, coaches, EDGE networks, and social circles. The possibilities are endless. Come build the future with us at Netlight.  \n   Who you are  \n Relevant&nbsp; Master’s Degree  in Computer Science, IT, Electrical Engineering, Mechanical Engineering, Biomedical Engineering, Business Informatics o",
+      "postedAt": 1796958418,
+      "score": 9,
+      "reasons": [
+        "title: software engineer",
+        "skill: git"
+      ]
+    },
+    {
+      "id": "remoteok-1138839",
+      "source": "RemoteOK",
+      "title": "Staff Software Engineer - Data Platform & Entity Resolution",
+      "company": "6sense",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839",
+      "tags": [
+        "programming"
+      ],
+      "description": "   Our Mission:  \n 6sense's mission is to multiply what matters: growth, retention, and efficiency.Â  We envision a future where companies, teams and people reach their full potential. \n  Our People:  \n People are the heart and soul of 6sense. We serve with passion and purpose. We live by our Being 6sense values of Win as One Team, Stay Curious, Do The Right Thing, Own the Outcome, and Create Belonging. Â Every 6sensor plays a part in deï¬ning the future of our industry-leading technology.Â  6sense is a place where difference-makers roll up their sleeves, take risks, act with integrity, and measure success by the value we create for our customers.Â  We want 6sense to be the best chapter of your career.Â    Staff Software Engineer â Data Platform &amp; Entity Resolution \n  About the Role  \n 6sense's data platform powers our company and people intelligence products, including trusted company and people profiles, the identity graph, and company and people matching. The Core Data team owns the data mastering pipelines, identity resolution systems, and infrastructure that power our products and serve Product, Data Analytics, Customer Success, and Support. \n As a Staff Software Engine",
+      "postedAt": "2026-12-10T03:20:21+00:00",
+      "score": 8,
+      "reasons": [
+        "title: software engineer",
+        "posted this week"
       ]
     },
     {

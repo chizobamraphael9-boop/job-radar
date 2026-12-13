@@ -1,8 +1,8 @@
 {
-  "scannedAt": "2026-12-12T20:26:09.193Z",
+  "scannedAt": "2026-12-13T19:44:04.122Z",
   "profileHeadline": "Software developer open to remote and Kenya-based roles",
   "sourceErrors": [],
-  "count": 26,
+  "count": 25,
   "jobs": [
     {
       "id": "remotive-2091165",
@@ -101,95 +101,43 @@
       ]
     },
     {
-      "id": "remotive-2091137",
+      "id": "remotive-1680495",
       "source": "Remotive",
-      "title": "Senior Data Engineer",
-      "company": "Lemon.io",
-      "location": "LATAM, Europe, USA, Canada, APAC",
-      "url": "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137",
-      "applyUrl": "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137",
+      "title": "Remote Office Assistant",
+      "company": "Coalition Technologies ",
+      "location": "Worldwide",
+      "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
+      "applyUrl": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
       "tags": [
-        ".Net",
-        "android",
-        "apache",
-        "AWS",
-        "azure",
-        "C",
-        "C#",
-        "C++",
-        "data science",
-        "fullstack",
-        "golang",
-        "ios",
-        "java",
-        "javascript",
+        "CSS",
+        "excel",
+        "frontend",
+        "git",
+        "html",
+        "illustrator",
         "magento",
-        "node.js",
+        "photoshop",
         "php",
-        "python",
-        "react",
-        "ruby/rails",
-        "scala",
         "shopify",
-        "sql",
-        "swift",
-        "UI/UX",
         "wordpress",
-        "blockchain",
-        "AI/ML",
-        "automation",
-        "project management",
-        "react native",
-        "rust",
-        "unity",
-        "electron",
-        "spring",
-        "data analysis",
-        "laravel",
-        "Ethereum",
-        "graphic design",
-        "Typescript ",
-        "angular ",
-        "GCP",
-        "firebase",
-        "Snowflake",
-        "Site Reliability",
-        "Symfony",
-        "next.js",
-        "infrastructure",
-        "flutter"
+        "MySQL",
+        "startup",
+        "responsive",
+        "themes",
+        "bootstrap",
+        "insurance",
+        "jQuery",
+        "Ajax"
       ],
-      "description": "  Lemon.io  helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. \n   \n New roles for Senior React Full-stack Engineers come in all the time, and several are open right now. \n     \n  Two ways to work with clients  \n \n  Contract:  most roles are contract-based. You join the client’s team and work as part of it. \n  Direct hire:  some clients hire engineers full-time, and we support you through the process. \n \n   \n Because companies trust our vetting, applying through  Lemon.io  is often a shortcut. You get to the client faster than going through their full hiring process on your own. \n     \n  What you get  \n \n Competitive rate, based on your seniority and skills \n We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences. \n Flexible schedule. Work async or with a small overlap with the team’s hours. \n No micromanagement, no screen trackers \n Direct work with clients, most of them with technical backgrounds \n Ongoing support from your application throu",
-      "postedAt": "2026-11-11T18:39:59",
-      "score": 27,
-      "reasons": [
-        "title: react",
-        "title: javascript",
-        "title: node",
-        "skill: javascript",
-        "skill: react",
-        "skill: node"
-      ]
-    },
-    {
-      "id": "remoteok-1138851",
-      "source": "RemoteOK",
-      "title": "Senior Design Engineer",
-      "company": "Coder Technologies Inc.",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-design-engineer-coder-technologies-inc-1138851",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-design-engineer-coder-technologies-inc-1138851",
-      "tags": [
-        "design"
-      ],
-      "description": "  What you'll do here     Make our design system legible to AI: tokens, component docs and context that agents actually use    Build and maintain the skills, rules and context files that make agent-written UI follow that system by default    Enable designers and engineers to ship simple UI changes on their own, with no other human in the loop without compromising quality    Review AI-generated frontend code critically. When it falls short, fix the skill, the  AGENTS.md  or guardrail, not just the PR    Build prototypes with AI and take them from idea or mockup to merged PR, stepping in by hand when needed. Partner closely with frontend engineers    Own accessibility: automated checks where possible, hands-on fixes where not    Add craft to the product through motion and micro-interactions that make Coder a joy to use    Partner closely with Product Designers and own selected projects end to end     What we're looking for     5+ years building production web interfaces, with a portfolio of shipped work that shows both design and engineering craft    Strong React, TypeScript and CSS: deep enough to spot what's wrong in AI-written code and fix it by hand. Tailwind and Storybook are a ",
-      "postedAt": "2026-12-10T15:20:17+00:00",
-      "score": 20,
+      "description": " Coalition Technologies is seeking a reliable, detail-oriented, and highly organized Remote Office Assistant to support administrative, bookkeeping, billing, reporting, data entry, and internal operations tasks. This role is ideal for someone with strong communication skills, discretion, attention to detail, and a willingness to learn and grow within a fast-paced remote work environment. \n As an Office Assistant, you will help support daily administrative operations, assist with entry-level bookkeeping, organize client documents, support internal reporting, and help maintain accurate company records. This position offers strong growth potential for the right candidate, including opportunities for advancement within the Accounting team or other departments. \n We are looking for talented and diligent candidates who perform well on our skills assessments. Strong skills test performance may be considered even if a candidate does not meet every preferred experience or educational background requirement. \n   \n  Why Join Coalition Technologies?  \n Coalition Technologies is committed to delivering high-quality work for our clients while providing our team with a fun, thriving, innovative, ",
+      "postedAt": "2026-12-11T20:18:13",
+      "score": 21,
       "reasons": [
         "title: frontend",
-        "title: react",
-        "skill: react",
+        "skill: html",
         "skill: css",
+        "skill: git",
+        "location: Remote",
         "posted this week"
       ]
     },
@@ -222,6 +170,27 @@
       ]
     },
     {
+      "id": "remoteok-1138851",
+      "source": "RemoteOK",
+      "title": "Senior Design Engineer",
+      "company": "Coder Technologies Inc.",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-design-engineer-coder-technologies-inc-1138851",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-design-engineer-coder-technologies-inc-1138851",
+      "tags": [
+        "design"
+      ],
+      "description": "  What you'll do here     Make our design system legible to AI: tokens, component docs and context that agents actually use    Build and maintain the skills, rules and context files that make agent-written UI follow that system by default    Enable designers and engineers to ship simple UI changes on their own, with no other human in the loop without compromising quality    Review AI-generated frontend code critically. When it falls short, fix the skill, the  AGENTS.md  or guardrail, not just the PR    Build prototypes with AI and take them from idea or mockup to merged PR, stepping in by hand when needed. Partner closely with frontend engineers    Own accessibility: automated checks where possible, hands-on fixes where not    Add craft to the product through motion and micro-interactions that make Coder a joy to use    Partner closely with Product Designers and own selected projects end to end     What we're looking for     5+ years building production web interfaces, with a portfolio of shipped work that shows both design and engineering craft    Strong React, TypeScript and CSS: deep enough to spot what's wrong in AI-written code and fix it by hand. Tailwind and Storybook are a ",
+      "postedAt": "2026-12-10T15:20:17+00:00",
+      "score": 18,
+      "reasons": [
+        "title: frontend",
+        "title: react",
+        "skill: react",
+        "skill: css"
+      ]
+    },
+    {
       "id": "remoteok-1138786",
       "source": "RemoteOK",
       "title": "Partnerships Manager",
@@ -244,6 +213,88 @@
       "reasons": [
         "title: react",
         "skill: react",
+        "skill: git",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-frontend-engineer-gn-berlin-379460",
+      "source": "Arbeitnow",
+      "title": "Senior Frontend Engineer (gn)",
+      "company": "Ingestro",
+      "location": "Berlin, Berlin, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/ingestro/senior-frontend-engineer-gn-berlin-379460",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/ingestro/senior-frontend-engineer-gn-berlin-379460",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "    What will you do       Take a leading role in building the  frontend of our new data platform from scratch (0→1) , shaping how non-technical users interact with complex data workflows    Own the  frontend architecture and user experience  of the platform, making pragmatic decisions that balance speed and long-term scalability    Build and ship  high-quality, production-ready features  using React and TypeScript    Rapidly  prototype, iterate, and improve  complex user flows for data onboarding and pipeline configuration    Actively  challenge product and design decisions , taking ownership of making the product intuitive and usable    Define and evolve  frontend patterns, component architecture, and state management approaches     Collaborate closely with Product, Design, and Backend to turn high-level problems into  working solutions     Drive  code quality  through hands-on development, code reviews, and pairing    Spend a significant portion of your time  writing production code and building core features yourself     Guide and support other frontend engineers through  hands-on collaboration and technical leadership           What are we looking for?        5+ years of exper",
+      "postedAt": 1797165090,
+      "score": 15,
+      "reasons": [
+        "title: frontend",
+        "title: react",
+        "skill: react"
+      ]
+    },
+    {
+      "id": "arbeitnow-staff-software-engineer-100549",
+      "source": "Arbeitnow",
+      "title": "Staff Software Engineer",
+      "company": "Xometryeurope",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/xometryeurope/staff-software-engineer-100549",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/xometryeurope/staff-software-engineer-100549",
+      "tags": [
+        "Product",
+        "EU"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Xometry (NASDAQ: XMTR) powers the industries of today and tomorrow by connecting the people with big ideas to the manufacturers who can bring them to life. Xometry’s digital marketplace gives manufacturers the critical resources they need to grow their business while also making it easy for buyers at Fortune 1000 companies to tap into global manufacturing capacity.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;\n&lt;p data-pm-slice=&quot;1 3 []&quot;&gt;We are seeking a &lt;strong&gt;Staff Software Engineer&amp;nbsp;&lt;/strong&gt;for EMEA to provide hands-on technical expertise and architectural leadership for a key platform critical to the company&#39;s success, such as Buyer Experience, Partner Experience, Pricing, Quality, Sourcing, or Logistics.&lt;/p&gt;\n&lt;p&gt;This is a senior individual contributor position focused on building fast, reliable, and customer-centric solutions through AI-driven engineering. The role requires influencing multiple teams across the organization, setting technical direction, driving engineering excellence, and ensuring that technology decisions support both customer expectations and business objectives",
+      "postedAt": 1797112519,
+      "score": 13,
+      "reasons": [
+        "title: software engineer",
+        "skill: git",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-web-developer-full-time-berlin-377627",
+      "source": "Arbeitnow",
+      "title": "Web Developer | Full Time (m/w/d)",
+      "company": "CONROO GmbH",
+      "location": "Berlin · Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/conroo-gmbh/web-developer-full-time-berlin-377627",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/conroo-gmbh/web-developer-full-time-berlin-377627",
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "description": "  🚧 Picture logistics that run like clockwork – fast, smart, and seamless.   Autonomous logistics does not start with self-driving trucks. It starts with CONROO.  At CONROO, we are building an intelligent infrastructure that drives terminals and depots towards autonomy by connecting truck drivers, terminals, and depots through continuous data flows. We replace manual and paper-based processes with real-time, data-driven workflows, turning chaos into connected systems and making truck handling fully digital.  Every step we automate today lays the foundation for terminals and depots to operate autonomously tomorrow.   We are CONROO and we are driving logistics to autonomy.   💼  About This Role   As the Web Developer, you’ll be driving the CONROO web app forward – our central platform used daily by terminal operators, truckers, trucking companies, and internal operations teams.  Embedded in a focused cross-functional team, you'll own features end-to-end: from scoping with product through to production. The web app is becoming an increasingly foundational part of CONROO's product and is growing fast and you'll have real latitude to shape how it evolves. If you like building things th",
+      "postedAt": 1797103832,
+      "score": 13,
+      "reasons": [
+        "title: web developer",
+        "skill: git",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-software-engineer-backend-75553",
+      "source": "Arbeitnow",
+      "title": "Software Engineer, Backend",
+      "company": "Sevenroomsuk",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/sevenroomsuk/software-engineer-backend-75553",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/sevenroomsuk/software-engineer-backend-75553",
+      "tags": [
+        "351 In-Store R&D"
+      ],
+      "description": "&lt;h2&gt;&lt;strong&gt;About the team&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;Restaurants run on a stack of tools that rarely talk to each other: one for delivery, another for online orders, another for reservations, another for loyalty, and a till that knows nothing about any of them. The same guest can look like three different customers across three different systems.&lt;/p&gt;\n&lt;p&gt;DashOS is DoorDash&#39;s platform for fixing that. It connects marketplace ordering, direct ordering, reservations, loyalty, guest management, marketing and point of sale around one shared view of the guest, so every product gets smarter as the others are used. DoorDash launched DashOS publicly at Dash Forward in September 2026, and from 2027 more than 80,000 restaurants on leading POS and middleware partners.&lt;/p&gt;\n&lt;p&gt;DashOS Engineering brings together engineers from across DoorDash, Deliveroo and Wolt into one global organisation, led from London. Our teams cover reservations and guest CRM, digital ordering and omnichannel loyalty, POS and self-order kiosks, AI-powered marketing and Voice AI, and the shared data and integration platforms that connect them. Each team owns its own roadmap. ",
+      "postedAt": 1797134123,
+      "score": 13,
+      "reasons": [
+        "title: software engineer",
         "skill: git",
         "location: Remote"
       ]
@@ -288,37 +339,18 @@
       ]
     },
     {
-      "id": "remoteok-1138762",
-      "source": "RemoteOK",
-      "title": "Platform Software Engineer - Staff/Principal",
-      "company": "Seeq",
-      "location": "Canada Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-platform-software-engineer-staff-principal-seeq-1138762",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-platform-software-engineer-staff-principal-seeq-1138762",
+      "id": "arbeitnow-senior-software-engineer-integration-and-deployment-all-genders-320617",
+      "source": "Arbeitnow",
+      "title": "Senior Software Engineer – Integration and Deployment (All Genders)",
+      "company": "Skdse",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-software-engineer-integration-and-deployment-all-genders-320617",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/skdse/senior-software-engineer-integration-and-deployment-all-genders-320617",
       "tags": [
-        "programming"
+        "Minerva Frontline"
       ],
-      "description": " At Seeq, we develop advanced analytics solutions for industrial process data, enabling companies in pharmaceuticals, energy, and manufacturing to derive actionable insights. Our innovative products integrate cutting-edge technologies and data-processing capabilities, connecting to complex data sources and delivering impactful analytics.Â   As a fully remote company, Seeq fosters collaboration using tools like Zoom, Slack, and our own Qube Virtual Office. With a focus on agile principles, our team of talented engineers is dedicated to building products that exceed customer expectations while nurturing a supportive, collaborative environment.Â   Â    What You Will Do  As a Software Engineer - Platform, you will be instrumental in designing and building our internal platform:Â  the infrastructure and services that other engineering teams at Seeq use to deploy and operate our software products. Working as a key technical leader, you will collaborate closely with cross-functional teams including product management and fellow engineers to architect and implement robust and secure internal platform components.Â  Â  You will focus on enhancing the internal platform to provide common servi",
-      "postedAt": "2026-12-08T09:20:21+00:00",
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "remoteok-1138742",
-      "source": "RemoteOK",
-      "title": "Architect, Software Engineering",
-      "company": "Twilio",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-architect-software-engineering-twilio-1138742",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-architect-software-engineering-twilio-1138742",
-      "tags": [
-        "programming"
-      ],
-      "description": "   Who we areÂ   \n At Twilio, weâre shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to Â hundreds of thousands of businessesÂ  and empower millions of developers worldwide to craft personalized customer experiences. \n Our dedication to  remote-first work , and strong culture of connection and global inclusion means that no matter your location, youâre part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, weâre acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.  .  \n  Hiring and how we work  \n We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!Â  \n Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.  .        See yourself at Twilio  \n Join the team as Twilioâs next Architect on our Data Substrate team \n Â  \n  About the job  \n Twilio runs on data, and the platform underneath it is e",
-      "postedAt": "2026-12-08T03:00:16+00:00",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge the future of European and national security through cutting-edge, AI-driven technology and unmatched engineering precision. As a premier defence technology company, our mission is clear: to equip NATO Allies and their partners &amp;nbsp;with next-generation autonomous defence platforms and advanced AI-driven software built to perform in the world’s most demanding environments.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;We believe that true security stems from relentless innovation. By combining elite engineering talent with agile technology and an AI-native operational culture, Stark turns complex defence challenges into field-tested, multi-domain solutions.&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;&lt;strong&gt;&lt;span style=&quot;font-family: helvetica, arial, sans-serif;&quot;&gt;WHY JOIN US&lt;/span&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li style=&quot;font-size: 12",
+      "postedAt": 1797112516,
       "score": 10,
       "reasons": [
         "title: software engineer",
@@ -402,56 +434,18 @@
       ]
     },
     {
-      "id": "arbeitnow-commercial-account-executive-uki-359440",
+      "id": "arbeitnow-senior-software-engineer-search-engineering-elasticsearch-465486",
       "source": "Arbeitnow",
-      "title": "Commercial Account Executive - UKI",
-      "company": "chainguard",
+      "title": "Senior Software Engineer - Search Engineering - Elasticsearch",
+      "company": "Elastic",
       "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/chainguard/commercial-account-executive-uki-359440",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/chainguard/commercial-account-executive-uki-359440",
+      "url": "https://www.arbeitnow.ch/jobs/companies/elastic/senior-software-engineer-search-engineering-elasticsearch-465486",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/elastic/senior-software-engineer-search-engineering-elasticsearch-465486",
       "tags": [
-        "International Sales"
+        "Platform - Elasticsearch"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk.&amp;nbsp;&lt;br&gt;&lt;br&gt;Our customers include Fortune 500 enterprises and global industry leaders, including Anduril, Canva, Fortinet, Hewlett Packard Enterprise, OpenAI, Snap Inc., and Snowflake. &lt;br&gt;&lt;br&gt;Chainguard is venture-backed by leading investors, including Amplify, IVP, Kleiner Perkins, Lightspeed Venture Partners, Mantis VC, Redpoint Ventures, Sequoia Capital, and Spark Capital.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;The role, in a nutshell:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We’re looking for highly motivated sales executives who have strong market knowledge and enjoy building relationships with key decision makers to evangelize building secure and reliable software. Our sales team walks a mile in their customers’ shoes and wants our customers and prospects to see the immense value and expertise Chainguard’s solutions offer.&lt;/p&gt;\n&lt;p&gt;&lt;",
-      "postedAt": 1797101719,
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-software-engineer-ii-platform-observability-analytics-495567",
-      "source": "Arbeitnow",
-      "title": "Software Engineer II – Platform Observability & Analytics",
-      "company": "Referralsuseonly",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/referralsuseonly/software-engineer-ii-platform-observability-analytics-495567",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/referralsuseonly/software-engineer-ii-platform-observability-analytics-495567",
-      "tags": [
-        "Platform - SRE"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;What is the role&lt;/h2&gt;\n&lt;p&gt;Platform Infrastructure provides the infrastructure, tooling, processes, and services that more than a thousand Elastic engineers depend on. We are about 110 people across ten teams in three groups: Core Infrastructure, Reliability Engineering, and Engineering Productivity &amp;amp; Developer Experience. We run the multi-cloud platform underneath Elastic Cloud Hosted and Serverless, the shared Kubernetes platform other Elastic teams build on, t",
-      "postedAt": 1797080129,
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-managing-principal-software-engineering-architecture-h-f-422687",
-      "source": "Arbeitnow",
-      "title": "Managing Principal - Software Engineering & Architecture H/F",
-      "company": "capco",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.fr/jobs/companies/capco/managing-principal-software-engineering-architecture-h-f-422687",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/capco/managing-principal-software-engineering-architecture-h-f-422687",
-      "tags": [
-        "Tech & Engineering"
-      ],
-      "description": "&lt;p&gt;&lt;strong&gt;Managing Principal - Software Engineering &amp;amp; Architecture H/F&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Location: Paris (Hybrid) | Practice Area: Technology &amp;amp; Engineering | Type: Permanent&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Nous recherchons un(e) Managing Principal - Software Engineering &amp;amp; Architecture pour piloter et développer notre expertise en software engineering, tout en accompagnant nos clients dans leurs transformations les plus complexes.&lt;/p&gt;\n&lt;p&gt;Ce rôle de leadership technologique, s&#39;articule autour de trois dimensions essentielles : Engineering Leadership, Architecture &amp;amp; Transformation et Client Development.&lt;/p&gt;\n&lt;p&gt;En tant que Software Engineering Chapter Lead, vous définirez les orientations techniques, renforcerez les standards d&#39;ingénierie et accompagnerez le développement de notre communauté de Tech Leads, d&#39;architectes et d&#39;ingénieurs seniors.&lt;/p&gt;\n&lt;p&gt;Vous aurez une forte proximité avec les technologies et la réalisation des projets, tout en collaborant avec les décideurs de haut niveau chez nos clients afin de structurer leurs transformations, d&#39;influen",
-      "postedAt": 1797058520,
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.&lt;/p&gt;&lt;/div&gt;&lt;h3&gt;&lt;strong&gt;What is The Role&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;We’re looking for a Senior Software Engineer to join the Elasticsearch - Search Infra team. This globally-distributed team of experienced engineers focuses on delivering a robust and feature-rich search experience, including contributing to improving the search experience in Lucene. In this role, you’ll apply your experience with search and distributed systems to design and build the next generation of Elasticsearch",
+      "postedAt": 1797123325,
       "score": 10,
       "reasons": [
         "title: software engineer",
@@ -535,6 +529,26 @@
       ]
     },
     {
+      "id": "remoteok-1138885",
+      "source": "RemoteOK",
+      "title": "Senior Mechanical Engineer - US Remote",
+      "company": "AECOM",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-mechanical-engineer-us-remote-aecom-1138885",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-mechanical-engineer-us-remote-aecom-1138885",
+      "tags": [
+        "programming"
+      ],
+      "description": " Company Description   Work with Us. Change the World.   At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the worldâs most complex challenges and build legacies for future generations.  There has never been a better time to be at AECOM. With accelerating infrastructure investment worldwide, our services are in great demand. We invite you to bring your bold ideas and big dreams and become part of a global team of over 50,000 planners, designers, engineers, scientists, digital innovators, program and construction managers and other professionals delivering projects that create a positive and tangible impact around the world.  We're one global team driven by our common purpose to deliver a better world. Join us.  Job Description   AECOM  has a position available for a  Sr.   Mechanical Engineer  to support our multi-disciplinary design team addressing the most challenging engineering tasks in power generation. AECOM's broad technical capabil",
+      "postedAt": "2026-12-11T22:00:08+00:00",
+      "score": 9,
+      "reasons": [
+        "skill: git",
+        "location: Remote",
+        "posted this week"
+      ]
+    },
+    {
       "id": "remoteok-1138875",
       "source": "RemoteOK",
       "title": "Shipping Receiving and Inventory Clerks",
@@ -563,102 +577,18 @@
       ]
     },
     {
-      "id": "remoteok-1138848",
+      "id": "remoteok-1138896",
       "source": "RemoteOK",
-      "title": "Business Operations & Admin Coordinator",
-      "company": "D2B",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848",
-      "tags": [
-        "hr",
-        "coordinator",
-        "customer support",
-        "marketing",
-        "accounting",
-        "payroll",
-        "finance",
-        "php",
-        "admin",
-        "exec",
-        "content writing",
-        "ops",
-        "sales",
-        "ecommerce",
-        "shopify"
-      ],
-      "description": "   Position\t\t\t\t: Business Operations &amp; Admin CoordinatorÂ   Salary\t\t\t\t: PHP 65,000 - PHP 75,000  Working Hours &amp; Conditions: Observing AU business hours  Holidays\t\t\t\t: Observing AU holidays    ROLE OVERVIEW:  Our Client is a well-established, artisanal group of food, wine, and hospitality businesses spanning certified organic fresh food production, a signature restaurant and cooking school, and a biodynamic vineyard. With a 20-year legacy and a passionate team of around 20 staff at peak, the group is poised for growth as the Owner shifts focus toward hands-on agricultural operations. As the Business Operations &amp; Administration Coordinator, you will act as the Ownerâs trusted \"left hand,\" taking full ownership of finance administration, HR support, product coordination, and digital marketing so the entire business runs seamlessly across every channel.     RESPONSIBILITIES:   Track supplier bills, invoices, and payments across multiple business entities in Xero, organizing records for external bookkeepers and accountants while chasing missing documentation.  Compile clear weekly and monthly summaries of sales, costs, inventory, and outstanding items using Xero, Lightspe",
-      "postedAt": "2026-12-10T08:01:04+00:00",
-      "score": 9,
-      "reasons": [
-        "skill: git",
-        "location: Remote",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "remoteok-1138826",
-      "source": "RemoteOK",
-      "title": "Forward Deployed Product Manager New Verticals",
-      "company": "Midstream Health",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826",
-      "tags": [
-        "product manager",
-        "exec",
-        "sys admin",
-        "dev",
-        "travel",
-        "finance",
-        "c",
-        "senior",
-        "ops",
-        "medical",
-        "engineer",
-        "digital nomad"
-      ],
-      "description": "  Opportunity   We're looking for a Forward Deployed Product Manager to help define what's next for Midstream, identifying and building new product opportunities that expand the value we deliver to health systems.  You'll work directly with CFOs and senior finance leaders at some of the country's largest health systems to understand their most pressing financial challenges, uncover untapped opportunities, and translate those insights into new product capabilities.  This is a true 0-to-1 opportunity for someone who enjoys operating at the intersection of product, business strategy, and customer discovery. You'll have significant ownership in shaping where Midstream goes next, from identifying the right problems to solve to validating and building solutions that can scale across health systems.   How you'll make an impact    Identify and validate new product opportunities   Lead discovery with CFOs and senior finance leaders to develop a deep understanding of their priorities, financial challenges, and unmet needs. Evaluate new market opportunities, validate hypotheses, and build compelling business cases for where Midstream should invest next.   Build trusted relationships with heal",
-      "postedAt": "2026-12-10T00:00:13+00:00",
-      "score": 9,
-      "reasons": [
-        "skill: git",
-        "location: Remote",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "arbeitnow-software-engineer-expenses-team-zurich-73807",
-      "source": "Arbeitnow",
-      "title": "Software Engineer - Expenses Team",
-      "company": "BLP Digital AG",
-      "location": "Zurich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/blp-digital-ag/software-engineer-expenses-team-zurich-73807",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/blp-digital-ag/software-engineer-expenses-team-zurich-73807",
-      "tags": [
-        "Engineering"
-      ],
-      "description": "  Join BLP and help make the world’s business processes autonomous!    Our agentic platform helps finance and operations teams worldwide remove manual work from their core business processes, so work runs end-to-end with greater control and significant productivity gains.   Today, over 550 enterprise customers use BLP across 1,300+ deployed projects. In the processes we automate, customers achieve productivity improvements of 5 to 10 times.   To date, BLP remains majority employee-owned, with Goldman Sachs holding a minority stake as a growth investor. Our success is driven by deep expertise in technology and business processes, a superior product with strong product-market fit, reflected in an expanding customer base that includes Fortune 500 companies.   BLP is one of Switzerland's fastest-growing SaaS scale-ups; we are now entering our next phase of growth. From our headquarters on Zürich's Bahnhofstrasse, we're expanding globally, with a growing presence across Europe and North America.    Join us and help make autonomous operations the new standard.        About the role     End-to-end expense automation:  You’d work on a web app, and the BLP company card, where receipts are c",
-      "postedAt": 1797003613,
-      "score": 9,
-      "reasons": [
-        "title: software engineer",
-        "skill: git"
-      ]
-    },
-    {
-      "id": "remoteok-1138839",
-      "source": "RemoteOK",
-      "title": "Staff Software Engineer - Data Platform & Entity Resolution",
-      "company": "6sense",
+      "title": "Staff Software Engineer, Blockchain",
+      "company": "Paxos",
       "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-blockchain-paxos-1138896",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-blockchain-paxos-1138896",
       "tags": [
         "programming"
       ],
-      "description": "   Our Mission:  \n 6sense's mission is to multiply what matters: growth, retention, and efficiency.Â  We envision a future where companies, teams and people reach their full potential. \n  Our People:  \n People are the heart and soul of 6sense. We serve with passion and purpose. We live by our Being 6sense values of Win as One Team, Stay Curious, Do The Right Thing, Own the Outcome, and Create Belonging. Â Every 6sensor plays a part in deï¬ning the future of our industry-leading technology.Â  6sense is a place where difference-makers roll up their sleeves, take risks, act with integrity, and measure success by the value we create for our customers.Â  We want 6sense to be the best chapter of your career.Â    Staff Software Engineer â Data Platform &amp; Entity Resolution \n  About the Role  \n 6sense's data platform powers our company and people intelligence products, including trusted company and people profiles, the identity graph, and company and people matching. The Core Data team owns the data mastering pipelines, identity resolution systems, and infrastructure that power our products and serve Product, Data Analytics, Customer Success, and Support. \n As a Staff Software Engine",
-      "postedAt": "2026-12-10T03:20:21+00:00",
+      "description": "   Applying to Paxos? Our only careers site is      paxos.com/careers     , and we only recruit via @     paxos.com      email. Details below.   ___   About Paxos   Todayâs financial infrastructure is archaic, expensive, inefficient and risky â supporting a system that leaves out more people than it lets in. So weâre rebuilding it.  Weâre on a mission to open the worldâs financial system to everyone by enabling the instant movement of any asset, any time, in a trustworthy way. For over a decade, weâve built blockchain infrastructure that tokenizes, custodies, trades and settles assets for the world's leading financial institutions, like PayPal, Venmo, Mastercard, Interactive Brokers and Charles Schwab.   About the team   The Blockchain team builds the foundational infrastructure that powers Paxos's custody, stablecoin issuance, asset transfer, and staking products across a growing set of blockchain networks. We're a group of engineers working at the intersection of distributed systems, cryptography, and financial infrastructure, and we hold a high bar for security, correctness, and reliability. We work closely with Product, Security, and Compliance, and we value hands-o",
+      "postedAt": "2026-12-12T03:20:08+00:00",
       "score": 8,
       "reasons": [
         "title: software engineer",

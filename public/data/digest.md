@@ -1,42 +1,42 @@
 # Job Radar digest (2026-12-16)
 
-1. **Full-Stack Developer** — Fluence International, Inc. (27)
+1. **Tech Lead Full-Stack Rails Engineer** — Mitre Media (29)
+   https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746
+2. **Professional Fullstack Entwickler - Angular / PHP / UX/UI (80%) (Ref.Nr.: 48599)** — Wavestone Germany AG (28)
+   https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/professional-fullstack-entwickler-angular-php-ux-ui-80-refnr-48599-bern-203857
+3. **Full-Stack Developer** — Fluence International, Inc. (27)
    https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165
-2. **Senior Software-Entwickler (m/w/d) – PHP/Symfony & React – Berlin - Hybrid** — MRP My Recruitment Partners Ltd. (22)
-   https://www.arbeitnow.com/jobs/companies/mrp-my-recruitment-partners-ltd/senior-software-entwickler-php-symfony-react-berlin-hybrid-312444
-3. **Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch** — Elastic (19)
-   https://www.arbeitnow.ch/jobs/companies/elastic/senior-java-engineer-distributed-systems-serverless-elasticsearch-229650
 4. **Remote Office Assistant** — Coalition Technologies  (19)
    https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495
 5. **Produktspezialist:in (German-speaking)** — Creative Force  (19)
    https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212
 6. **Senior Design Engineer** — Coder Technologies Inc. (18)
    https://remoteOK.com/remote-jobs/remote-senior-design-engineer-coder-technologies-inc-1138851
-7. **Software Engineer PHP - React (v/m/x)** — Conxillium Group (15)
-   https://www.arbeitnow.nl/jobs/companies/conxillium-group/software-engineer-php-react-capelle-aan-den-ijssel-492502
-8. **Senior Software Engineer (Backend, C#/.NET)** — Climavision (10)
+7. **Web developer intern** — Pluxbox BV (18)
+   https://www.arbeitnow.nl/jobs/companies/pluxbox-bv/web-developer-intern-hilversum-438175
+8. **Freelance Senior TypeScript / Next.js Engineers (m/f/d), German C1: front end, back end, ops, UX/UI** — B-works (16)
+   https://www.arbeitnow.co.uk/jobs/companies/b-works/freelance-senior-typescript-nextjs-engineers-german-c1-front-end-back-end-ops-ux-ui-london-398635
+9. **Director Partnerships, Europe** — cloudbeds (13)
+   https://www.arbeitnow.com/jobs/companies/cloudbeds/director-partnerships-europe-409443
+10. **Public Sector Account Executive - UK** — chainguard (13)
+   https://www.arbeitnow.co.uk/jobs/companies/chainguard/public-sector-account-executive-uk-451400
+11. **Senior Software Engineer (Backend, C#/.NET)** — Climavision (10)
    https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880
-9. **Senior DevOps Software Engineer (m/w/d) - Java / SQL / Oracle (Ref.Nr.: 48581)** — Wavestone Germany AG (10)
-   https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-devops-software-engineer-java-sql-oracle-refnr-48581-zurich-15854
-10. **Accounting Specialist Philippines** — Cloudbeds (9)
+12. **Senior Software Engineer, DOM LWS** — mozilla (10)
+   https://www.arbeitnow.com/jobs/companies/mozilla/senior-software-engineer-dom-lws-452643
+13. **Director of Sales, Europe** — planetlabs (10)
+   https://www.arbeitnow.co.uk/jobs/companies/planetlabs/remote-director-of-sales-europe-144133
+14. **Lead Customer Value Consultant - Germany** — Tricentis (9)
+   https://remoteOK.com/remote-jobs/remote-lead-customer-value-consultant-germany-tricentis-1139010
+15. **Accounting Specialist Philippines** — Cloudbeds (9)
    https://remoteOK.com/remote-jobs/remote-accounting-specialist-philippines-cloudbeds-1138964
-11. **SMB Onboarding Coach** — Cloudbeds (9)
+16. **SMB Onboarding Coach** — Cloudbeds (9)
    https://remoteOK.com/remote-jobs/remote-smb-onboarding-coach-cloudbeds-1138962
-12. **CRO Manager E Commerce Â** — Evolve Digital GmbH (9)
+17. **CRO Manager E Commerce Â** — Evolve Digital GmbH (9)
    https://remoteOK.com/remote-jobs/remote-cro-manager-e-commerce-a-evolve-digital-gmbh-1138940
-13. **Current Openings** — Remote Raven (9)
+18. **Current Openings** — Remote Raven (9)
    https://remoteOK.com/remote-jobs/remote-current-openings-remote-raven-1138916
-14. **Internship G2M (m/f/d)** — Sereact GmbH (9)
-   https://www.arbeitnow.com/jobs/companies/sereact-gmbh/internship-g2m-stuttgart-139678
-15. **Senior Product Manager – Decision Product (Offer & Purchase Confidence) | Decathlon App  [Permanent - CDI] (f/m/d)** — Junior Data Scientist - Downstream Demand Forecast - Value Chain ... (9)
-   https://www.arbeitnow.fr/jobs/companies/junior-data-scientist-downstream-demand-forecast-value-chain/senior-product-manager-decision-product-offer-purchase-confidence-decathlon-app-permanent-cdi-lille-upline-nord-427686
-16. **AI Software Engineer – Energy Billing** — enshift AG (9)
-   https://www.arbeitnow.ch/jobs/companies/enshift-ag/ai-software-engineer-energy-billing-baar-376006
-17. **Software Engineer** — BLP Digital AG (9)
-   https://www.arbeitnow.ch/jobs/companies/blp-digital-ag/software-engineer-zurich-69982
-18. **Software Engineer** — Keyfactorinc (9)
-   https://www.arbeitnow.ch/jobs/companies/keyfactorinc/software-engineer-zurich-422637
-19. **Medior Software Engineer** — BAS Group (9)
-   https://www.arbeitnow.nl/jobs/companies/bas-group/medior-software-engineer-veghel-434694
-20. **Senior Software Engineer** — BAS Group (9)
-   https://www.arbeitnow.nl/jobs/companies/bas-group/senior-software-engineer-veghel-286244
+19. **Product Engineer** — Bsteuern (9)
+   https://www.arbeitnow.com/jobs/companies/bsteuern/product-engineer-berlin-306164
+20. **Software Engineer (.NET)** — CCS Connects (9)
+   https://www.arbeitnow.nl/jobs/companies/ccs-connects/software-engineer-net-woerden-458517

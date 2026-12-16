@@ -1,57 +1,9 @@
 {
-  "scannedAt": "2026-12-14T21:59:17.288Z",
+  "scannedAt": "2026-12-16T00:55:57.913Z",
   "profileHeadline": "Software developer open to remote and Kenya-based roles",
   "sourceErrors": [],
-  "count": 21,
+  "count": 22,
   "jobs": [
-    {
-      "id": "arbeitnow-senior-java-fullstack-developer-hamburg-201661",
-      "source": "Arbeitnow",
-      "title": "(Senior) Java Fullstack Developer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Hamburg, Hamburg, Deutschland",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-201661",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-201661",
-      "tags": [
-        "Customer Cluster Finance"
-      ],
-      "description": " Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Clusters Finance.     DEINE MISSION   Als ( Senior) Java Fullstack Developer (m/w/d)  gestaltest du leistungsfähige Anwendungen, vom Backend mit Java, Java EE und Spring bis zum Frontend mit React und JSF (PrimeFaces). Dabei bringst du deine Expertise in Softwarearchitektur, Datenbank-Design und -Optimierung sowie in die Qualitätssicherung der Software ein.    Deine Aufgaben     Entwicklung und Weiterentwicklung von Backend-Komponenten auf Basis von Java/Java EE und Spring, unter anderem unter Einsatz von Hibernate    Umsetzung moderner Benutzeroberflächen mit React und JSF (PrimeFaces) sowie JavaScript, HTML/CSS und XML    Konzeption und Implementierung von SOAP- und REST-Webservices zur Anbindung fachlicher Systeme    Design, Konzeption und Optimierung von ",
-      "postedAt": 1797263491,
-      "score": 33,
-      "reasons": [
-        "title: frontend",
-        "title: react",
-        "title: javascript",
-        "skill: javascript",
-        "skill: react",
-        "skill: html",
-        "skill: css",
-        "skill: git"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-java-fullstack-developer-hamburg-100638",
-      "source": "Arbeitnow",
-      "title": "Senior Java Fullstack Developer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Hamburg, Hamburg, Deutschland",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-100638",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-100638",
-      "tags": [
-        "Customer Cluster Finance"
-      ],
-      "description": " Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Clusters Finance.     DEINE MISSION   Als  Senior Java Fullstack Developer (m/w/d)  gestaltest du leistungsfähige Anwendungen, vom Backend mit Java und Spring bis zum Frontend mit React. Dabei bringst du deine Expertise in die Entwicklung, automatisierte Bereitstellung und Qualitätssicherung der Software ein.    Deine Aufgaben     Entwicklung und Weiterentwicklung von Backend-Komponenten auf Basis von Java/Java EE und Spring    Umsetzung moderner Benutzeroberflächen mit React und JavaScript/TypeScript    Implementierung von Datenbankzugriffen und Anbindung relationaler Datenbanken wie Oracle oder PostgreSQL    Containerisierung von Anwendungen mit Docker sowie Verwaltung und Bereitstellung mit Kubernetes    Einbindung und Weiterentwicklung von CI/CD-Pipelines",
-      "postedAt": 1797263491,
-      "score": 27,
-      "reasons": [
-        "title: frontend",
-        "title: react",
-        "title: javascript",
-        "skill: javascript",
-        "skill: react",
-        "skill: git"
-      ]
-    },
     {
       "id": "remotive-2091165",
       "source": "Remotive",
@@ -102,50 +54,46 @@
       ]
     },
     {
-      "id": "remotive-2069746",
-      "source": "Remotive",
-      "title": "Tech Lead Full-Stack Rails Engineer",
-      "company": "Mitre Media",
-      "location": "USA, Canada, USA timezones",
-      "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
-      "applyUrl": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
+      "id": "arbeitnow-senior-software-entwickler-php-symfony-react-berlin-hybrid-312444",
+      "source": "Arbeitnow",
+      "title": "Senior Software-Entwickler (m/w/d) – PHP/Symfony & React – Berlin - Hybrid",
+      "company": "MRP My Recruitment Partners Ltd.",
+      "location": "Berlin, Brandenburg, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/mrp-my-recruitment-partners-ltd/senior-software-entwickler-php-symfony-react-berlin-hybrid-312444",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/mrp-my-recruitment-partners-ltd/senior-software-entwickler-php-symfony-react-berlin-hybrid-312444",
       "tags": [
-        "api",
-        "CSS",
-        "docker",
-        "elasticsearch",
-        "fullstack",
-        "html",
-        "javascript",
-        "kubernetes",
-        "postgresql",
-        "react",
-        "ror",
-        "ruby/rails",
-        "AI/ML",
-        "CAD",
-        "advertising",
-        "Redis",
-        "ES6",
-        "web applications",
-        "MySQL",
-        "NLP",
-        "fintech",
-        "Micro services",
-        "github",
-        "system architecture"
+        "Girona"
       ],
-      "description": "  About Mitre Media  \n  Mitre Media is redefining FinTech with AI-driven tools that empower millions of investors. Our portfolio, including Dividend.com and MutualFunds.com, leverages LLMs to deliver novel data insights and visually rich user experiences. For over a decade, we’ve served individual investors, financial advisors, and top asset managers like BlackRock and Vanguard through our premium data, tools, and advertising solutions. Join our lean, entrepreneurial team to shape the future of AI-powered investing from your location ±3 hours from Eastern Time.  \n  Our users are deeply engaged, spending over 5 minutes per visit with a bounce rate below 10%, researching investments across hundreds of different categories. With 40 million brokerage accounts in the U.S., we take pride in building tools that make a real impact, fostering a culture of trust, innovation, and dynamism. If you’re passionate about financial technology and AI, we’d love to connect!  \n  About the Role  \n  As a Full-Stack Rails Tech Lead, you’ll architect and implement LLM-powered web applications within our microservices-based Rails 8 platform. Reporting directly to our CTO, you’ll collaborate with a small, h",
-      "postedAt": "2026-11-14T20:33:53",
-      "score": 27,
+      "description": "  Senior Software-Entwickler (m/w/d) – PHP/Symfony &amp; React – Berlin     Der Plan steht, jetzt fehlst du: Bring unsere Software von Legacy-PHP auf Symfony und React.      Auf einen Blick        Stack:   PHP 8.1 (Legacy) → Symfony · jQuery/Vanilla-JS → React · MySQL/MariaDB, SingleStore · Git, CI/CD      Vertrag:   unbefristet, Vollzeit      Arbeitsmodell:   hybrid, 3 Tage Büro / 2 Tage remote      Standort:   Berlin-Zehlendorf, direkt am S-Bahnhof Zehlendorf (S1)      Produkt:   Konsentas, ein Termin- und Vorgangsmanagement für Behörden      Start:   so bald wie möglich oder nach Vereinbarung      Die Rolle    Unser Kernprodukt Konsentas ist über viele Jahre gewachsen, und das sieht man dem Code an. Das Backend läuft auf PHP 8.1 ohne Framework. Im Frontend stehen jQuery und Vanilla-JS neben React, und automatisierte Tests gibt es bisher wenige.  Wohin es gehen soll, ist klar: Das Backend wird schrittweise auf Symfony umgestellt, das Frontend auf React vereinheitlicht. Bis Ende 2027 soll die Migration abgeschlossen sein. Was dafür fehlt, ist kein Plan, sondern Kapazität.  Du triffst eigenständig technische Entscheidungen, bringst dich in Architektur- und Modernisierungsfragen ein",
+      "postedAt": 1797359486,
+      "score": 22,
       "reasons": [
+        "title: frontend",
         "title: react",
-        "title: javascript",
-        "skill: javascript",
         "skill: react",
-        "skill: html",
-        "skill: css",
-        "skill: git"
+        "skill: git",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-java-engineer-distributed-systems-serverless-elasticsearch-229650",
+      "source": "Arbeitnow",
+      "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
+      "company": "Elastic",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.ch/jobs/companies/elastic/senior-java-engineer-distributed-systems-serverless-elasticsearch-229650",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/elastic/senior-java-engineer-distributed-systems-serverless-elasticsearch-229650",
+      "tags": [
+        "Platform - Elasticsearch"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.&lt;/p&gt;&lt;/div&gt;&lt;h3&gt;&lt;strong&gt;What Is The Role:&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;We are on the lookout for a &lt;strong&gt;Senior Software Engineer&lt;/strong&gt; to join our &lt;strong&gt;Elasticsearch - Distributed Systems team&lt;/strong&gt; and focus on how Elasticsearch provides scale, performance, and resilience, especially in the context of our Serverless offering. You will be tackling deep distributed systems challenges in how nodes in an Elasticsearch cluster communicate, and how data ",
+      "postedAt": 1797296119,
+      "score": 19,
+      "reasons": [
+        "title: software engineer",
+        "title: node",
+        "skill: node",
+        "location: Remote"
       ]
     },
     {
@@ -238,90 +186,23 @@
       ]
     },
     {
-      "id": "arbeitnow-software-engineer-web-full-stack-paris-440479",
+      "id": "arbeitnow-software-engineer-php-react-capelle-aan-den-ijssel-492502",
       "source": "Arbeitnow",
-      "title": "Software Engineer, Web (Full stack)",
-      "company": "Amo",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/amo/software-engineer-web-full-stack-paris-440479",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/amo/software-engineer-web-full-stack-paris-440479",
+      "title": "Software Engineer PHP - React (v/m/x)",
+      "company": "Conxillium Group",
+      "location": "Capelle aan den IJssel, Zuid-Holland, Nederland",
+      "url": "https://www.arbeitnow.nl/jobs/companies/conxillium-group/software-engineer-php-react-capelle-aan-den-ijssel-492502",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/conxillium-group/software-engineer-php-react-capelle-aan-den-ijssel-492502",
       "tags": [
-        "Engineering"
+        "Shift2"
       ],
-      "description": " We are looking for someone to join us as an early member of the Web team, to build and own web platforms that turn large amounts of data into products people love to use. Maps and location data sit at the core of what we build, and we’re looking for an engineer who can take a platform from data model to pixel.  In the initial months, you’ll work closely with the team, gradually taking ownership of central systems and features. Given our stage, we’re seeking versatile engineers comfortable contributing across the frontend, the backend and the data.  We value team members who delve deep into their respective domains, aiming to cultivate a team of subject matter experts with a high sense of ownership. This commitment to expertise is an expectation for every team member.     As a Web Engineer, your day-to-day will include:     Platform Engineering   Designing and building robust, scalable web platforms end-to-end in TypeScript: APIs, services, data access layers and the UI on top of them. You’ll make the architectural decisions and set the patterns that others build on.    Workflows &amp; Data Pipelines   Architecting durable, long-running workflows and background processes on our wor",
-      "postedAt": 1797241221,
-      "score": 18,
-      "reasons": [
-        "title: frontend",
-        "title: software engineer",
-        "title: full stack"
-      ]
-    },
-    {
-      "id": "remoteok-1138786",
-      "source": "RemoteOK",
-      "title": "Partnerships Manager",
-      "company": "Deblock",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-partnerships-manager-deblock-1138786",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-partnerships-manager-deblock-1138786",
-      "tags": [
-        "exec",
-        "finance",
-        "ruby",
-        "ads",
-        "mobile",
-        "marketing",
-        "golang"
-      ],
-      "description": " Deblock is the fastest growing consumer fintech in Europe and is on a mission to give everyone full control of their money. We combine banking-grade compliance with on-chain technology to build a radically better way to save, spend and invest across euros and digital assets.  Weâre building a fully integrated on-chain bank: a current account and card, a self-custodial wallet in the same app, stablecoin rails, investment products, and our own compliance and risk infrastructure. Weâre authorised as an EMI by the ACPR and were the first French fintech licensed under MiCA by the AMF. Since launching in France in 2024, weâve expanded across the EEA and weâre just getting started.   ð¨âð» What youâll be working on  Build and run a B2B2C partner pipeline: source brands, negotiate performance-based deals, launch co-marketing campaigns, and decide renewals on retention and revenue per user.  Grow and activate our affiliate and ambassador programmes. Recruit, reactivate and reward the people who bring in users who activate and stay.  Build an influencer programme across France and Italy, from large names to niche creators, with clear cost and quality targets for every partne",
-      "postedAt": "2026-12-09T00:00:17+00:00",
-      "score": 16,
+      "description": "  “Software voor de overheid, maar niet werken zoals de overheid.”   Software waar meer dan 200 gemeenten en ruim 7 miljoen inwoners elke dag op draaien. Daar mogen geen fouten in zitten. Tegelijk werk je bij ons in een relaxte, informele club waar niemand over je schouder meekijkt. Wil jij de kwaliteit bewaken in een team dat met AI sneller bouwt dan ooit, en haal je je discipline uit jezelf, niet uit regels of controle van bovenaf? Dan moeten we praten.  Over Shift2  Shift2 is onderdeel van de Conxillium Group en bouwt software voor lokale overheden: voor verkiezingen, gemeentelijke websites, BRP-systemen, formulieren en burgerparticipatie. Serieus werk dat maatschappelijk ertoe doet. Maar waar veel overheidsleveranciers groot, traag en hiërarchisch zijn, zijn wij wendbaar, direct en nuchter. Met ruim 50 collega's werken we vanuit huis, op klantlocaties en op ons kantoor in Capelle aan den IJssel. Onze cultuur is relaxed, informeel en Rotterdams: niet lullen maar poetsen. Iedereen is laagdrempelig benaderbaar, van collega tot directie. We nemen ons werk serieus, onszelf niet te.  Wat ons anders maakt:  ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  Werk met impact.  Wat jij bouwt e",
+      "postedAt": 1797359487,
+      "score": 15,
       "reasons": [
         "title: react",
-        "skill: react",
-        "skill: git",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-software-engineer-backend-data-london-444208",
-      "source": "Arbeitnow",
-      "title": "Senior Software Engineer - Backend & Data",
-      "company": "ocadogroup",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ocadogroup/senior-software-engineer-backend-data-london-444208",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/ocadogroup/senior-software-engineer-backend-data-london-444208",
-      "tags": [
-        "Data - Logistics and Supply Chain"
-      ],
-      "description": "&lt;p&gt;&lt;iframe src=&quot;https://www.youtube.com/embed/bY0nNPT75xY&quot; width=&quot;560&quot; height=&quot;314&quot;&gt;&lt;/iframe&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p id=&quot;p-rc_d293f33bff5cf25c-19&quot; data-path-to-node=&quot;0&quot;&gt;&lt;span data-path-to-node=&quot;0,0&quot;&gt;&lt;strong data-path-to-node=&quot;0,0&quot; data-index-in-node=&quot;0&quot;&gt;Senior Software Engineer – Backend &amp;amp; Data | Autoplanner | Hybrid Working | London Old Street&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p data-path-to-node=&quot;1&quot;&gt;&lt;strong data-path-to-node=&quot;1&quot; data-index-in-node=&quot;0&quot;&gt;Introduction:&lt;/strong&gt;&lt;/p&gt;\n&lt;p data-path-to-node=&quot;1&quot;&gt;We are Ocado Group, and we&#39;re bringing world-class automation to online grocery. Our Ocado Smart Platform (OSP) combines cutting-edge robotics, AI, and IoT within our advanced CFCs (Customer Fulfilment Centres). We&#39;ve mastered the single pick, transforming online delivery for our global partners. Join us and be part of a team pushing the boundaries of retail technology.&lt;/p&gt;\n&lt;p id=&quot;p-rc_d293f33bff5cf25c-20&quot; data-path-to-node=&quot;2&quot;&gt",
-      "postedAt": 1797242134,
-      "score": 15,
-      "reasons": [
         "title: software engineer",
-        "title: node",
-        "skill: node"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-net-developer-luzern-454220",
-      "source": "Arbeitnow",
-      "title": "Senior .NET Developer",
-      "company": "SwissPeak Partners GmbH",
-      "location": "Luzern, Luzern, Switzerland",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-net-developer-luzern-454220",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-net-developer-luzern-454220",
-      "tags": [
-        "Software Engineering"
-      ],
-      "description": " Wir suchen einen erfahrenen Senior .NET Developer für ein etabliertes Schweizer IT-Dienstleistungsunternehmen im Raum Bern. Du arbeitest in einem motivierten SCRUM-Team an anspruchsvollen Kundenprojekten und übernimmst Verantwortung für Architektur, Codequalität und technische Entscheidungen.     Aufgaben       Entwicklung und Weiterentwicklung von Backend-Services und APIs auf Basis von .NET Core    Mitarbeit an Frontend-Komponenten mit Blazor oder Razor    Design und Umsetzung von Microservices- und Integrationsarchitekturen    Sicherstellung von Codequalität durch automatisierte Tests und Code Reviews    Aktive Mitgestaltung von Architekturentscheidungen im Team               Anforderungen       Mehr als 5 Jahre Erfahrung in der Softwareentwicklung mit .NET    Fundierte Kenntnisse in .NET Core, Entity Framework, Blazor und REST APIs    Erfahrung mit Microsoft Azure und Azure DevOps    Kenntnisse in Microservices und Integrationsarchitekturen    Kenntnisse in Kubernetes, Kafka, xUnit oder API Kana von Vorteil    Erfahrung mit agilen Methoden (Scrum, Kanban oder SAFe)    Sehr gute Deutschkenntnisse       Was dich erwartet       Festanstellung bei einem stabilen, finanzstarken Unt",
-      "postedAt": 1797208294,
-      "score": 15,
-      "reasons": [
-        "title: frontend",
-        "title: software engineer",
-        "skill: rest api"
+        "skill: react"
       ]
     },
     {
@@ -344,115 +225,44 @@
       ]
     },
     {
-      "id": "remoteok-1138762",
+      "id": "arbeitnow-senior-devops-software-engineer-java-sql-oracle-refnr-48581-zurich-15854",
+      "source": "Arbeitnow",
+      "title": "Senior DevOps Software Engineer (m/w/d) - Java / SQL / Oracle (Ref.Nr.: 48581)",
+      "company": "Wavestone Germany AG",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-devops-software-engineer-java-sql-oracle-refnr-48581-zurich-15854",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-devops-software-engineer-java-sql-oracle-refnr-48581-zurich-15854",
+      "tags": [
+        "System and Network Administration"
+      ],
+      "description": "Für ein langfristiges Projekt bei unserem Kunden in Zürich (Remote-Anteil nur innerhalb der Schweiz möglich) suchen wir einen Senior DevOps Software Engineer (m/w/d) - Java / SQL / Oracle.    Key Facts  Start: 01.02.2027 Dauer: 12 Monate /  Auslastung: 100 % Einsatzart:  Einsatzort: Zürich Einsatzland: Schweiz    Ihre Aufgaben  • Die zentrale Finanzmarktdatenplattform auf Basis einer Datenhub-Standardsoftware mit individuellen Erweiterungen, technischen Integrationen und komplexen Logiken weiterentwickeln  • Externe Datenprovider anbinden sowie Schnittstellen für interne Abnehmer über SFTP und REST-APIs konsumieren und bereitstellen  • Datenprobleme analysieren und die Performance mit SQL auf Oracle optimieren  • Jobs, File-Handling und Monitoring mit Shell-Skripten unter Linux/Unix automatisieren  • Stabile End-to-End-Datenflüsse von externen Datenprovidern bis zu internen Konsumenten sicherstellen, einschliesslich Monitoring, Logging und Fehlerbehandlung  • Komplexe Anforderungen selbständig von der Analyse über Design und Implementierung bis zu Tests und Go-live umsetzen und dabei eng mit verschiedenen Fachbereichen zusammenarbeiten    Muss-Anforderungen  • Hochschulabschluss in",
+      "postedAt": 1797336056,
+      "score": 10,
+      "reasons": [
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "remoteok-1138964",
       "source": "RemoteOK",
-      "title": "Platform Software Engineer - Staff/Principal",
-      "company": "Seeq",
-      "location": "Canada Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-platform-software-engineer-staff-principal-seeq-1138762",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-platform-software-engineer-staff-principal-seeq-1138762",
+      "title": "Accounting Specialist Philippines",
+      "company": "Cloudbeds",
+      "location": "Philippines",
+      "url": "https://remoteOK.com/remote-jobs/remote-accounting-specialist-philippines-cloudbeds-1138964",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-accounting-specialist-philippines-cloudbeds-1138964",
       "tags": [
-        "programming"
+        "accounting",
+        "technical",
+        "customer support",
+        "dev",
+        "finance",
+        "exec",
+        "ops",
+        "digital nomad"
       ],
-      "description": " At Seeq, we develop advanced analytics solutions for industrial process data, enabling companies in pharmaceuticals, energy, and manufacturing to derive actionable insights. Our innovative products integrate cutting-edge technologies and data-processing capabilities, connecting to complex data sources and delivering impactful analytics.Â   As a fully remote company, Seeq fosters collaboration using tools like Zoom, Slack, and our own Qube Virtual Office. With a focus on agile principles, our team of talented engineers is dedicated to building products that exceed customer expectations while nurturing a supportive, collaborative environment.Â   Â    What You Will Do  As a Software Engineer - Platform, you will be instrumental in designing and building our internal platform:Â  the infrastructure and services that other engineering teams at Seeq use to deploy and operate our software products. Working as a key technical leader, you will collaborate closely with cross-functional teams including product management and fellow engineers to architect and implement robust and secure internal platform components.Â  Â  You will focus on enhancing the internal platform to provide common servi",
-      "postedAt": "2026-12-08T09:20:21+00:00",
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-software-developer-berlin-280674",
-      "source": "Arbeitnow",
-      "title": "(Senior) Software Developer (m/w/d)",
-      "company": "Loopario GmbH",
-      "location": "Berlin · Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/loopario-gmbh/senior-software-developer-berlin-280674",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/loopario-gmbh/senior-software-developer-berlin-280674",
-      "tags": [
-        "Remote",
-        "Software Development"
-      ],
-      "description": "  Lust auf spannende Software-Projekte?   Dann bist du bei uns genau richtig! Wir suchen einen engagierten Senior Software Developer (m/w/d) mit Erfahrung in .NET / C#.  Wir sind ein junges Tech-Unternehmen und entwickeln eine innovative Softwarelösung für die Logistik. Unser Ziel: Mehrweglösungen so einfach wie Einweg machen und damit einen der nervigsten Prozesse der Branche optimieren – während wir gleichzeitig den CO₂-Fußabdruck der Logistik deutlich reduzieren.  Mit deiner Expertise leistest du einen entscheidenden Beitrag zu unserem Erfolg. Werde Teil unseres ambitionierten Teams und gestalte mit uns das innovativste Produkt am Markt!  Aufgaben     Softwareentwicklung:  Du konzipierst, designst und entwickelst neue Softwarekomponenten mit .NET Core.     Weiterentwicklung:  Du verbesserst kontinuierlich unsere bestehenden Webanwendungen und bringst eigene Ideen ein.     Fullstack-Arbeit:  Du arbeitest sowohl an Backend als auch Frontend – abgestimmt auf deine Interessen und Stärken.    Qualifikation     .NET-Expertise:  Du hast Erfahrung in der Entwicklung von .NET/C#-Anwendungen.     Clean Code:  Du verfügst über ein gutes Verständnis für sauberen Code und moderne Softwarearc",
-      "postedAt": 1797264053,
-      "score": 10,
-      "reasons": [
-        "title: frontend",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-principal-product-security-engineer-151748",
-      "source": "Arbeitnow",
-      "title": "Principal Product Security Engineer",
-      "company": "chainguard",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/chainguard/principal-product-security-engineer-151748",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/chainguard/principal-product-security-engineer-151748",
-      "tags": [
-        "Product Security"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk.&amp;nbsp;&lt;br&gt;&lt;br&gt;Our customers include Fortune 500 enterprises and global industry leaders, including Anduril, Canva, Fortinet, Hewlett Packard Enterprise, OpenAI, Snap Inc., and Snowflake. &lt;br&gt;&lt;br&gt;Chainguard is venture-backed by leading investors, including Amplify, IVP, Kleiner Perkins, Lightspeed Venture Partners, Mantis VC, Redpoint Ventures, Sequoia Capital, and Spark Capital.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;Principal Product Security Engineer&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;The role, in a nutshell&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;At Chainguard, our security posture is our competitive advantage. In this principal‑level role, you will:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Set product security direction across major products and platforms.&lt;/li&gt;\n&lt;li&gt;Lead multi‑quarter, cross‑functional security initiatives that material",
-      "postedAt": 1797263724,
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-remote-software-test-engineer-bern-347797",
-      "source": "Arbeitnow",
-      "title": "Software Test Engineer",
-      "company": "SwissPeak Partners GmbH",
-      "location": "Remote job · Remote",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-347797",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-347797",
-      "tags": [
-        "Software Engineering",
-        "Remote"
-      ],
-      "description": " Wir rekrutieren einen Software Test Engineer (m/w/d) für ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt.  Du testest im Sprint mit und verantwortest gleichzeitig die Teststrategie, das Testkonzept und die Testplanung. Du koordinierst die UAT mit dem Fachbereich und bringst Qualitätsstandards in ein Team, das seine Testing-Reife gerade aufbaut. Der Fokus liegt überwiegend auf manuellem Testing, mit der Möglichkeit, später in die Automatisierung hineinzuwachsen.     Must-have Anforderungen     Mehrjährige Erfahrung im Software-Testing in agilen Umgebungen, sicher im Testfalldesign und in der Erstellung von Testkonzepten    Erfahrung mit Azure DevOps (Boards, Test Plans) oder Jira Xray    Erfahrung im Testing konfigurierter Business-Plattformen, idealerweise Dynamics 365 (CE/CRM) oder Power Platform    Sehr gutes Deutsch und fliessendes Englisch       Nice-to-have Anforderungen     ISTQB Zertifizierung    Kenntnisse in Power Platform oder Azure       Das erwartet dich     Flexibler Homeoffice-Anteil, du entscheidest frei, ob du von zu Hause oder im Büro arbeites",
-      "postedAt": 1797208294,
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-software-engineer-repository-team-amsterdam-12394",
-      "source": "Arbeitnow",
-      "title": "Senior Software Engineer (Repository team)",
-      "company": "Nebius",
-      "location": "Amsterdam",
-      "url": "https://www.arbeitnow.nl/jobs/companies/nebius/senior-software-engineer-repository-team-amsterdam-12394",
-      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/nebius/senior-software-engineer-repository-team-amsterdam-12394",
-      "tags": [
-        "Backend"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Nebius:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.&lt;/p&gt;\n&lt;p&gt;Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.&lt;/p&gt;\n&lt;p&gt;Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&amp;amp;D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&amp;amp;D.&lt;/p&gt;&lt;/div&gt;&lt;h4 data-pm-slice=&quot;1 3 []&quot;&gt;The role&lt;/h4&gt;\n&lt;p&gt;We&#39;re looking for a Senior Platform Engineer to join our Repository team in Amsterdam or remotely.&lt;/p&gt;\n&lt;p&gt;Building the Nebius AI cloud takes tools that help engineers work together and",
-      "postedAt": 1797069318,
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "remoteok-1138885",
-      "source": "RemoteOK",
-      "title": "Senior Mechanical Engineer - US Remote",
-      "company": "AECOM",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-mechanical-engineer-us-remote-aecom-1138885",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-mechanical-engineer-us-remote-aecom-1138885",
-      "tags": [
-        "programming"
-      ],
-      "description": " Company Description   Work with Us. Change the World.   At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the worldâs most complex challenges and build legacies for future generations.  There has never been a better time to be at AECOM. With accelerating infrastructure investment worldwide, our services are in great demand. We invite you to bring your bold ideas and big dreams and become part of a global team of over 50,000 planners, designers, engineers, scientists, digital innovators, program and construction managers and other professionals delivering projects that create a positive and tangible impact around the world.  We're one global team driven by our common purpose to deliver a better world. Join us.  Job Description   AECOM  has a position available for a  Sr.   Mechanical Engineer  to support our multi-disciplinary design team addressing the most challenging engineering tasks in power generation. AECOM's broad technical capabil",
-      "postedAt": "2026-12-11T22:00:08+00:00",
+      "description": "What Makes Cloudbeds Unique\nAt Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel their commercial strategy through a unified platform that integrates with hundreds of partners. And we do it with a completely remote team. Imagine working alongside global innovators to build AI-powered solutions that solve hoteliers' biggest challenges. Since our founding in 2012, we've continually been recognized for excellence, most recently earning top honors at the 2026 HotelTechAwards for Best Hotel Management Software and landing on Deloitte's Technology Fast 500 again, but we're just getting started.\nHow You'll Make an Impact\nAs a Customer Support & Onboarding Specialist - Accounting (APAC / North America), you will help our North American hotel customers unlock the full potential of Cloudbeds' financial and accounting capabilities. Based in the Philippines or APAC region, you will work directly with clients and their accounting teams to guide them through end-to-end accounting co",
+      "postedAt": "2026-12-15T00:00:30+00:00",
       "score": 9,
       "reasons": [
         "skill: git",
@@ -461,18 +271,112 @@
       ]
     },
     {
-      "id": "arbeitnow-ai-software-engineer-munich-54036",
-      "source": "Arbeitnow",
-      "title": "AI Software Engineer (m/w/d)",
-      "company": "Cyrus Digital GmbH",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/cyrus-digital-gmbh/ai-software-engineer-munich-54036",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/cyrus-digital-gmbh/ai-software-engineer-munich-54036",
+      "id": "remoteok-1138962",
+      "source": "RemoteOK",
+      "title": "SMB Onboarding Coach",
+      "company": "Cloudbeds",
+      "location": "Indonesia",
+      "url": "https://remoteOK.com/remote-jobs/remote-smb-onboarding-coach-cloudbeds-1138962",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-smb-onboarding-coach-cloudbeds-1138962",
       "tags": [
-        "Data Scientist"
+        "sys admin",
+        "customer support",
+        "dev",
+        "exec",
+        "ops",
+        "digital nomad"
       ],
-      "description": "  AI Software Engineer  (m/w/d)    Bis zu 10.000 € OTE   Du liebst AI, baust schon heute eigene Workflows, Automationen oder kleine Applikationen und suchst einen Ort, an dem du dich in diesem Bereich voll entfalten kannst? Dann bist du bei uns richtig. Bei uns baust du Tools, die verändern, wie Menschen im Marketing arbeiten.  Cyrus Digital ist eine Boutique-Agentur für Performance Marketing im E-Commerce. Wir betreuen renommierte D2C-Brands, darunter Luxusbetten24, Pammys, Freiluftkind und viele mehr. Ein großer Teil unserer Arbeit läuft bereits über einen eigenen Stack an AI-Tools, die wir selbst entwickelt haben und täglich einsetzen. Jetzt suchen wir jemanden, der diesen Stack mit uns aufs nächste Level bringt. Das Ziel ist vollständig agentisches Marketing, von der Analyse bis zur fertigen Kampagne.  Du arbeitest direkt mit dem Gründer zusammen, in einem Design-Office im Herzen Schwabings direkt an der LMU, mit allem, was du brauchst, um richtig loszulegen.   Aufgaben     Weiterentwicklung unseres internen Tool-Stacks    Entwicklung neuer AI-gestützter SaaS-Lösungen für agentisches Marketing    Automatisierung und Optimierung unserer Arbeitsabläufe    Verbesserung unserer IT-",
-      "postedAt": 1797264052,
+      "description": "What Makes Cloudbeds Unique\nAt Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel their commercial strategy through a unified platform that integrates with hundreds of partners. And we do it with a completely remote team. Imagine working alongside global innovators to build AI-powered solutions that solve hoteliers' biggest challenges. Since our founding in 2012, we've continually been recognized for excellence, most recently earning top honors at the 2026 HotelTechAwards for Best Hotel Management Software and landing on Deloitte's Technology Fast 500 again, but we're just getting started.\nShift: Monday to Friday, 3:00 PM to 12:00 AM WITA\nHow You'll Make an Impact:\nAs an SMB Onboarding Coach, weâre looking for someone who truly understands hospitality and can step into our clientsâ shoes to demonstrate how our system makes their lives easier. Youâll care for our clients and their properties just as you would for a guest in a hotelâalways going the extra mile. In",
+      "postedAt": "2026-12-15T00:00:18+00:00",
+      "score": 9,
+      "reasons": [
+        "skill: git",
+        "location: Remote",
+        "posted this week"
+      ]
+    },
+    {
+      "id": "remoteok-1138940",
+      "source": "RemoteOK",
+      "title": "CRO Manager E Commerce Â",
+      "company": "Evolve Digital GmbH",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-cro-manager-e-commerce-a-evolve-digital-gmbh-1138940",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-cro-manager-e-commerce-a-evolve-digital-gmbh-1138940",
+      "tags": [
+        "exec",
+        "design",
+        "hr",
+        "copywriting",
+        "ecommerce",
+        "marketing",
+        "digital nomad"
+      ],
+      "description": "      Du hast schon Onlineshops zum Wachsen gebracht und willst fÃ¼r Marken arbeiten, bei denen deine Entscheidungen spÃ¼rbar Umsatz bewegen?    Dann Ã¼bernimm bei EVOLVE die Conversion-Optimierung und Funnelentwicklung von E-Commerce-Brands, von der ersten Analyse bis zum messbaren Ergebnis, mit KI als festem Werkzeug.       Ãber EVOLVE     Wir sind ein ganzheitlicher Wachstumspartner fÃ¼r E-Commerce-Brands im DACH-Raum. Jedes Jahr verwalten wir Ã¼ber 60 Millionen â¬ Adspend und denken jedes Projekt von der Ad Ã¼ber den Funnel bis zur Marge. Zu unseren Kunden gehÃ¶ren Reishunger, SNOCKS, MOLEQLAR und TurbogrÃ¼n. Unser Name ist Programm: Wir entwickeln uns, unsere Dienstleistung und unsere Kunden stÃ¤ndig weiter. Dass das auch fÃ¼r unser Team gilt, zeigen 4,8 von 5 Sternen auf kununu.    Haben wir dein Interesse geweckt? Dann schau dir an, was dich bei uns erwartet.       Das wirst du tun     Du bist verantwortlich fÃ¼r verkaufsstarke Shopseiten und Funnels, die dafÃ¼r sorgen, dass unsere Kunden den Markt outperformen.       Analyse:    Du analysierst Shops, Landingpages und Funnels ganzheitlich und leitest daraus priorisierte Hypothesen und MaÃnahmen ab.       Positionierung:  ",
+      "postedAt": "2026-12-14T16:00:16+00:00",
+      "score": 9,
+      "reasons": [
+        "skill: git",
+        "location: Remote",
+        "posted this week"
+      ]
+    },
+    {
+      "id": "remoteok-1138916",
+      "source": "RemoteOK",
+      "title": "Current Openings",
+      "company": "Remote Raven",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-current-openings-remote-raven-1138916",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-current-openings-remote-raven-1138916",
+      "tags": [
+        "design",
+        "customer support",
+        "accounting",
+        "marketing",
+        "digital nomad"
+      ],
+      "description": "At Remote Raven, we are all proud to work for a company that values integrity, creativity, and diversity. We invest in the professional development and communities of every team member. Our commitment is to foster a supportive culture and sincere relat... Remote Raven provides tailored solutions to meet diverse client needs, ranging from administrative support and accounting to specialized roles like digital marketing and graphic design, as long as the work can be done remotely.  Please mention the word **INTRIGUING** and tag RMTMyLjE5Ni40Ni4xMDQ= when applying to show you read the job post completely (#RMTMyLjE5Ni40Ni4xMDQ=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "postedAt": "2026-12-14T08:00:53+00:00",
+      "score": 9,
+      "reasons": [
+        "skill: git",
+        "location: Remote",
+        "posted this week"
+      ]
+    },
+    {
+      "id": "arbeitnow-internship-g2m-stuttgart-139678",
+      "source": "Arbeitnow",
+      "title": "Internship G2M (m/f/d)",
+      "company": "Sereact GmbH",
+      "location": "Stuttgart Schockenriedstr. 17",
+      "url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/internship-g2m-stuttgart-139678",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/internship-g2m-stuttgart-139678",
+      "tags": [
+        "G2M"
+      ],
+      "description": "  Who We Are:   We build the intelligence that lets robots sense, reason, and act in the real world – not just in labs but in everyday industrial settings like warehouses and factories. Our technology helps closing automation gaps that traditional systems can’t solve. We’re on a mission to redefine how physical work gets done, and we’re looking for curious, bold thinkers to help shape the future of robotics with us.     Overview   We are looking for a motivated, hands-on Intern (m/f/d) to support our sales and go-to-market team. This internship is ideal for students or early-stage professionals who are passionate about leveraging data to drive decision-making in a fast-paced, AI-driven environment. This role is highly operational and impact-driven: You will work at the intersection of sales, marketing, and operations to uncover trends, optimize CRM systems, and contribute to impactful initiatives that improve sales efficiency and effectiveness.     Your Responsibilities     Clean and standardize CRM records    Support Reporting for C-Level executives    Improve data structure and maintain hygiene    Support ongoing CRM maintenance so reporting and sales execution stays reliable    ",
+      "postedAt": 1797360014,
+      "score": 9,
+      "reasons": [
+        "title: react",
+        "skill: react"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-product-manager-decision-product-offer-purchase-confidence-decathlon-app-permanent-cdi-lille-upline-nord-427686",
+      "source": "Arbeitnow",
+      "title": "Senior Product Manager – Decision Product (Offer & Purchase Confidence) | Decathlon App  [Permanent - CDI] (f/m/d)",
+      "company": "Junior Data Scientist - Downstream Demand Forecast - Value Chain ...",
+      "location": "Lille, Upline, Nord",
+      "url": "https://www.arbeitnow.fr/jobs/companies/junior-data-scientist-downstream-demand-forecast-value-chain/senior-product-manager-decision-product-offer-purchase-confidence-decathlon-app-permanent-cdi-lille-upline-nord-427686",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/junior-data-scientist-downstream-demand-forecast-value-chain/senior-product-manager-decision-product-offer-purchase-confidence-decathlon-app-permanent-cdi-lille-upline-nord-427686",
+      "tags": [
+        "Product Management"
+      ],
+      "description": "&lt;p&gt;Use the Job Post Generator - &lt;strong&gt;&lt;a href=&quot;https://gemini.google.com/gem/1hFDPmmzdcBT9OQ9qxvkVitsj8H0OkHvb?usp=sharing&quot;&gt;lien&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;DECATHLON DIGITAL CONTEXT&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;What if technology allowed us to push the boundaries and take sports experiences to new levels? That&#39;s exactly our goal at Decathlon Digital! We are a team of 5,000+ experts in software engineering, product management, data, cloud, and cybersecurity, distributed across Paris, Lille, and Amsterdam. Together, we are creating the largest digital sports platform, leveraging tech innovation from design to value chain optimization, connected experiences and product second life.&lt;/p&gt;\n&lt;p&gt;&lt;br&gt;&lt;strong&gt;Changing the game for good&lt;/strong&gt;. We are in this for the love of sports. And like everything we love, we want it to last. That’s why we are embarking on a journey to create a more sustainable tech model, reducing our direct environmental impact while maintaining a safe, diverse, and inclusive space for",
+      "postedAt": 1797360932,
       "score": 9,
       "reasons": [
         "title: software engineer",
@@ -480,37 +384,132 @@
       ]
     },
     {
-      "id": "arbeitnow-mid-market-account-executive-spanish-speaker-paris-476757",
+      "id": "arbeitnow-ai-software-engineer-energy-billing-baar-376006",
       "source": "Arbeitnow",
-      "title": "Mid Market Account Executive, Spanish Speaker",
-      "company": "boxinc",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/boxinc/mid-market-account-executive-spanish-speaker-paris-476757",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/boxinc/mid-market-account-executive-spanish-speaker-paris-476757",
+      "title": "AI Software Engineer – Energy Billing",
+      "company": "enshift AG",
+      "location": "Baar",
+      "url": "https://www.arbeitnow.ch/jobs/companies/enshift-ag/ai-software-engineer-energy-billing-baar-376006",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/enshift-ag/ai-software-engineer-energy-billing-baar-376006",
       "tags": [
-        "Sales Other"
+        "Software Development"
       ],
-      "description": "&lt;div class=&quot;ace-line&quot;&gt;\n&lt;div class=&quot;ace-line&quot; data-node-type=&quot;line&quot;&gt;\n&lt;div class=&quot;page&quot; data-page-number=&quot;1&quot; data-loaded=&quot;true&quot;&gt;\n&lt;div class=&quot;textLayer&quot;&gt;\n&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;&lt;strong&gt;WHAT IS BOX?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Box (NYSE:BOX) is the leader in Intelligent Content Management. Our platform enables organizations to fuel collaboration, manage the entire content&amp;nbsp;lifecycle, secure critical content, and transform business workflows with enterprise AI. We help companies thrive in the new AI-first era of business. Founded in 2005, Box simplifies work for leading global organizations, including JLL, Morgan Stanley, and Nationwide. Box is headquartered in Redwood City, CA, with offices across the United States, Europe, and Asia.&lt;/p&gt;\n&lt;p&gt;By joining Box, you will have the unique opportunity to continue driving our platform forward. Content powers how we work. It’s the billions of files and information flowing across teams, departments, and key business processes every single day: contracts, invoices, employee records, financials, product spe",
-      "postedAt": 1797263724,
+      "description": " Drive the energy transition by providing sustainable technological solutions through our digital platform, facilitating from planning to contract tendering to implementation of renewable energy systems in real estate and industrial companies. We enable our customers to increase the economic efficiency and CO2 balance of their properties while minimizing technical, commercial, and energy risks.  To strengthen our Energy Billing team, we are looking for a Forward Deployed Engineer, reporting to the Head of Energy Billing, who will build our agentic billing and tenant platform, the foundation of a European neo-utility. You will turn real-time consumption and production data into correct bills, and ideas for future energy products, such as dynamic tariffs, flexibility and battery offers, into working billing logic and software. Join this energy revolution and help us transform energy supply in a sustainable and economically viable way!  Tasks    Develop and own the billing engine and tenant platform: data model, calculation logic, ERP integration and APIs.    Build and run the data pipelines that turn real-time consumption and production data into billable values, including validation",
+      "postedAt": 1797343269,
       "score": 9,
       "reasons": [
-        "title: node",
-        "skill: node"
+        "title: software engineer",
+        "skill: git"
       ]
     },
     {
-      "id": "remoteok-1138896",
+      "id": "arbeitnow-software-engineer-zurich-69982",
+      "source": "Arbeitnow",
+      "title": "Software Engineer",
+      "company": "BLP Digital AG",
+      "location": "Zurich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/blp-digital-ag/software-engineer-zurich-69982",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/blp-digital-ag/software-engineer-zurich-69982",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "  Join BLP and help make the world’s business processes autonomous!    Our agentic platform helps finance and operations teams worldwide remove manual work from their core business processes, so work runs end-to-end with greater control and significant productivity gains.   Today, over 550 enterprise customers use BLP across 1,300+ deployed projects. In the processes we automate, customers achieve productivity improvements of 5 to 10 times.   To date, BLP remains majority employee-owned, with Goldman Sachs holding a minority stake as a growth investor. Our success is driven by deep expertise in technology and business processes, a superior product with strong product-market fit, reflected in an expanding customer base that includes Fortune 500 companies.   BLP is one of Switzerland's fastest-growing SaaS scale-ups; we are now entering our next phase of growth. From our headquarters on Zürich's Bahnhofstrasse, we're expanding globally, with a growing presence across Europe and North America.    Join us and help make autonomous operations the new standard.        About the role  At blp, we create cutting-edge products for automated document processing. We have dedicated engineering t",
+      "postedAt": 1797316815,
+      "score": 9,
+      "reasons": [
+        "title: software engineer",
+        "skill: git"
+      ]
+    },
+    {
+      "id": "arbeitnow-software-engineer-zurich-422637",
+      "source": "Arbeitnow",
+      "title": "Software Engineer",
+      "company": "Keyfactorinc",
+      "location": "Zurich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/keyfactorinc/software-engineer-zurich-422637",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/keyfactorinc/software-engineer-zurich-422637",
+      "tags": [
+        "Business Development"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Keyfactor&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-teams=&quot;true&quot;&gt;Our mission is to securely connect the world: humans, machines, and AI. Keyfactor is the leader in trust infrastructure for AI and machines, helping the world&#39;s largest enterprises and government agencies take control of the cryptographic identities that safeguard every digital interaction. Behind the platform is a global team of people who care deeply about the work and each other. We move fast, think big, and show up for one another every day. If you&#39;re looking for work that matters and a team that brings out your best, we hope you&#39;ll trust your future with Keyfactor!&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;Title:&lt;/strong&gt; Software Engineer&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Location:&amp;nbsp;&lt;/strong&gt;Zurich, Switzerland&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Experience:&lt;/strong&gt; Mid-senior&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Job Function:&lt;/strong&gt; Engineering&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Employment Type:&lt;/strong&gt; Full-Time&lt;/p&gt;\n&lt;p&gt;&lt;strong&g",
+      "postedAt": 1797306919,
+      "score": 9,
+      "reasons": [
+        "title: software engineer",
+        "skill: git"
+      ]
+    },
+    {
+      "id": "arbeitnow-medior-software-engineer-veghel-434694",
+      "source": "Arbeitnow",
+      "title": "Medior Software Engineer",
+      "company": "BAS Group",
+      "location": "Veghel, Noord-Brabant, Nederland",
+      "url": "https://www.arbeitnow.nl/jobs/companies/bas-group/medior-software-engineer-veghel-434694",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/bas-group/medior-software-engineer-veghel-434694",
+      "tags": [
+        "Product & Tech"
+      ],
+      "description": "  Ben jij een Software Engineer die graag zelfstandig bouwt aan slimme, schaalbare software? Wil je technische uitdagingen oplossen, meedenken over nieuwe functionaliteiten en jezelf blijven ontwikkelen binnen een ervaren productteam? Dan is deze functie bij BAS World iets voor jou!    Bij BAS World ontwikkelen we digitale producten waarmee klanten wereldwijd trucks, trailers, machines en onderdelen kunnen kopen en verkopen. Onze software ondersteunt internationale handelsprocessen en wordt dagelijks gebruikt door klanten en collega's over de hele wereld.    Als    Medior Software Engineer    werk je binnen een van onze productteams aan betrouwbare en schaalbare software. Je pakt zelfstandig technische vraagstukken op, denkt mee over de beste oplossingen en bent betrokken bij het volledige ontwikkelproces: van het begrijpen van het probleem tot het bouwen, testen en onderhouden van de oplossing.    Je werkt nauw samen met andere Engineers, Product Owners en collega's vanuit de business. Daarbij krijg je de ruimte om technische keuzes te maken, nieuwe ideeën aan te dragen en jezelf verder te ontwikkelen.      Wat ga je doen?    Als Medior Software Engineer werk je aan digitale produ",
+      "postedAt": 1797359487,
+      "score": 9,
+      "reasons": [
+        "title: software engineer",
+        "skill: git"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-software-engineer-veghel-286244",
+      "source": "Arbeitnow",
+      "title": "Senior Software Engineer",
+      "company": "BAS Group",
+      "location": "Veghel, Noord-Brabant, Nederland",
+      "url": "https://www.arbeitnow.nl/jobs/companies/bas-group/senior-software-engineer-veghel-286244",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/bas-group/senior-software-engineer-veghel-286244",
+      "tags": [
+        "Product & Tech"
+      ],
+      "description": "  Ben jij een ervaren Software Engineer die graag complexe technische uitdagingen oplost en collega’s helpt om beter te worden? Wil je meebouwen aan schaalbare software, technische keuzes maken en direct invloed hebben op de ontwikkeling van digitale producten? Dan is deze functie bij BAS World iets voor jou!    Bij BAS World ontwikkelen we digitale producten waarmee klanten wereldwijd trucks, trailers, machines en onderdelen kunnen kopen en verkopen. Onze software ondersteunt internationale handelsprocessen en wordt dagelijks gebruikt door klanten en collega's over de hele wereld.      Als    Senior Software Engineer    werk je binnen een van onze productteams aan betrouwbare, schaalbare en toekomstbestendige software. Je neemt verantwoordelijkheid voor complexe technische vraagstukken, denkt mee over de beste oplossingen en zorgt ervoor dat onze software ook op de lange termijn goed blijft functioneren en onderhouden kan worden.    Je kijkt verder dan alleen je eigen werkzaamheden. Je helpt andere Engineers groeien, denkt mee over technische keuzes en signaleert risico's en verbeterkansen. Daarbij werk je nauw samen met Product Owners, Engineers en collega's vanuit de business.  ",
+      "postedAt": 1797359487,
+      "score": 9,
+      "reasons": [
+        "title: software engineer",
+        "skill: git"
+      ]
+    },
+    {
+      "id": "remoteok-1138958",
       "source": "RemoteOK",
-      "title": "Staff Software Engineer, Blockchain",
-      "company": "Paxos",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-blockchain-paxos-1138896",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-blockchain-paxos-1138896",
+      "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
+      "company": "ElevenLabs",
+      "location": "UK Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-frontend-leaning-elevenai-elevenlabs-1138958",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-frontend-leaning-elevenai-elevenlabs-1138958",
       "tags": [
         "programming"
       ],
-      "description": "   Applying to Paxos? Our only careers site is      paxos.com/careers     , and we only recruit via @     paxos.com      email. Details below.   ___   About Paxos   Todayâs financial infrastructure is archaic, expensive, inefficient and risky â supporting a system that leaves out more people than it lets in. So weâre rebuilding it.  Weâre on a mission to open the worldâs financial system to everyone by enabling the instant movement of any asset, any time, in a trustworthy way. For over a decade, weâve built blockchain infrastructure that tokenizes, custodies, trades and settles assets for the world's leading financial institutions, like PayPal, Venmo, Mastercard, Interactive Brokers and Charles Schwab.   About the team   The Blockchain team builds the foundational infrastructure that powers Paxos's custody, stablecoin issuance, asset transfer, and staking products across a growing set of blockchain networks. We're a group of engineers working at the intersection of distributed systems, cryptography, and financial infrastructure, and we hold a high bar for security, correctness, and reliability. We work closely with Product, Security, and Compliance, and we value hands-o",
-      "postedAt": "2026-12-12T03:20:08+00:00",
+      "description": " About ElevenLabs  ElevenLabs is an AI research and product company transforming how we interact with technology.  We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.  We have expanded from voice into three main platforms:    ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.    ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.    ElevenAPI gives developers access to our leading AI audio foundational models.    Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders.",
+      "postedAt": "2026-12-14T21:40:20+00:00",
+      "score": 8,
+      "reasons": [
+        "title: frontend",
+        "posted this week"
+      ]
+    },
+    {
+      "id": "remoteok-1138911",
+      "source": "RemoteOK",
+      "title": "AI Software Engineer",
+      "company": "Ensono",
+      "location": "Europe",
+      "url": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911",
+      "tags": [
+        "programming"
+      ],
+      "description": "      \n  At Ensono, our purpose is to be a relentless ally, disrupting the status quo and unleashing our clients to Do Great Things! We enable our clients to achieve key business outcomes that reshape how our world runs. As an expert technology adviser and managed service provider with cross-platform certifications, Ensono empowers our clients to keep up with continuous change and embrace innovation.  Â   \n  Developing impactful solutions is something we do together at Ensono because Ideas Start Here. Great things happen when many voices are heard, and people are supported to run with their ideas. On our teams, you will be backed by leaders with a passion for our business. This is a place where your ideas can Do Great Things.  Â   \n  We can Do Great Things because we have great Associates. The Ensono Core Values unify our diverse talents and are woven into how we do business.  Â   \n  Adventure starts here. Here you will be a part of a team that encourages you to master your craft, ask tomorrowâs questions today, and chart your path. Our Associates focus on client impact with curiosity and a feeling of relentless commitment.  Â   \n    About the role    Â   \n      \n  Join Ensonoâ",
+      "postedAt": "2026-12-14T00:20:08+00:00",
       "score": 8,
       "reasons": [
         "title: software engineer",

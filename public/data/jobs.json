@@ -1,8 +1,8 @@
 {
-  "scannedAt": "2026-12-16T15:49:06.820Z",
+  "scannedAt": "2026-12-17T11:27:31.861Z",
   "profileHeadline": "Software developer open to remote and Kenya-based roles",
   "sourceErrors": [],
-  "count": 21,
+  "count": 23,
   "jobs": [
     {
       "id": "remotive-2069746",
@@ -194,82 +194,57 @@
       ]
     },
     {
-      "id": "remoteok-1138851",
-      "source": "RemoteOK",
-      "title": "Senior Design Engineer",
-      "company": "Coder Technologies Inc.",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-design-engineer-coder-technologies-inc-1138851",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-design-engineer-coder-technologies-inc-1138851",
-      "tags": [
-        "design"
-      ],
-      "description": "  What you'll do here     Make our design system legible to AI: tokens, component docs and context that agents actually use    Build and maintain the skills, rules and context files that make agent-written UI follow that system by default    Enable designers and engineers to ship simple UI changes on their own, with no other human in the loop without compromising quality    Review AI-generated frontend code critically. When it falls short, fix the skill, the  AGENTS.md  or guardrail, not just the PR    Build prototypes with AI and take them from idea or mockup to merged PR, stepping in by hand when needed. Partner closely with frontend engineers    Own accessibility: automated checks where possible, hands-on fixes where not    Add craft to the product through motion and micro-interactions that make Coder a joy to use    Partner closely with Product Designers and own selected projects end to end     What we're looking for     5+ years building production web interfaces, with a portfolio of shipped work that shows both design and engineering craft    Strong React, TypeScript and CSS: deep enough to spot what's wrong in AI-written code and fix it by hand. Tailwind and Storybook are a ",
-      "postedAt": "2026-12-10T15:20:17+00:00",
-      "score": 18,
-      "reasons": [
-        "title: frontend",
-        "title: react",
-        "skill: react",
-        "skill: css"
-      ]
-    },
-    {
-      "id": "arbeitnow-web-developer-intern-hilversum-438175",
+      "id": "arbeitnow-full-stack-developer-zwolle-244269",
       "source": "Arbeitnow",
-      "title": "Web developer intern",
-      "company": "Pluxbox BV",
-      "location": "Hilversum",
-      "url": "https://www.arbeitnow.nl/jobs/companies/pluxbox-bv/web-developer-intern-hilversum-438175",
-      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/pluxbox-bv/web-developer-intern-hilversum-438175",
-      "tags": [
-        "Web Development"
-      ],
-      "description": " Position offered: Web developer intern  Job Type: 40 hour, Internship  Number of position: 1  What you will be doing  As a Web Developer (React), you are part of the Marketing team, and responsible for the maintenance, optimization, and continuous development of the Pluxbox website and digital web experiences that support the growth and positioning of Pluxbox worldwide. You translate brand, product, and user needs into modern, scalable, and high-performing web solutions that create impact.  You work closely with our designers, marketer, data analyst, and fellow developers to continuously improve and evolve the website experience. Together, you use insights, user behavior, and performance data to make informed decisions and create measurable impact. From maintaining and refining existing components to developing new pages, features, and integrations, you are involved throughout the entire development lifecycle.  You look beyond individual pages and tickets, thinking holistically about performance, usability, maintainability, and long-term scalability. How can we continuously improve the user experience? Where can we simplify and optimize workflows? And how can we ensure the website",
-      "postedAt": 1797429641,
+      "title": "Full-Stack Developer",
+      "company": "Friday Recruitment",
+      "location": "Zwolle, Overijssel, Nederland",
+      "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/full-stack-developer-zwolle-244269",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/full-stack-developer-zwolle-244269",
+      "tags": [],
+      "description": "  Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op!      Als Full-Stack Developer werk je voor en met klanten aan innovatieve projecten. Je weet goed samen te werken in Agile development teams en kunt goed communiceren met andere disciplines. Samen met jouw team van full stackers denk je mee en adviseer je over de implementatie en haalbaarheid van de software.  Dit bedrijf creëert platforms, software en applicaties&nbsp;en helpen andere bedrijven daarmee in te spelen op de veranderende digitale wereld. Deze organisatie bestaat grotendeels uit jonge medewerkers. Ook organiseert het team geregeld momenten om samen te komen, voor lunch of gezellige avonden.      Je bent leergierig en niet bang om je mening uit te spreken. Wanneer jij iets niet weet, zoek je net zolang door totdat je het wel weet en je deelt deze kennis met je collega's.&nbsp;Daarnaast heb je:    Meerdere jaren ontwikkelervaring als Full-Stack&nbsp;Developer;    Aantoonbare ervaring met een van de drie grote JS frameworks Angular, React of Vue;    Je hebt kennis van C#, MVC, ASP.NET, .NET Core, Azure en/of TypeScript;    Je hebt",
+      "postedAt": 1797456710,
       "score": 18,
       "reasons": [
         "title: react",
-        "title: web developer",
+        "title: full stack",
         "skill: react",
         "skill: git"
       ]
     },
     {
-      "id": "arbeitnow-freelance-senior-typescript-nextjs-engineers-german-c1-front-end-back-end-ops-ux-ui-london-398635",
+      "id": "arbeitnow-senior-frontend-engineer-react-berlin-370713",
       "source": "Arbeitnow",
-      "title": "Freelance Senior TypeScript / Next.js Engineers (m/f/d), German C1: front end, back end, ops, UX/UI",
-      "company": "B-works",
-      "location": "London · Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/b-works/freelance-senior-typescript-nextjs-engineers-german-c1-front-end-back-end-ops-ux-ui-london-398635",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/b-works/freelance-senior-typescript-nextjs-engineers-german-c1-front-end-back-end-ops-ux-ui-london-398635",
+      "title": "Senior Frontend Engineer - React",
+      "company": "Researchgate",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/researchgate/senior-frontend-engineer-react-berlin-370713",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/researchgate/senior-frontend-engineer-react-berlin-370713",
       "tags": [
-        "Remote",
-        "Software Development"
+        "Engineering"
       ],
-      "description": " The project  B-works is a Swiss digital agency founded in 2016 and based in Cham. We build, migrate and operate Drupal websites for organisations in the public and private sector, among them Kantonsspital Baden, and we build and maintain web applications, for example an environmental calculator, a survey platform and a social media management app.  We are bidding for a multi-year contract with a Swiss cantonal administration: the takeover, maintenance, support, operation and further development of an AI-supported web application for small and medium-sized companies. The application has been live since 2026.  Stack: TypeScript, Next.js (App Router), React, Prisma, PostgreSQL, a headless CMS and serverless hosting on Vercel, with CI/CD and automated tests.  The tender asks us to name the key persons, so we are putting the team together now. Project lead and all client communication sit with B-works.   Important:  the engagement is conditional on B-works winning the contract. The planned contract start is 1 April 2027.  Roles we are looking for     Front-end engineer:  React and Next.js, interactive data visualisations, accessibility     Back-end engineer:  TypeScript on the server, ",
-      "postedAt": 1797418852,
-      "score": 16,
+      "description": " \n ResearchGate is the professional network for scientists and researchers. From climate change and emerging diseases to food security and the responsible development of AI, the challenges facing our world are complex. Still, we’re optimistic about the power of millions of scientists working together to tackle them. We provide scientists with the help and support they need by connecting them to the world’s most active scientific community. \n We've built a platform that gives the world's scientists the tools and services they need to connect, collaborate, and advance their research. Over 25 million members from 193 countries use ResearchGate to share, discover, and discuss research. \n   Objective of the role   \n We're looking for an enthusiastic frontend engineer with the skills and ability to turn great ideas into reality. You should have an in-depth understanding of current web technologies and front-end development, and be passionate about creating a great user experience. Your input will help us grow and maintain our React front-end. \n Join a team that encourages you to explore, learn, and go beyond, while seeing your work lead to actionable results. Put your creative problem-so",
+      "postedAt": 1797476807,
+      "score": 15,
       "reasons": [
+        "title: frontend",
         "title: react",
-        "skill: react",
-        "skill: git",
-        "location: Remote"
+        "skill: react"
       ]
     },
     {
-      "id": "arbeitnow-director-partnerships-europe-409443",
+      "id": "arbeitnow-director-partnerships-europe-23813",
       "source": "Arbeitnow",
       "title": "Director Partnerships, Europe",
       "company": "cloudbeds",
       "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/cloudbeds/director-partnerships-europe-409443",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/cloudbeds/director-partnerships-europe-409443",
+      "url": "https://www.arbeitnow.ch/jobs/companies/cloudbeds/director-partnerships-europe-23813",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/cloudbeds/director-partnerships-europe-23813",
       "tags": [
         "Strategic Partnerships"
       ],
       "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p data-path-to-node=&quot;0&quot;&gt;&lt;strong data-path-to-node=&quot;0&quot; data-index-in-node=&quot;0&quot;&gt;What Makes Cloudbeds Unique&lt;/strong&gt;&lt;/p&gt;\n&lt;p data-path-to-node=&quot;1&quot;&gt;At &lt;a href=&quot;https://www.cloudbeds.com/&quot;&gt;Cloudbeds&lt;/a&gt;, we&#39;re not just building software, we&#39;re transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel their commercial strategy through a unified platform that integrates with hundreds of partners. And we do it with a completely remote team. Imagine working alongside global innovators to build AI-powered solutions that solve hoteliers&#39; biggest challenges. Since our founding in 2012, we&#39;ve continually been recognized for excellence, most recently earning top honors at the 2026 HotelTechAwards for Best Hotel Management Software and landing on Deloitte&#39;s Technology Fast 500 again, but we&#39;re just getting started.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;How You&#39;ll Make an Impa",
-      "postedAt": 1797425716,
+      "postedAt": 1797425717,
       "score": 13,
       "reasons": [
         "title: node",
@@ -278,23 +253,40 @@
       ]
     },
     {
-      "id": "arbeitnow-public-sector-account-executive-uk-451400",
+      "id": "arbeitnow-software-engineer-huisartsenzorg-oosterhout-176915",
       "source": "Arbeitnow",
-      "title": "Public Sector Account Executive - UK",
-      "company": "chainguard",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/chainguard/public-sector-account-executive-uk-451400",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/chainguard/public-sector-account-executive-uk-451400",
+      "title": "Software Engineer Huisartsenzorg",
+      "company": "PharmaPartners",
+      "location": "Oosterhout, Noord-Brabant, Nederland",
+      "url": "https://www.arbeitnow.nl/jobs/companies/pharmapartners/software-engineer-huisartsenzorg-oosterhout-176915",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/pharmapartners/software-engineer-huisartsenzorg-oosterhout-176915",
       "tags": [
-        "International Sales"
+        "Research and Development"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk.&amp;nbsp;&lt;br&gt;&lt;br&gt;Our customers include Fortune 500 enterprises and global industry leaders, including Anduril, Canva, Fortinet, Hewlett Packard Enterprise, OpenAI, Snap Inc., and Snowflake. &lt;br&gt;&lt;br&gt;Chainguard is venture-backed by leading investors, including Amplify, IVP, Kleiner Perkins, Lightspeed Venture Partners, Mantis VC, Redpoint Ventures, Sequoia Capital, and Spark Capital.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;We&#39;re looking for a highly motivated Public Sector Sales Executive to lead Chainguard&#39;s growth across UK central government, defence and security, health, and local government. You will have strong market knowledge and enjoy building relationships with senior decision makers, from CIOs and CISOs to heads of digital and engineering, to evangelise building secure and reliable software.&lt;/p&gt;\n&lt;p&gt;Our sales team walks a mile in our cust",
-      "postedAt": 1797425719,
-      "score": 13,
+      "description": "  Met je hoofd in AI-first engineering en je hart bij betrouwbare zorgsoftware!   PharmaPartners ontwikkelt en beheert software waarmee duizenden zorgverleners dagelijks werken. Binnen onze Business Unit Huisartsenzorg ondersteunen we huisartsenpraktijken, zorggroepen en huisartsenposten met innovatieve softwareoplossingen zoals Medicom.    Om onze oplossingen verder te ontwikkelen zoeken wij een:     Software Engineer Huisartsenzorg  32-40 uur per week     Jouw impact  Softwareontwikkeling verandert snel. Waar je vroeger elke regel code zelf schreef, werk je nu samen met AI-agents die een groot deel van het bouwwerk voor hun rekening nemen. Maar de verantwoordelijkheid voor het eindresultaat blijft bij jou, en in de zorg telt dat extra zwaar.    Als Software Engineer bouw je full stack aan de oplossingen die huisartsenpraktijken dagelijks gebruiken. Je werkt AI-first en spec-driven: je stuurt AI-agents aan, reviewt en valideert wat ze opleveren en bewaakt dat de software technisch samenhangend, veilig, schaalbaar en onderhoudbaar is. Van prototype tot productie.    Je werkt in een klein, zelfsturend team met een tweede Software Engineer, een Product Engineer en een Test Engineer. ",
+      "postedAt": 1797456711,
+      "score": 12,
       "reasons": [
         "title: software engineer",
-        "skill: git",
-        "location: Remote"
+        "title: full stack"
+      ]
+    },
+    {
+      "id": "arbeitnow-software-developer-harderwijk-269897",
+      "source": "Arbeitnow",
+      "title": "Software developer",
+      "company": "Friday Recruitment",
+      "location": "Harderwijk, Gelderland, Nederland",
+      "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/software-developer-harderwijk-269897",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/software-developer-harderwijk-269897",
+      "tags": [],
+      "description": "  Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op!   Dit bedrijf bouwt applicaties en koppelingen op basis van Low-code. Als software developer bij dit bedrijf ga je&nbsp;innovatieve onderdelen ontwikkelen die het potentieel van Low-Code nog krachtiger maken. Jij gaat verder waar Low-code stopt.&nbsp;De onderdelen zullen onder andere bestaan uit front-end componenten, API’s en jobs voor geavanceerde algoritmes, die gebruik maken van de kracht van Microsoft Azure. Je gaat werken met moderne technieken, waaronder Docker, Dapr, Cosmos DB en Azure API Management. Je kunt vaak programmeren in .NET (C#) en React (Typescript). Je zult zowel vrijheid als ondersteuning krijgen in je werkzaamheden. Uiteraard besteed je ook aandacht aan de kwaliteit van je code.  Dit bedrijf bouwt applicaties en koppelingen op basis van Low-code. Ze helpen bedrijven in het MKB zodat zij zelf applicaties kunnen ontwikkelen en hiermee organisaties kunnen digitaliseren. Dit bedrijf haalt daarmee de drempel weg voor niet-it-ers om bedrijfsapps te bouwen.     Jij bent leergierig en gedreven om programmeeruitdagingen zo goe",
+      "postedAt": 1797456710,
+      "score": 12,
+      "reasons": [
+        "title: react",
+        "skill: react",
+        "skill: git"
       ]
     },
     {
@@ -317,18 +309,78 @@
       ]
     },
     {
-      "id": "arbeitnow-senior-software-engineer-dom-lws-452643",
+      "id": "arbeitnow-seo-content-experience-manager-hanover-141734",
       "source": "Arbeitnow",
-      "title": "Senior Software Engineer, DOM LWS",
-      "company": "mozilla",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/mozilla/senior-software-engineer-dom-lws-452643",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/mozilla/senior-software-engineer-dom-lws-452643",
+      "title": "SEO Content Experience Manager (m/w/d)",
+      "company": "Better Sell Online GmbH",
+      "location": "Hanover",
+      "url": "https://www.arbeitnow.com/jobs/companies/better-sell-online-gmbh/seo-content-experience-manager-hanover-141734",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/better-sell-online-gmbh/seo-content-experience-manager-hanover-141734",
       "tags": [
-        "Firefox"
+        "Online Marketing"
       ],
-      "description": "&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt;\n&lt;p&gt;&lt;strong&gt;Why Mozilla?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology and helping to reclaim an internet built for people, not companies. Our work focuses on diverse areas including AI, social media, security and more. And we’re doing this while never losing our focus on our core mission – to make the internet better for people.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;The Mozilla Corporation is wholly owned by the non-profit 501(c) Mozilla Foundation. This means we aren’t beholden to any shareholders — only to our mission. Along with thousands of volunteer contributors and collaborators all over the world, Mozillians design, build and distribute &lt;strong&gt;open-source&lt;/strong&gt; software that enables people to enjoy the internet on their terms.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt",
-      "postedAt": 1797425721,
+      "description": " Festanstellung, Vollzeit, ab sofort, Hannover (hybrid) und remote  In unserer schnelllebigen Welt ist kreatives SEO-Copywriting der Schlüssel, um blitzschnell eine Verbindung zwischen Unternehmen und ihrer Community herzustellen. Hast du das Zeug dazu, komplexe Themen in packende Inhalte zu verwandeln, die nicht nur die Menschen begeistern, sondern auch top Google Rankings erzielen? Dann bist du bei uns genau richtig! Werde Teil von Better Sell Online und hilf uns dabei, die Content-Identitäten namhafter Shopify Shops auf das nächste Level zu heben.  SEO Content Experience Manager tasks   Strategische Entwicklung von Inhalten für Shops, Websites, Blogs und Social-Media-Kanäle  Durchführung von Keyword-Recherchen und -Analysen zur Identifizierung relevanter Themen und Keywords  Erstellung von SEO-optimierten Meta-Angaben  Überprüfung und Optimierung bestehender Inhalte auf ihrer SEO-Leistung  Enge Zusammenarbeit mit unseren SEO Growth Managern bei der Entwicklung und Umsetzung von Content-Strategien, Keyword-Prioritäten und SEO-Anforderungen  Verwaltung und Pflege der Redaktionspläne  Aufbau und Pflege von Seiten und Inhalten in Shopify sowie Abstimmung mit unseren Shopify Frontend",
+      "postedAt": 1797487241,
+      "score": 10,
+      "reasons": [
+        "title: frontend",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-principal-technical-consultant-96152",
+      "source": "Arbeitnow",
+      "title": "Principal Technical Consultant",
+      "company": "Pingidentity",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/pingidentity/principal-technical-consultant-96152",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/pingidentity/principal-technical-consultant-96152",
+      "tags": [
+        "1100 Professional Service"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Ping Identity:&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it&#39;s not just something we provide our customers. It&#39;s something that inspires our company. People don&#39;t come here to join a culture that&#39;s built on digital freedom. They come to cultivate it.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Our intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;While protecting digital identities is at the core of our technology, protecting individual identities is at the core of our culture.&amp;nbsp;&lt;a href=&quot;https://www.pingidentity.com/en/company/championing-every-identity.html&quot;&gt;We champion every identity.&lt;/a&gt; One of our core values, Respect Individuality, reminds us to celebrate differences so you are empowered to bring your authentic self to work.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;We&#39;re headquartered in Denver, Colorado and we ",
+      "postedAt": 1797490516,
+      "score": 10,
+      "reasons": [
+        "skill: html",
+        "skill: git",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-software-frontend-engineer-payment-lifecycle-paris-or-full-remote-france-216450",
+      "source": "Arbeitnow",
+      "title": "Software Frontend Engineer - Payment Lifecycle (Paris or Full Remote France)",
+      "company": "Alma",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alma/software-frontend-engineer-payment-lifecycle-paris-or-full-remote-france-216450",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/alma/software-frontend-engineer-payment-lifecycle-paris-or-full-remote-france-216450",
+      "tags": [
+        "Engineering"
+      ],
+      "description": " 🧡  About Alma   At Alma, we believe sustainable commerce depends on fair, well‑balanced trade. Because finance plays a pivotal role in business, our mission is to put it back in its rightful place - serving merchants and consumers. Our installment and deferred payment solutions help merchants boost sales by 20% or more, increase customer loyalty, and deliver a seamless shopping experience - without encouraging bad debt. As the buy now pay later leader in France and active in 10 European countries, we've empowered over +25,000 merchants and 10 million consumers. With 400+ Almakers and €100M+ ARR, Alma is scaling rapidly across Europe as a member of the Next40, and we're just getting started!    👐  About the team   The Payment Lifecycle team owns the frontend experience of payment methods across Alma’s checkout and merchant portal. By bringing this ownership closer to the team, we aim to make the implementation and maintenance of payment methods smoother, more predictable and less dependent on other teams.  You will report to  Timur Girgin , and work closely with a Product Manager, backend engineers and several partner teams, including CXP and CAPP. As the team’s frontend owner, y",
+      "postedAt": 1797500415,
+      "score": 10,
+      "reasons": [
+        "title: frontend",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-remote-machine-learning-engineer-france-472805",
+      "source": "Arbeitnow",
+      "title": "Machine Learning Engineer (m/f/d)",
+      "company": "Hilobyaktiia",
+      "location": "France · Remote",
+      "url": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-france-472805",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-france-472805",
+      "tags": [
+        "Medical Devices",
+        "Software Engineering",
+        "Remote"
+      ],
+      "description": "   About Hilo by Aktiia    High blood pressure is the world's most common disease, causing 18M deaths each year. At Hilo by Aktiia, we're building a world where no lives are lost to its effects, with technology that helps people take control of their health.  We're a venture-backed scale-up with $96M raised from investors in Europe and the US. Rooted in 18 years of research at the Swiss Center for Electronics and Microtechnology (CSEM), our device is the world's only medically accurate, cuffless, continuous blood pressure monitor for daily use, clinically validated and CE Marked as a Class IIa medical device, now available in 12 countries. In July 2026, we launched in the US.  We're a remote-first company headquartered in Neuchâtel, Switzerland, united by our passion for impact and innovation. Applicants must already hold a valid visa or work permit for their country of residence, as Hilo is not able to provide visa sponsorship.       Role overview    We are looking for a Machine Learning Engineer to join the Algorithm Team at Hilo and contribute to the development of next-generation algorithms for continuous, non-invasive cardiovascular monitoring.  The successful candidate will w",
+      "postedAt": 1797474019,
       "score": 10,
       "reasons": [
         "title: software engineer",
@@ -336,18 +388,18 @@
       ]
     },
     {
-      "id": "arbeitnow-remote-director-of-sales-europe-144133",
+      "id": "arbeitnow-principal-software-engineer-search-infra-elasticsearch-416882",
       "source": "Arbeitnow",
-      "title": "Director of Sales, Europe",
-      "company": "planetlabs",
-      "location": "Remote · Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/planetlabs/remote-director-of-sales-europe-144133",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/planetlabs/remote-director-of-sales-europe-144133",
+      "title": "Principal Software Engineer - Search Infra - Elasticsearch",
+      "company": "Elastic",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.ch/jobs/companies/elastic/principal-software-engineer-search-infra-elasticsearch-416882",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/elastic/principal-software-engineer-search-infra-elasticsearch-416882",
       "tags": [
-        "Sales Manager"
+        "Platform - Elasticsearch"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;Welcome to Planet. We believe in using space to help life on Earth.&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a space company and data company all rolled into one.&lt;/p&gt;\n&lt;p&gt;Customers and users across the globe use Planet&#39;s data to develop new technologies, drive revenue, power research, and solve our world’s toughest obstacles.&lt;/p&gt;\n&lt;p&gt;As we control every component of hardware design, manufacturing, data processing, and software engineering, our office is a truly inspiring mix of experts from a variety of domains.&lt;/p&gt;\n&lt;p&gt;We have a people-centric approach toward culture and community and we strive to iterate in a way that puts our team members first and prepares our company for growth. Join Planet and be a part of our mission to change the way people see the world.&lt;/p&gt;\n&lt;p&gt;Pl",
-      "postedAt": 1797414921,
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.&lt;/p&gt;&lt;/div&gt;&lt;h3&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;&lt;strong&gt;What is The Role:&lt;/strong&gt;&lt;/span&gt;&lt;/h3&gt;\n&lt;p&gt;We&#39;re looking for a Principal Software Engineer to join the Elasticsearch - Search Infra team.&amp;nbsp; This globally-distributed team of experienced engineers focuses on delivering a robust and feature-rich search experience, including contributing to improving the search experience in Lucene. This is a principle software engineering role that entail",
+      "postedAt": 1797458138,
       "score": 10,
       "reasons": [
         "title: software engineer",
@@ -453,61 +505,16 @@
       ]
     },
     {
-      "id": "remoteok-1138916",
-      "source": "RemoteOK",
-      "title": "Current Openings",
-      "company": "Remote Raven",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-current-openings-remote-raven-1138916",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-current-openings-remote-raven-1138916",
-      "tags": [
-        "design",
-        "customer support",
-        "accounting",
-        "marketing",
-        "digital nomad"
-      ],
-      "description": "At Remote Raven, we are all proud to work for a company that values integrity, creativity, and diversity. We invest in the professional development and communities of every team member. Our commitment is to foster a supportive culture and sincere relat... Remote Raven provides tailored solutions to meet diverse client needs, ranging from administrative support and accounting to specialized roles like digital marketing and graphic design, as long as the work can be done remotely.  Please mention the word **INTRIGUING** and tag RMjAuMTY5LjExNy4xMzY= when applying to show you read the job post completely (#RMjAuMTY5LjExNy4xMzY=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
-      "postedAt": "2026-12-14T08:00:53+00:00",
-      "score": 9,
-      "reasons": [
-        "skill: git",
-        "location: Remote",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "arbeitnow-product-engineer-berlin-306164",
+      "id": "arbeitnow-software-engineering-internship-london-bolton-423691",
       "source": "Arbeitnow",
-      "title": "Product Engineer",
-      "company": "Bsteuern",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/bsteuern/product-engineer-berlin-306164",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/bsteuern/product-engineer-berlin-306164",
-      "tags": [
-        "Engineering"
-      ],
-      "description": " Betriebliche Steuern sind kompliziert – Steuerberatung muss es nicht sein. Für die meisten Unternehmen bedeutet sie bis heute Papierstapel, lange E-Mail-Verläufe und Warten. Das wollen wir grundlegend ändern.  Bei b'steuern verbinden wir Steuerberatung, Software und KI von Anfang an miteinander. Unser Ziel ist nicht, eine klassische Steuerkanzlei einfach digitaler zu machen. Wir definieren neu, was Steuerberatung bedeutet: mit KI-Agenten, die ganze Arbeitsabläufe eigenständig übernehmen, und Software, die Menschen genau dort einbindet, wo sie gebraucht werden.  Dafür reicht es nicht, bestehende Prozesse einfach in Software zu übersetzen. Wir müssen verstehen, welche Arbeit überhaupt noch von Menschen erledigt werden muss, was KI-Agenten eigenständig übernehmen können und wie daraus zuverlässige, skalierbare Systeme entstehen.   Als Product Engineer findest du die Probleme, die es wert sind, gelöst zu werden – und löst sie von Anfang bis Ende.  Du arbeitest direkt mit unserem Steuerteam zusammen, verstehst die Herausforderungen im Arbeitsalltag und entwickelst eigenständig Lösungen: von der ersten Idee über Backend, Frontend und KI-Integration bis zum produktiven Einsatz.  Dabei bi",
-      "postedAt": 1797424812,
-      "score": 9,
-      "reasons": [
-        "title: frontend",
-        "skill: git"
-      ]
-    },
-    {
-      "id": "arbeitnow-software-engineer-net-woerden-458517",
-      "source": "Arbeitnow",
-      "title": "Software Engineer (.NET)",
-      "company": "CCS Connects",
-      "location": "Woerden, Utrecht, Nederland",
-      "url": "https://www.arbeitnow.nl/jobs/companies/ccs-connects/software-engineer-net-woerden-458517",
-      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/ccs-connects/software-engineer-net-woerden-458517",
-      "tags": [
-        "Development"
-      ],
-      "description": "  Your Mission    As a Software Engineer at CCS, you'll play a key role in our modernization journey—bridging legacy systems with future-ready solutions. You’ll help deliver innovative, high-quality software that transforms how our clients operate. Modernization is not just about adopting new technologies—it’s about continuously improving how we build, learn, and grow. You love experimenting, learning by doing, and inspiring others to raise the bar.     What You’ll Do     You’ll join a team focused on modernizing our insurance back-office systems—critical components in our clients' ecosystems. Your main focus will be on  SureCore , our next-gen solution that works in tandem with  Level , our trusted legacy platform. This hybrid approach lets us evolve system functionality domain by domain. You enjoy working at the intersection of old and new tech, and you thrive on technical challenges that require creativity and collaboration.        Your Skills &amp; Experience    &nbsp;    Must-have:   &nbsp;    Strong experience with .NET    Hands-on knowledge of Domain-Driven Design (DDD)    Comfortable with Docker and container orchestration    Proficient in GitHub for version control and col",
-      "postedAt": 1797402716,
+      "title": "Software Engineering Internship - London",
+      "company": "Samsara",
+      "location": "Bolton, England, United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/samsara/software-engineering-internship-london-bolton-423691",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/samsara/software-engineering-internship-london-bolton-423691",
+      "tags": [],
+      "description": "    Who we are   \n  Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing — and we are excited to help digitally transform their operations at scale.  \n  Working at Samsara means you'll help define the future of physical operations and be on a team that's shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you'll have the autonomy and support to make an impact as we build for the long term.     About the role:  \n Samsara interns dive into challenging, real-world projects with the same freedom and responsibility as our full-time engineers",
+      "postedAt": 1797497129,
       "score": 9,
       "reasons": [
         "title: software engineer",
@@ -515,22 +522,42 @@
       ]
     },
     {
-      "id": "remoteok-1138911",
-      "source": "RemoteOK",
-      "title": "AI Software Engineer",
-      "company": "Ensono",
-      "location": "Europe",
-      "url": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911",
+      "id": "arbeitnow-plc-software-engineer-satigny-355219",
+      "source": "Arbeitnow",
+      "title": "PLC Software Engineer",
+      "company": "Secheron S Dot A",
+      "location": "Satigny, Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/secheron-s-dot-a/plc-software-engineer-satigny-355219",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/secheron-s-dot-a/plc-software-engineer-satigny-355219",
       "tags": [
-        "programming"
+        "Electrical/Electronic Manufacturing",
+        "Engineering & R&D"
       ],
-      "description": "      \n  At Ensono, our purpose is to be a relentless ally, disrupting the status quo and unleashing our clients to Do Great Things! We enable our clients to achieve key business outcomes that reshape how our world runs. As an expert technology adviser and managed service provider with cross-platform certifications, Ensono empowers our clients to keep up with continuous change and embrace innovation.  Â   \n  Developing impactful solutions is something we do together at Ensono because Ideas Start Here. Great things happen when many voices are heard, and people are supported to run with their ideas. On our teams, you will be backed by leaders with a passion for our business. This is a place where your ideas can Do Great Things.  Â   \n  We can Do Great Things because we have great Associates. The Ensono Core Values unify our diverse talents and are woven into how we do business.  Â   \n  Adventure starts here. Here you will be a part of a team that encourages you to master your craft, ask tomorrowâs questions today, and chart your path. Our Associates focus on client impact with curiosity and a feeling of relentless commitment.  Â   \n    About the role    Â   \n      \n  Join Ensonoâ",
-      "postedAt": "2026-12-14T00:20:08+00:00",
-      "score": 8,
+      "description": " With over 140 years of Swiss engineering heritage, Sécheron Hasler Group is a global leader in high-power electrical and electronic equipment. Our solutions power railways, renewable energy, DC and AC networks, and industrial systems worldwide trusted for their precision, reliability, and innovation.  At the heart of modern rail infrastructure, our Traction Power Systems unit delivers cutting-edge DC and AC traction substations, protection systems, power conversion and digital monitoring solutions. Join us to shape the future of sustainable mobility with technology that keeps cities and countries moving. For the expansion of our team, we are seeking to hire in&nbsp;Geneva a dynamic and motivated&nbsp;PLC Software Engineer (permanent contract at 100%; 80% can be evaluated).     Tasks:     Design, develop, and implement PLC software solutions for customer projects involving Traction Power Systems.  Participate in internal and customer project kick-off meetings.  Review tender documentation against customer requirements, Sécheron specifications, and cost calculations.  Perform PLC software engineering activities, including flowcharts, software design, and PLC/HMI programming.  Develo",
+      "postedAt": 1797434413,
+      "score": 9,
       "reasons": [
         "title: software engineer",
-        "posted this week"
+        "skill: git"
+      ]
+    },
+    {
+      "id": "arbeitnow-regional-sales-director-enterprise-digital-native-benelux-amsterdam-486036",
+      "source": "Arbeitnow",
+      "title": "Regional Sales Director, Enterprise - Digital Native (Benelux)",
+      "company": "Cognition",
+      "location": "Benelux",
+      "url": "https://www.arbeitnow.nl/jobs/companies/cognition/regional-sales-director-enterprise-digital-native-benelux-amsterdam-486036",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/cognition/regional-sales-director-enterprise-digital-native-benelux-amsterdam-486036",
+      "tags": [
+        "Sales"
+      ],
+      "description": "  We are an applied AI lab building end-to-end software agents.   We're the makers of Devin, the first AI software engineer.   Our team is extremely talent-dense. Among our founding team, we have world-class competitive programmers, former founders, and leaders from companies at the cutting edge of AI including Scale AI, Palantir, Cursor, Waymo, Tesla, Lunchclub, Modal, Google DeepMind, and Nuro.  Building Devin is just the first step—our hardest challenges still lie ahead. If you’re excited to solve some of the world’s biggest problems and build AI that can reason on real-world tasks, apply to join us.      Regional Sales Director, Enterprise    Benelux, including Digital Natives    Amsterdam, Netherlands       About the Role   We're looking for a  Regional Sales Director  to lead a team of Account Directors driving net-new and expansion revenue across large, established enterprises: companies whose engineering organizations are ready to be transformed by AI.  This is a player-coach role in a high-ownership environment. You will set strategy, close alongside your team on the largest deals, and build one of the most consequential enterprise sales teams in AI. You will be a key play",
+      "postedAt": 1797489615,
+      "score": 9,
+      "reasons": [
+        "title: software engineer",
+        "skill: git"
       ]
     }
   ]

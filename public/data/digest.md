@@ -1,42 +1,42 @@
-# Job Radar digest (2026-12-17)
+# Job Radar digest (2026-12-18)
 
-1. **Tech Lead Full-Stack Rails Engineer** — Mitre Media (29)
+1. **Développeur Node.js / Full Stack H/F** — MOBIAPPS (27)
+   https://www.arbeitnow.fr/jobs/companies/mobiapps/developpeur-nodejs-full-stack-h-f-nantes-263521
+2. **Tech Lead Full-Stack Rails Engineer** — Mitre Media (27)
    https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746
-2. **Professional Fullstack Entwickler - Angular / PHP / UX/UI (80%) (Ref.Nr.: 48599)** — Wavestone Germany AG (28)
-   https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/professional-fullstack-entwickler-angular-php-ux-ui-80-refnr-48599-bern-203857
 3. **Full-Stack Developer** — Fluence International, Inc. (27)
    https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165
-4. **Remote Office Assistant** — Coalition Technologies  (19)
+4. **Senior Software Engineer (UI/UX)** — FinStrat Management (23)
+   https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082
+5. **Staff Software Engineer, Full Stack** — NVIDIA (20)
+   https://remoteOK.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093
+6. **Remote Office Assistant** — Coalition Technologies  (19)
    https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495
-5. **Produktspezialist:in (German-speaking)** — Creative Force  (19)
+7. **Produktspezialist:in (German-speaking)** — Creative Force  (19)
    https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212
-6. **Full-Stack Developer** — Friday Recruitment (18)
-   https://www.arbeitnow.nl/jobs/companies/friday-recruitment/full-stack-developer-zwolle-244269
-7. **Senior Frontend Engineer - React** — Researchgate (15)
-   https://www.arbeitnow.com/jobs/companies/researchgate/senior-frontend-engineer-react-berlin-370713
-8. **Director Partnerships, Europe** — cloudbeds (13)
-   https://www.arbeitnow.ch/jobs/companies/cloudbeds/director-partnerships-europe-23813
-9. **Software Engineer Huisartsenzorg** — PharmaPartners (12)
-   https://www.arbeitnow.nl/jobs/companies/pharmapartners/software-engineer-huisartsenzorg-oosterhout-176915
-10. **Software developer** — Friday Recruitment (12)
-   https://www.arbeitnow.nl/jobs/companies/friday-recruitment/software-developer-harderwijk-269897
-11. **Senior Software Engineer (Backend, C#/.NET)** — Climavision (10)
-   https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880
-12. **SEO Content Experience Manager (m/w/d)** — Better Sell Online GmbH (10)
-   https://www.arbeitnow.com/jobs/companies/better-sell-online-gmbh/seo-content-experience-manager-hanover-141734
-13. **Principal Technical Consultant** — Pingidentity (10)
-   https://www.arbeitnow.co.uk/jobs/companies/pingidentity/principal-technical-consultant-96152
-14. **Software Frontend Engineer - Payment Lifecycle (Paris or Full Remote France)** — Alma (10)
-   https://www.arbeitnow.fr/jobs/companies/alma/software-frontend-engineer-payment-lifecycle-paris-or-full-remote-france-216450
-15. **Machine Learning Engineer (m/f/d)** — Hilobyaktiia (10)
-   https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-france-472805
-16. **Principal Software Engineer - Search Infra - Elasticsearch** — Elastic (10)
-   https://www.arbeitnow.ch/jobs/companies/elastic/principal-software-engineer-search-infra-elasticsearch-416882
-17. **Lead Customer Value Consultant - Germany** — Tricentis (9)
+8. **SDE II Frontend (Contract)** — Netomi (17)
+   https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086
+9. **Senior Frontend Engineer (React** — FinStrat Management (17)
+   https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081
+10. **Analista Programador/a Full Stack Java & Angular** — Jobgether (16)
+   https://www.arbeitnow.ch/jobs/companies/jobgether/analista-programador-a-full-stack-java-angular-switzerland-285088
+11. **Senior Frontend Entwickler:in (UX/UI)** — Coopers Group AG (15)
+   https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-frontend-entwicklerin-ux-ui-zurich-306450
+12. **Senior Software Engineer  / AI Enabler (m/f/d)** — leasingmarkt (10)
+   https://www.arbeitnow.com/jobs/companies/leasingmarkt/senior-software-engineer-ai-enabler-133320
+13. **Senior Systems Software Engineer, GPU Compute** — Nebius (10)
+   https://www.arbeitnow.com/jobs/companies/nebius/senior-systems-software-engineer-gpu-compute-415297
+14. **Senior Software Engineer, AI Platform Engineering (m/f/d)** — autoscout24 (10)
+   https://www.arbeitnow.com/jobs/companies/autoscout24/senior-software-engineer-ai-platform-engineering-86472
+15. **Senior AI Engineer – Agentic AI & Business Automation (m/f/d)** — autoscout24 (10)
+   https://www.arbeitnow.com/jobs/companies/autoscout24/senior-ai-engineer-agentic-ai-business-automation-102739
+16. **Senior Frontend Engineer - Growth Experimentation** — eucalyptus (10)
+   https://www.arbeitnow.co.uk/jobs/companies/eucalyptus/senior-frontend-engineer-growth-experimentation-416413
+17. **Contract Staff Software Engineer, Firefox** — mozilla (10)
+   https://www.arbeitnow.co.uk/jobs/companies/mozilla/contract-staff-software-engineer-firefox-165358
+18. **Machine Learning Engineer (m/f/d)** — Hilobyaktiia (10)
+   https://www.arbeitnow.ch/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-switzerland-459829
+19. **Enterprise Account Executive - Benelux** — chainguard (10)
+   https://www.arbeitnow.nl/jobs/companies/chainguard/enterprise-account-executive-benelux-76890
+20. **Lead Customer Value Consultant - Germany** — Tricentis (9)
    https://remoteOK.com/remote-jobs/remote-lead-customer-value-consultant-germany-tricentis-1139010
-18. **Accounting Specialist Philippines** — Cloudbeds (9)
-   https://remoteOK.com/remote-jobs/remote-accounting-specialist-philippines-cloudbeds-1138964
-19. **SMB Onboarding Coach** — Cloudbeds (9)
-   https://remoteOK.com/remote-jobs/remote-smb-onboarding-coach-cloudbeds-1138962
-20. **CRO Manager E Commerce Â** — Evolve Digital GmbH (9)
-   https://remoteOK.com/remote-jobs/remote-cro-manager-e-commerce-a-evolve-digital-gmbh-1138940

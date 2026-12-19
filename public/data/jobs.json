@@ -1,30 +1,55 @@
 {
-  "scannedAt": "2026-12-18T10:56:52.232Z",
+  "scannedAt": "2026-12-19T10:28:15.308Z",
   "profileHeadline": "Software developer open to remote and Kenya-based roles",
   "sourceErrors": [],
-  "count": 21,
+  "count": 22,
   "jobs": [
     {
-      "id": "arbeitnow-developpeur-nodejs-full-stack-h-f-nantes-263521",
+      "id": "arbeitnow-senior-java-fullstack-developer-hamburg-187246",
       "source": "Arbeitnow",
-      "title": "Développeur Node.js / Full Stack H/F",
-      "company": "MOBIAPPS",
-      "location": "Nantes, Pays de la Loire, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/mobiapps/developpeur-nodejs-full-stack-h-f-nantes-263521",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/mobiapps/developpeur-nodejs-full-stack-h-f-nantes-263521",
+      "title": "(Senior) Java Fullstack Developer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Hamburg, Hamburg, Deutschland",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-187246",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-187246",
       "tags": [
-        "Nantes - Digital Factory"
+        "Customer Cluster Finance"
       ],
-      "description": "  Quatre profils, un point commun :   Node.js     Pour renforcer notre Digital Factory, nous recherchons plusieurs Développeur·euses Node.js. Le socle est le même pour tout le monde, mais chacun·e a sa petite spécialité :       Node.js « pur »  : votre terrain de jeu, c'est le back-end, avec les API, les services et les architectures.     Node.js + Flutter  : Node reste votre dominante, mais vous avez déjà mis un pied dans le mobile avec Flutter et ça vous a plu.     Node.js + React  : vous êtes à l'aise des deux côtés, et passer de l'API à l'interface ne vous fait pas peur.     Node.js   + C#  : Node est votre base, mais vous savez aussi travailler sur des services en C#. Deux écosystèmes, aucun problème.      Plusieurs opportunités sont à pourvoir ASAP/1 mois      Vos missions :    Vous accompagnerez nos clients de la conception à la mise en production, puis dans l'exploitation des services développés.    Pour cela, vous serez amené·e à :      Concevoir et développer        Participer au cadrage fonctionnel et technique du projet    Échanger avec les équipes techniques et métiers    Développer et maintenir des API et services en  Node.js  (REST, éventuellement GraphQL)    Selon v",
-      "postedAt": 1797586296,
+      "description": " Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Clusters Finance.     DEINE MISSION   Als ( Senior) Java Fullstack Developer (m/w/d)  gestaltest du leistungsfähige Anwendungen, vom Backend mit Java, Java EE und Spring bis zum Frontend mit React und JSF (PrimeFaces). Dabei bringst du deine Expertise in Softwarearchitektur, Datenbank-Design und -Optimierung sowie in die Qualitätssicherung der Software ein.    Deine Aufgaben     Entwicklung und Weiterentwicklung von Backend-Komponenten auf Basis von Java/Java EE und Spring, unter anderem unter Einsatz von Hibernate    Umsetzung moderner Benutzeroberflächen mit React und JSF (PrimeFaces) sowie JavaScript, HTML/CSS und XML    Konzeption und Implementierung von SOAP- und REST-Webservices zur Anbindung fachlicher Systeme    Design, Konzeption und Optimierung von ",
+      "postedAt": 1797629494,
+      "score": 33,
+      "reasons": [
+        "title: frontend",
+        "title: react",
+        "title: javascript",
+        "skill: javascript",
+        "skill: react",
+        "skill: html",
+        "skill: css",
+        "skill: git"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-java-fullstack-developer-hamburg-322009",
+      "source": "Arbeitnow",
+      "title": "Senior Java Fullstack Developer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Hamburg, Hamburg, Deutschland",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-322009",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-322009",
+      "tags": [
+        "Customer Cluster Finance"
+      ],
+      "description": " Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Clusters Finance.     DEINE MISSION   Als  Senior Java Fullstack Developer (m/w/d)  gestaltest du leistungsfähige Anwendungen, vom Backend mit Java und Spring bis zum Frontend mit React. Dabei bringst du deine Expertise in die Entwicklung, automatisierte Bereitstellung und Qualitätssicherung der Software ein.    Deine Aufgaben     Entwicklung und Weiterentwicklung von Backend-Komponenten auf Basis von Java/Java EE und Spring    Umsetzung moderner Benutzeroberflächen mit React und JavaScript/TypeScript    Implementierung von Datenbankzugriffen und Anbindung relationaler Datenbanken wie Oracle oder PostgreSQL    Containerisierung von Anwendungen mit Docker sowie Verwaltung und Bereitstellung mit Kubernetes    Einbindung und Weiterentwicklung von CI/CD-Pipelines",
+      "postedAt": 1797629494,
       "score": 27,
       "reasons": [
+        "title: frontend",
         "title: react",
-        "title: full stack",
-        "title: node",
+        "title: javascript",
+        "skill: javascript",
         "skill: react",
-        "skill: git",
-        "skill: node"
+        "skill: git"
       ]
     },
     {
@@ -277,134 +302,186 @@
       ]
     },
     {
-      "id": "arbeitnow-analista-programador-a-full-stack-java-angular-switzerland-285088",
-      "source": "Arbeitnow",
-      "title": "Analista Programador/a Full Stack Java & Angular",
-      "company": "Jobgether",
-      "location": "Switzerland",
-      "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/analista-programador-a-full-stack-java-angular-switzerland-285088",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/jobgether/analista-programador-a-full-stack-java-angular-switzerland-285088",
+      "id": "remoteok-1139116",
+      "source": "RemoteOK",
+      "title": "Senior Software Engineer AI Enablement",
+      "company": "NinjaOne",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
       "tags": [
-        "IT"
+        "dev",
+        "design",
+        "customer support",
+        "exec",
+        "senior",
+        "ops",
+        "engineer",
+        "digital nomad"
       ],
-      "description": " \n  This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Analista Programador/a Full Stack Java &amp; Angular based in Switzerland.  \n Join a collaborative technology team as a Full Stack Developer, contributing to the design, development, and maintenance of modern software applications. In this role, you will work across backend and frontend environments, using Java and Angular to deliver reliable, scalable solutions. You will leverage technologies such as Spring Boot, Oracle, microservices architecture, and OpenShift to support robust application development. Working alongside experienced professionals, you will contribute to technical projects in an environment that values teamwork, innovation, and continuous improvement. This opportunity offers a fully remote working arrangement, providing flexibility while allowing you to take ownership of your development responsibilities. \n   Accountabilities:   \n As a Full Stack Developer, you will contribute to the development and maintenance of software applications, ensuring high-quality solutions across backend and frontend components. Your main responsibiliti",
-      "postedAt": 1797563259,
-      "score": 16,
+      "description": "About us\nNinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries\n\nThe NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and remote access in a single console to improve efficiency, increase resilience, and reduce spend. By automating IT and managing all endpoints, organizations give employees a great technology experience at work.\n\nNinjaOne is obsessed with customer success and has retained a 98% customer satisfaction score for more than 5 years.\n\nAbout the Role\n\nIn this role, you will help design, build, and run a shared AI platform, so engineering teams can spend their time building useful AI workflows instead of rebuilding the same foundations. You will play a critical role in improving delivery speed, release quality, and trust in AI-assisted engineering across NinjaOne. We track progress through usage, cost, and quality measures, including a weekly scorecard of pull requests opened by AI agents.\nLocation - We are flexible on remote working from home if you are located in the USA and reside in one of the following states: CA, CO, CT, FL, GA, *IL, KS, MA, MD, ME, NJ, NC, NY, OH, OR, TN, TX, VA, and WA. W",
+      "postedAt": "2026-12-18T00:00:40+00:00",
+      "score": 15,
       "reasons": [
-        "title: frontend",
-        "title: full stack",
-        "location: Remote"
+        "title: software engineer",
+        "skill: git",
+        "location: Remote",
+        "posted this week"
       ]
     },
     {
-      "id": "arbeitnow-senior-frontend-entwicklerin-ux-ui-zurich-306450",
+      "id": "arbeitnow-senior-full-stack-engineer-bordeaux-337649",
       "source": "Arbeitnow",
-      "title": "Senior Frontend Entwickler:in (UX/UI)",
-      "company": "Coopers Group AG",
-      "location": "Zürich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-frontend-entwicklerin-ux-ui-zurich-306450",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-frontend-entwicklerin-ux-ui-zurich-306450",
+      "title": "Senior Full Stack Engineer",
+      "company": "The Exploration Company",
+      "location": "Bordeaux, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/senior-full-stack-engineer-bordeaux-337649",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/senior-full-stack-engineer-bordeaux-337649",
       "tags": [
-        "Software Development"
+        "Digital Systems"
       ],
-      "description": " ................  Für unseren Kunden aus der Versicherungsbranche in Luzern, suchen wir eine:n motivierte:n und aufgeschlossene:n  Senior Frontend Entwickler:in (UX/UI).    Deine Aufgaben:    Konzeption, Entwicklung und Weiterentwicklung moderner Frontend-Lösungen in einem agilen Umfeld  Eigenständige Analyse und Umsetzung komplexer fachlicher und technischer Anforderungen  Sicherstellung von Codequalität, Performance, Wartbarkeit und Skalierbarkeit der Anwendungen  Aktive Mitarbeit bei Architektur- und Technologieentscheidungen  Enge Zusammenarbeit mit Product Ownern, UX/UI Designern und Backend-Entwicklern  Förderung von Best Practices in Software Engineering, Testing und Code Reviews  Verantwortung für eine zuverlässige und termingerechte Delivery innerhalb des Produktteams  Identifikation und Umsetzung von Optimierungspotenzialen in Entwicklungsprozessen und Anwendungen  Konstruktive Mitgestaltung technischer Diskussionen und kontinuierliche Weiterentwicklung der Frontend-Landschaft  Professioneller Einsatz moderner AI-basierter Coding-Assistants (z. B. GitHub Copilot) zur Steigerung von Entwicklungsqualität und Effizienz       Dein Profil:    Fundierte praktische Erfahrung al",
-      "postedAt": 1797516082,
+      "description": " Here at The Exploration Company, we are building spacecraft for humanity.  About the role  Space Vault is The Exploration Company's in-house data management platform: the place where our engineers manage versioned documents, requirements, product breakdown structures (PBS) and configuration data for spacecraft such as Nyx. It combines real-time collaborative editing, fine-grained access control, smart search and AI-assisted authoring in one workspace, and it is used every day by engineering teams across Germany, France, Italy, the USA, Luxembourg and the UAE.    Key Responsibilities  In your capacity as a  Senior Full Stack Engineer , your role will be continuously evolving, but day to day your duties will include software engineering responsibilities:    Helping scale our internal software platform and codebase to support deployment in secure and isolated environments.    Hardening the platform's security, reliability, and compliance for sensitive environments.    Planning and executing data and system migrations across environments.    Managing infrastructure updates, including framework, dependency, and cloud infrastructure upgrades.    Helping with releases, including maintain",
+      "postedAt": 1797651615,
       "score": 15,
       "reasons": [
-        "title: frontend",
         "title: software engineer",
+        "title: full stack",
         "skill: git"
       ]
     },
     {
-      "id": "arbeitnow-senior-software-engineer-ai-enabler-133320",
+      "id": "arbeitnow-senior-net-developer-luzern-58665",
       "source": "Arbeitnow",
-      "title": "Senior Software Engineer  / AI Enabler (m/f/d)",
-      "company": "leasingmarkt",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/leasingmarkt/senior-software-engineer-ai-enabler-133320",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/leasingmarkt/senior-software-engineer-ai-enabler-133320",
+      "title": "Senior .NET Developer",
+      "company": "SwissPeak Partners GmbH",
+      "location": "Luzern, Luzern, Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-net-developer-luzern-58665",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-net-developer-luzern-58665",
       "tags": [
-        "Engineering"
+        "Software Engineering"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;img style=&quot;max-width: 100%;&quot;&gt;&lt;img style=&quot;max-width: 100%;&quot;&gt;&lt;img style=&quot;max-width: 100%;&quot;&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;A career driven by you. &lt;/span&gt;&lt;/strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;At LeasingMarkt.de, we bring customers and dealers together to make car leasing more accessible, transparent, and efficient. With over 1,000 partner dealerships and&amp;nbsp;nearly 2&amp;nbsp;million users across the DACH region and the Netherlands,&amp;nbsp;we’ve&amp;nbsp;become Germany’s #1 leasing platform. To keep growing and driving innovation in the mobility space,&amp;nbsp;we’re&amp;nbsp;looking for a Senior Software Engineer to join our high-performance team at our Düsseldorf office.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134233118&amp;quot;:false,&amp;quot;335559738&amp;quot;:240,&amp;quot;335559739&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;As a Senior Software Engineer, you will play a key ",
-      "postedAt": 1797576921,
-      "score": 10,
+      "description": " Wir suchen einen erfahrenen Senior .NET Developer für ein etabliertes Schweizer IT-Dienstleistungsunternehmen im Raum Bern. Du arbeitest in einem motivierten SCRUM-Team an anspruchsvollen Kundenprojekten und übernimmst Verantwortung für Architektur, Codequalität und technische Entscheidungen.     Aufgaben       Entwicklung und Weiterentwicklung von Backend-Services und APIs auf Basis von .NET Core    Mitarbeit an Frontend-Komponenten mit Blazor oder Razor    Design und Umsetzung von Microservices- und Integrationsarchitekturen    Sicherstellung von Codequalität durch automatisierte Tests und Code Reviews    Aktive Mitgestaltung von Architekturentscheidungen im Team               Anforderungen       Mehr als 5 Jahre Erfahrung in der Softwareentwicklung mit .NET    Fundierte Kenntnisse in .NET Core, Entity Framework, Blazor und REST APIs    Erfahrung mit Microsoft Azure und Azure DevOps    Kenntnisse in Microservices und Integrationsarchitekturen    Kenntnisse in Kubernetes, Kafka, xUnit oder API Kana von Vorteil    Erfahrung mit agilen Methoden (Scrum, Kanban oder SAFe)    Sehr gute Deutschkenntnisse       Was dich erwartet       Festanstellung bei einem stabilen, finanzstarken Unt",
+      "postedAt": 1797597109,
+      "score": 15,
       "reasons": [
+        "title: frontend",
         "title: software engineer",
-        "location: Remote"
+        "skill: rest api"
       ]
     },
     {
-      "id": "arbeitnow-senior-systems-software-engineer-gpu-compute-415297",
-      "source": "Arbeitnow",
-      "title": "Senior Systems Software Engineer, GPU Compute",
-      "company": "Nebius",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-systems-software-engineer-gpu-compute-415297",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/nebius/senior-systems-software-engineer-gpu-compute-415297",
+      "id": "remoteok-1139217",
+      "source": "RemoteOK",
+      "title": "Senior Engineering Manager",
+      "company": "Nectar",
+      "location": "Palo Alto",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-nectar-1139217",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-nectar-1139217",
       "tags": [
-        "System Engineers"
+        "exec",
+        "design",
+        "saas",
+        "react",
+        "sys admin",
+        "technical",
+        "customer support",
+        "dev",
+        "marketing",
+        "web dev",
+        "cloud",
+        "typescript",
+        "mobile",
+        "senior",
+        "ops",
+        "stats",
+        "sales",
+        "medical",
+        "recruiter",
+        "engineer",
+        "digital nomad"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Nebius:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.&lt;/p&gt;\n&lt;p&gt;Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.&lt;/p&gt;\n&lt;p&gt;Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&amp;amp;D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&amp;amp;D.&lt;/p&gt;&lt;/div&gt;&lt;h3&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;The role&lt;/span&gt;&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;We’re looking for a Senior Software Systems Engineer to join our team and play a key role in the development of our cutting-edge hyperscaler platfor",
-      "postedAt": 1797566125,
-      "score": 10,
+      "description": "  About Us   We're living through a fundamental shift in how people discover, evaluate, and purchase products. The next generation doesn't respond to traditional marketing -- they build relationships with brands through authentic social interactions, seek recommendations from communities they trust, and expect personalized experiences that feel human, not corporate.  At Nectar, we're building the AI-native social operating system that enables this new era of commerce. We believe every social interaction should deepen the relationship between brands and their communities while creating genuine value for both sides.  Founded by ex-Meta product and engineering leaders, we've raised over $30M in total capital from investors including GV and True Ventures. We work with brands like Oura Health, Caraway, e.l.f. Cosmetics, Kosas, OLIPOP, and many more. We're building the future of social commerce -- where community, conversation, and commerce converge.     The Role   We are looking for a senior engineering leader who operates with a strong product mindset to lead, support, and scale our core engineering teams. Our engineering organization includes groups focused on customer-facing product ",
+      "postedAt": "2026-12-18T08:00:16+00:00",
+      "score": 14,
       "reasons": [
-        "title: software engineer",
-        "location: Remote"
+        "title: react",
+        "skill: react",
+        "skill: git",
+        "posted this week"
       ]
     },
     {
-      "id": "arbeitnow-senior-software-engineer-ai-platform-engineering-86472",
+      "id": "arbeitnow-graduate-asic-physical-design-engineer-amsterdam-467152",
       "source": "Arbeitnow",
-      "title": "Senior Software Engineer, AI Platform Engineering (m/f/d)",
-      "company": "autoscout24",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-software-engineer-ai-platform-engineering-86472",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-software-engineer-ai-platform-engineering-86472",
+      "title": "Graduate ASIC Physical Design Engineer",
+      "company": "Optiverus",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/optiverus/graduate-asic-physical-design-engineer-amsterdam-467152",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/optiverus/graduate-asic-physical-design-engineer-amsterdam-467152",
       "tags": [
-        "Engineering"
+        "Hardware"
       ],
-      "description": "&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;A career driven by you. &lt;/span&gt;&lt;/strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Join AutoScout24 Group and experience life in the fast lane. We’re not just leading the market; we’re creating it. We’re constantly innovating, evolving and transforming things for our customers. We’re driven, ambitious and determined to do our best work, together. For a career that doesn’t stand still, where you can put your ideas in the driving seat and change the way the world moves, join our international community.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134233118&amp;quot;:false,&amp;quot;201341983&amp;quot;:0,&amp;quot;335551550&amp;quot;:1,&amp;quot;335551620&amp;quot;:1,&amp;quot;335559685&amp;quot;:0,&amp;quot;335559737&amp;quot;:0,&amp;quot;335559738&amp;quot;:0,&amp;quot;335559739&amp;quot;:160,&amp;quot;335559740&amp;quot;:257}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;&lt;span data-ccp-charstyle=&quot;Strong&quot;&gt;About the role&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&",
-      "postedAt": 1797555322,
-      "score": 10,
+      "description": "&lt;div class=&quot;_3iDTPbvLZJ renderer-heading-wrapper&quot; data-testid=&quot;renderer-heading-wrapper&quot; data-level=&quot;1&quot;&gt;&amp;nbsp;&lt;/div&gt;\n&lt;p&gt;We are looking for exceptional graduate engineers to take our custom silicon from RTL to GDSII and into the heart of Optiver&#39;s global trading systems. As a Graduate ASIC Physical Design Engineer, you&#39;ll contribute to the digital back-end flow for mission-critical trading blocks, achieving timing closure while optimising power and area on advanced semiconductor process nodes. You’ll work alongside engineers with decades of combined physical design and tapeout experience, and collaborate closely with our FPGA, software and trading teams to bring new silicon from concept to working system.&lt;/p&gt;\n&lt;p&gt;Financial markets are among the most competitive, data-rich environments in the world. As markets evolve, so do our engineering challenges, with decisions at the chip level opening up new ways to gain an edge. With advanced design tools and compute resources at your disposal, you&#39;ll have the freedom to experiment with technologies beyond their conventional applications and help push the boundaries of",
+      "postedAt": 1797620145,
+      "score": 12,
       "reasons": [
-        "title: software engineer",
-        "location: Remote"
+        "title: node",
+        "skill: git",
+        "skill: node"
       ]
     },
     {
-      "id": "arbeitnow-senior-ai-engineer-agentic-ai-business-automation-102739",
+      "id": "arbeitnow-graduate-asic-front-end-design-engineer-amsterdam-368147",
       "source": "Arbeitnow",
-      "title": "Senior AI Engineer – Agentic AI & Business Automation (m/f/d)",
-      "company": "autoscout24",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-ai-engineer-agentic-ai-business-automation-102739",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-ai-engineer-agentic-ai-business-automation-102739",
+      "title": "Graduate ASIC Front-End Design Engineer",
+      "company": "Optiverus",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/optiverus/graduate-asic-front-end-design-engineer-amsterdam-368147",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/optiverus/graduate-asic-front-end-design-engineer-amsterdam-368147",
       "tags": [
-        "Engineering"
+        "Hardware"
       ],
-      "description": "&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;A career driven by you. &lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134233118&amp;quot;:false,&amp;quot;201341983&amp;quot;:0,&amp;quot;335551550&amp;quot;:1,&amp;quot;335551620&amp;quot;:1,&amp;quot;335559685&amp;quot;:0,&amp;quot;335559737&amp;quot;:0,&amp;quot;335559738&amp;quot;:0,&amp;quot;335559739&amp;quot;:160,&amp;quot;335559740&amp;quot;:257}&quot;&gt;Join our AI Accelerators team at AutoScout24 Group, where we turn emerging AI capabilities into real business impact. We are a growing, cross-functional team working at the intersection of software engineering, applied AI, and business transformation.&lt;br&gt;We partner directly with business teams across functions and markets to identify AI opportunities, develop intelligent applications and autonomous agents, and bring them into production – from internal business workflows to customer- and dealer-facing processes. Alongside individual solutions, we are building a shared agentic AI foundation to accelerate development and scale AI across the Group.&lt;br&gt;We value autonomy, curiosity, and entrep",
-      "postedAt": 1797555322,
-      "score": 10,
+      "description": "&lt;p data-local-id=&quot;6618a4c09482&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot; data-pm-slice=&quot;1 1 []&quot;&gt;&lt;/p&gt;\n&lt;p data-renderer-start-pos=&quot;42&quot; data-local-id=&quot;a065dd276486&quot;&gt;We are looking for exceptional graduate engineers to develop custom silicon for Optiver&#39;s global trading systems. As a Graduate &lt;span data-highlighted=&quot;true&quot; data-vc=&quot;highlighted-text&quot;&gt;ASIC&lt;/span&gt; Front-End Design Engineer, you&#39;&lt;span data-highlighted=&quot;true&quot; data-vc=&quot;highlighted-text&quot;&gt;ll&lt;/span&gt; design high-performance digital architectures for mission-critical trading and networking blocks on advanced semiconductor process nodes. From architecture and &lt;span data-highlighted=&quot;true&quot; data-vc=&quot;highlighted-text&quot;&gt;&lt;span class=&quot;_1mT5xdRAKS&quot;&gt;&lt;span class=&quot;_0nmozVaHVx _2V7sgO2M4S _3BoeIDwZ7G _30zrXRyxdf _0ReiIH7zJH&quot; data-testid=&quot;definition-highlighter&quot;&gt;RTL&lt;/span&gt;&lt;/span&gt;&lt;/span&gt; design through verification and synthesis, you&#",
+      "postedAt": 1797620145,
+      "score": 12,
       "reasons": [
-        "title: software engineer",
-        "location: Remote"
+        "title: node",
+        "skill: git",
+        "skill: node"
       ]
     },
     {
-      "id": "arbeitnow-senior-frontend-engineer-growth-experimentation-416413",
+      "id": "arbeitnow-test-engineer-rotterdam-348821",
       "source": "Arbeitnow",
-      "title": "Senior Frontend Engineer - Growth Experimentation",
-      "company": "eucalyptus",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/eucalyptus/senior-frontend-engineer-growth-experimentation-416413",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/eucalyptus/senior-frontend-engineer-growth-experimentation-416413",
+      "title": "Test Engineer",
+      "company": "Payter B.V.",
+      "location": "Rotterdam, Zuid-Holland, Nederland",
+      "url": "https://www.arbeitnow.nl/jobs/companies/payter-bv/test-engineer-rotterdam-348821",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/payter-bv/test-engineer-rotterdam-348821",
       "tags": [
         "Engineering"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Eucalyptus is now part of Hims &amp;amp; Hers. Together we support 2.9 million patients internationally, on a shared mission to help the world feel great through the power of better health. We’re building a future where nothing stands in the way of personalised, high quality care that the traditional system cannot deliver.&lt;/p&gt;\n&lt;p&gt;We’re looking for people excited by the size and intensity of this challenge. Few moments in a career combine a mission with real impact, a platform with real scale, and a company expanding across borders and rethinking how healthcare is delivered.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;You’ll work three days a week in the office alongside the most ambitious, smartest colleagues of your career. You’ll do it all with the brand, the capital and the expertise of the world’s leading preventative healthcare company. Joining now means helping shape what we become.&lt;/p&gt;&lt;/div&gt;&lt;h2 data-start=&quot;552&quot; data-end=&quot;631&quot;&gt;&lt;strong data-start=&quot;555&quot; data-end=&quot;629&quot;&gt;Own our Frontend Web, run growth experiments, and shape product impact&lt;/strong&gt;&lt;/h2&gt;\n&lt",
-      "postedAt": 1797587722,
+      "description": " As Test Engineer, you will be the point of contact for developing and maintaining functionalities for payment terminals and our Payters portal. You’ll work in a diverse team of engineers, including a hardware engineer, embedded software engineers, backend and frontend engineers, and test engineers. Together, you make sure new features work as intended: you ask questions, investigate, test, uncover the true meaning of the requirements, and make quality visible.    You read and understand requirements and translate them into clear test plans.    You perform tests on both hardware and software, together with fellow engineers.    You ask critical questions when things are unclear and observe with curiosity: what’s really happening, and why?    You report findings, coordinate with your team, and help improve features.    You support the maintenance of existing functionalities for both the payment terminals and the portal.       What makes this role unique   Your work makes a real impact on products used daily by real people. You’ll work with both hardware and software, without needing to master everything upfront. Join a close-knit tech team where curiosity is welcomed and your growth ",
+      "postedAt": 1797607897,
+      "score": 12,
+      "reasons": [
+        "title: frontend",
+        "title: software engineer"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-fullstack-entwickler-java-angular-genai-refnr-48619-zurich-212393",
+      "source": "Arbeitnow",
+      "title": "Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI (Ref.Nr.: 48619)",
+      "company": "Wavestone Germany AG",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-fullstack-entwickler-java-angular-genai-refnr-48619-zurich-212393",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-fullstack-entwickler-java-angular-genai-refnr-48619-zurich-212393",
+      "tags": [
+        "Software Development"
+      ],
+      "description": "Für ein langfristiges Projekt bei unserem Kunden in Zürich (Remote-Arbeit nur innerhalb der Schweiz möglich) suchen wir einen Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI.    Key Facts  Start: 01.02.2027 Dauer: 11 Monate /  Auslastung: 100 % Einsatzart:  Einsatzort: Zürich Einsatzland: Schweiz    Ihre Aufgaben  • Anforderungen im Backend mit Java, Spring Boot und PostgreSQL sowie im Frontend mit Angular und TypeScript umsetzen  • Technische Konzepte und Analysen erstellen sowie neue Features gestalten  • Robuste, produktionsreife GenAI-Lösungen entwickeln und implementieren, insbesondere Retrieval-Augmented-Generation-Anwendungen  • Die unternehmensweite GenAI-Anwendung DevOps-orientiert weiterentwickeln und betreiben  • Gemeinsam mit dem Team Entwicklungsstandards erarbeiten und die Einhaltung der Sicherheitsvorgaben sicherstellen  • Eng mit Stakeholdern aus Architektur, Sicherheit und Business zusammenarbeiten, um technische Anforderungen zu gestalten    Muss-Anforderungen  • Mehrjährige Berufserfahrung in der Entwicklung moderner Spring-Webanwendungen in der Azure Cloud mit Kubernetes; Seniorität auf dem Niveau von 5–8 Jahren  • Sehr gute Kenntnisse in Java, Spri",
+      "postedAt": 1797602487,
       "score": 10,
       "reasons": [
         "title: frontend",
@@ -412,77 +489,18 @@
       ]
     },
     {
-      "id": "arbeitnow-contract-staff-software-engineer-firefox-165358",
-      "source": "Arbeitnow",
-      "title": "Contract Staff Software Engineer, Firefox",
-      "company": "mozilla",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/mozilla/contract-staff-software-engineer-firefox-165358",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/mozilla/contract-staff-software-engineer-firefox-165358",
-      "tags": [
-        "Firefox"
-      ],
-      "description": "&lt;h2&gt;&lt;strong&gt;The role&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;You will help the Firefox DOM LWS team to implement tasks for Storage Encryption everywhere, helping to drive the in-progress project through to completion .&lt;/span&gt;&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;Responsibilities&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Contributing to delivering Storage Encryption Everywhere in Gecko, which may include tasks such as migrating data between schemas, implementing data storage in PBM and integration testing.&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Write and pass Web Platform Tests, and add Gecko tests as needed.&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Work through code review with the relevant Gecko module owners and iterate to landing.&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Surface and help resolve any specif",
-      "postedAt": 1797587721,
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-remote-machine-learning-engineer-switzerland-459829",
-      "source": "Arbeitnow",
-      "title": "Machine Learning Engineer (m/f/d)",
-      "company": "Hilobyaktiia",
-      "location": "Switzerland · Remote",
-      "url": "https://www.arbeitnow.ch/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-switzerland-459829",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-switzerland-459829",
-      "tags": [
-        "Medical Devices",
-        "Software Engineering",
-        "Remote"
-      ],
-      "description": "   About Hilo by Aktiia    High blood pressure is the world's most common disease, causing 18M deaths each year. At Hilo by Aktiia, we're building a world where no lives are lost to its effects, with technology that helps people take control of their health.  We're a venture-backed scale-up with $96M raised from investors in Europe and the US. Rooted in 18 years of research at the Swiss Center for Electronics and Microtechnology (CSEM), our device is the world's only medically accurate, cuffless, continuous blood pressure monitor for daily use, clinically validated and CE Marked as a Class IIa medical device, now available in 12 countries. In July 2026, we launched in the US.  We're a remote-first company headquartered in Neuchâtel, Switzerland, united by our passion for impact and innovation. Applicants must already hold a valid visa or work permit for their country of residence, as Hilo is not able to provide visa sponsorship.       Role overview    We are looking for a Machine Learning Engineer to join the Algorithm Team at Hilo and contribute to the development of next-generation algorithms for continuous, non-invasive cardiovascular monitoring.  The successful candidate will w",
-      "postedAt": 1797564012,
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-enterprise-account-executive-benelux-76890",
-      "source": "Arbeitnow",
-      "title": "Enterprise Account Executive - Benelux",
-      "company": "chainguard",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.nl/jobs/companies/chainguard/enterprise-account-executive-benelux-76890",
-      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/chainguard/enterprise-account-executive-benelux-76890",
-      "tags": [
-        "International Sales"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk.&amp;nbsp;&lt;br&gt;&lt;br&gt;Our customers include Fortune 500 enterprises and global industry leaders, including Anduril, Canva, Fortinet, Hewlett Packard Enterprise, OpenAI, Snap Inc., and Snowflake. &lt;br&gt;&lt;br&gt;Chainguard is venture-backed by leading investors, including Amplify, IVP, Kleiner Perkins, Lightspeed Venture Partners, Mantis VC, Redpoint Ventures, Sequoia Capital, and Spark Capital.&lt;/p&gt;&lt;/div&gt;&lt;table&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;strong&gt;The role, in a nutshell:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;We’re looking for highly motivated sales executives who have strong market knowledge and enjoy building relationships with key decision makers to evangelize building secure and reliable software. Our sales team walks a mile in their customers shoes and wants our customers and prosp",
-      "postedAt": 1797587718,
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "remoteok-1139010",
+      "id": "remoteok-1139104",
       "source": "RemoteOK",
-      "title": "Lead Customer Value Consultant - Germany",
-      "company": "Tricentis",
-      "location": "Europe",
-      "url": "https://remoteOK.com/remote-jobs/remote-lead-customer-value-consultant-germany-tricentis-1139010",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-lead-customer-value-consultant-germany-tricentis-1139010",
+      "title": "Applied Protocol Cryptographer (100% remote)",
+      "company": "Tether Operations Limited",
+      "location": "UK Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-applied-protocol-cryptographer-100-remote-tether-operations-limited-1139104",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-applied-protocol-cryptographer-100-remote-tether-operations-limited-1139104",
       "tags": [
-        "customer support"
+        "programming"
       ],
-      "description": "  Job title: Lead Customer Value ConsultantÂ - Germany Â    Location: Germany - remote Â    Language requirements: English â fluent, German â native/fluent Â       Â    This is a remote role for candidates residing in Germany. Â       Â    WHO WE ARE Â   At Tricentis, weâre redefining whatâs possible in software testing and quality engineering. Our AI-driven, codeless, and continuous testing platform empowers enterprises to accelerate innovation, deliver higher-quality releases, and transform digital velocity at scale.Â    Recognized as a global leader by Gartner, Forrester, and IDC, Tricentis partners with the worldâs largest and most innovative companies. Weâre a team of curious learners, ambitious achievers, and collaborative competitors who believe in constant growthâboth for our customers and ourselves.Â   If youâre motivated by challenge, feedback, and the pursuit of excellence, youâll thrive here.Â       Â    ABOUT THE ROLE Â   Weâre looking for a customer-focused and commercially minded  Lead Â  Customer Value Consultant (CVC)  to join the Tricentis  post-sales  team, reporting to the  GEO Services Leader . As the primary post-sales owner for an assigned",
-      "postedAt": "2026-12-15T14:40:10+00:00",
+      "description": "    Join Tether and Shape the Future of Digital Finance      At Tether, weâre not just building products, weâre pioneering a global financial revolution. Our cutting-edge solutions empower businessesâfrom exchanges and wallets to payment processors and ATMsâto seamlessly integrate reserve-backed tokens across blockchains. By harnessing the power of blockchain technology, Tether enables you to store, send, and receive digital tokens instantly, securely, and globally, all at a fraction of the cost. Transparency is the bedrock of everything we do, ensuring trust in every transaction.        Innovate with Tether       Stable Finance:    Our innovative product suite features the worldâs most trusted stablecoin,    USDT   , relied upon by hundreds of millions worldwide, alongside pioneering digital asset tokenization services.    But thatâs just the beginning:     Stable Intelligence:    AI that runs locally on peopleâs own devices, private and owned by its user. We believe local AI, connected peer-to-peer, is the only way AI can scale to a world of 10 billion people, 10 billion robots and a trillion AI agents.     Stable Communications:    Peer-to-peer technology that lets",
+      "postedAt": "2026-12-17T12:40:40+00:00",
       "score": 9,
       "reasons": [
         "skill: git",
@@ -491,22 +509,60 @@
       ]
     },
     {
-      "id": "arbeitnow-ai-software-developer-m-w-d-bonn-370510",
+      "id": "arbeitnow-head-of-infrastructure-gpu-fleet-berlin-10962",
       "source": "Arbeitnow",
-      "title": "AI & Software Developer (m / w / d)",
-      "company": "prettyTELCO GmbH",
-      "location": "Bonn",
-      "url": "https://www.arbeitnow.com/jobs/companies/prettytelco-gmbh/ai-software-developer-m-w-d-bonn-370510",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/prettytelco-gmbh/ai-software-developer-m-w-d-bonn-370510",
+      "title": "Head of Infrastructure (GPU Fleet)",
+      "company": "Lyceum",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/lyceum/head-of-infrastructure-gpu-fleet-berlin-10962",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/lyceum/head-of-infrastructure-gpu-fleet-berlin-10962",
       "tags": [
-        "Software Development"
+        "Operations"
       ],
-      "description": " Was  prettyTELCO  von anderen  Personalvermittlungen  abhebt, ist unser Fokus auf die Vermittlung von  Menschen,  die nicht nur fachlich qualifiziert sind, sondern auch menschlich perfekt ins Unternehmen passen. 🤝🏻  Wir agieren deutschlandweit innerhalb der Telekommunikationsbranche und legen großen Wert auf einen  persönlichen  Ansatz. Wir nehmen uns Zeit, sowohl Unternehmen als auch Kandidaten kennenzulernen, um deren Wünsche und Anforderungen genau zu verstehen. Denn bei uns steht der Mensch im Mittelpunkt – niemand ist nur eine Nummer bei uns! 🚀  Aufgaben    Entwicklung und Betrieb Python-basierter Backend- und API-Anwendungen inkl. Tests und Deployment    Umsetzung agentischer KI-Lösungen mit LLMs, Tool-Calling und Retrieval sowie MCP-Servern für den sicheren Zugriff auf Systeme und Daten    Definition von Qualitätsstandards sowie Code Reviews und Mentoring im Team      Qualifikation    Mehrjährige Erfahrung in der Softwareentwicklung mit Senior-Verantwortung in produktiven Systemen    Sehr gute Python-Kenntnisse und Erfahrung mit Softwarearchitektur, Clean Code und automatisierten Tests, Kenntnisse in React und C++ von Vorteil    Praxiserfahrung mit agentischen LLM-Anwend",
-      "postedAt": 1797582656,
+      "description": "  Your mission   Demand for sovereign European compute is not our constraint. Capacity is. As Head of Infrastructure you own Lyceum's GPU fleet end to end: every GPU we own, lease or operate for partners, from the first conversation with a data center to the day a node goes live and every day it runs after that.  The job has two halves. Grow the fleet: turn new financing into live GPUs, fast. Run the fleet: keep everything we operate available, efficient and under contract. Your north star is GPUs under management. You report directly to the CEO and work closely with the CFO, CTO and engineering. Depending on experience, we hire this role at Head or VP level.     What You'll Do     Secure data center capacity across Europe: power, liquid cooling, space, connectivity and colocation leases    Own relationships with OEMs and suppliers for servers, networking and storage, and manage lead times so hardware arrives when we need it    Run every deployment as a programme, from logistics and installation to burn-in, acceptance and handover to engineering    Keep the financing side of deployments clean: schedules, drawdown milestones, asset records, insurance and lender reporting    Run the ",
+      "postedAt": 1797662416,
+      "score": 9,
+      "reasons": [
+        "title: node",
+        "skill: node"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-fullstack-entwicklerin-typescript-react-react-native-fellbach-164414",
+      "source": "Arbeitnow",
+      "title": "Senior Fullstack-Entwickler:in [TypeScript, React, React-Native] (w/m/d)",
+      "company": "Steuerbot",
+      "location": "Stuttgart (Fellbach)",
+      "url": "https://www.arbeitnow.com/jobs/companies/steuerbot/senior-fullstack-entwicklerin-typescript-react-react-native-fellbach-164414",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/steuerbot/senior-fullstack-entwicklerin-typescript-react-react-native-fellbach-164414",
+      "tags": [
+        "Entwicklung"
+      ],
+      "description": " Das ist Steuerbot 🤖  Steuerbot ist ein innovatives Start-up aus Stuttgart (Fellbach). Unsere Mission: Allen Menschen eine Steuererklärung auf dem Niveau eines Steuerberaters ermöglichen – einfach, schnell und verständlich. Dazu führt Steuerbot den Nutzer im Chat mit persönlichen, leicht verständlichen und individuell angepassten Fragen auf dem optimalen Weg zu seiner Steuererklärung.  Mit unserer Steuer-App kämpfen wir dafür, dass wirklich jeder das Maximum aus seiner Steuererklärung herausholt – unabhängig von Gehalt und Lebenssituation! 💪    Das sind wir 👫  Bei uns geht es darum, kreative Ideen umzusetzen und unsere Vision Wirklichkeit werden zu lassen. Wir verstecken uns nicht hinter ausgefallenen Berufsbezeichnungen oder bürokratischen Prozessen – stattdessen behandeln wir alle im Team gleich, fair und mit jeder Menge Freiheit, um gemeinsam etwas Großartiges zu schaffen.  Jeder macht Fehler, wir auch! Wir lernen aus ihnen und treffen unsere Entscheidungen immer mit Daten, Logik 📈 und gesundem Menschenverstand 🧠  Seit fast 10 Jahren zählt Steuerbot zu den bestbewerteten Steuer-Apps in Deutschland – mit  4,8 Sternen bei über 120.000 Bewertungen  🤩 Seit zwei Jahren bieten w",
+      "postedAt": 1797640813,
       "score": 9,
       "reasons": [
         "title: react",
         "skill: react"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-software-engineer-aachen-492743",
+      "source": "Arbeitnow",
+      "title": "Senior Software Engineer",
+      "company": "Keyfactorinc",
+      "location": "Aachen",
+      "url": "https://www.arbeitnow.com/jobs/companies/keyfactorinc/senior-software-engineer-aachen-492743",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/keyfactorinc/senior-software-engineer-aachen-492743",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Keyfactor&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-teams=&quot;true&quot;&gt;Our mission is to securely connect the world: humans, machines, and AI. Keyfactor is the leader in trust infrastructure for AI and machines, helping the world&#39;s largest enterprises and government agencies take control of the cryptographic identities that safeguard every digital interaction. Behind the platform is a global team of people who care deeply about the work and each other. We move fast, think big, and show up for one another every day. If you&#39;re looking for work that matters and a team that brings out your best, we hope you&#39;ll trust your future with Keyfactor!&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;Title:&lt;/strong&gt; Senior Software Engineer&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Location: &lt;/strong&gt;Aachen, Germany (Hybrid)&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Experience:&lt;/strong&gt; Senior&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Job Function:&lt;/strong&gt; Engineering&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Employment Type:&lt;/strong&gt; Full-Time&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt",
+      "postedAt": 1797630919,
+      "score": 9,
+      "reasons": [
+        "title: software engineer",
+        "skill: git"
       ]
     }
   ]

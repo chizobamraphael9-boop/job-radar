@@ -1,57 +1,9 @@
 {
-  "scannedAt": "2026-12-19T10:28:15.308Z",
+  "scannedAt": "2026-12-20T10:36:18.268Z",
   "profileHeadline": "Software developer open to remote and Kenya-based roles",
   "sourceErrors": [],
-  "count": 22,
+  "count": 26,
   "jobs": [
-    {
-      "id": "arbeitnow-senior-java-fullstack-developer-hamburg-187246",
-      "source": "Arbeitnow",
-      "title": "(Senior) Java Fullstack Developer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Hamburg, Hamburg, Deutschland",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-187246",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-187246",
-      "tags": [
-        "Customer Cluster Finance"
-      ],
-      "description": " Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Clusters Finance.     DEINE MISSION   Als ( Senior) Java Fullstack Developer (m/w/d)  gestaltest du leistungsfähige Anwendungen, vom Backend mit Java, Java EE und Spring bis zum Frontend mit React und JSF (PrimeFaces). Dabei bringst du deine Expertise in Softwarearchitektur, Datenbank-Design und -Optimierung sowie in die Qualitätssicherung der Software ein.    Deine Aufgaben     Entwicklung und Weiterentwicklung von Backend-Komponenten auf Basis von Java/Java EE und Spring, unter anderem unter Einsatz von Hibernate    Umsetzung moderner Benutzeroberflächen mit React und JSF (PrimeFaces) sowie JavaScript, HTML/CSS und XML    Konzeption und Implementierung von SOAP- und REST-Webservices zur Anbindung fachlicher Systeme    Design, Konzeption und Optimierung von ",
-      "postedAt": 1797629494,
-      "score": 33,
-      "reasons": [
-        "title: frontend",
-        "title: react",
-        "title: javascript",
-        "skill: javascript",
-        "skill: react",
-        "skill: html",
-        "skill: css",
-        "skill: git"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-java-fullstack-developer-hamburg-322009",
-      "source": "Arbeitnow",
-      "title": "Senior Java Fullstack Developer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Hamburg, Hamburg, Deutschland",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-322009",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-322009",
-      "tags": [
-        "Customer Cluster Finance"
-      ],
-      "description": " Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Clusters Finance.     DEINE MISSION   Als  Senior Java Fullstack Developer (m/w/d)  gestaltest du leistungsfähige Anwendungen, vom Backend mit Java und Spring bis zum Frontend mit React. Dabei bringst du deine Expertise in die Entwicklung, automatisierte Bereitstellung und Qualitätssicherung der Software ein.    Deine Aufgaben     Entwicklung und Weiterentwicklung von Backend-Komponenten auf Basis von Java/Java EE und Spring    Umsetzung moderner Benutzeroberflächen mit React und JavaScript/TypeScript    Implementierung von Datenbankzugriffen und Anbindung relationaler Datenbanken wie Oracle oder PostgreSQL    Containerisierung von Anwendungen mit Docker sowie Verwaltung und Bereitstellung mit Kubernetes    Einbindung und Weiterentwicklung von CI/CD-Pipelines",
-      "postedAt": 1797629494,
-      "score": 27,
-      "reasons": [
-        "title: frontend",
-        "title: react",
-        "title: javascript",
-        "skill: javascript",
-        "skill: react",
-        "skill: git"
-      ]
-    },
     {
       "id": "remotive-2069746",
       "source": "Remotive",
@@ -149,6 +101,109 @@
       ]
     },
     {
+      "id": "arbeitnow-remote-frontend-developer-data-visualisation-english-and-french-france-95032",
+      "source": "Arbeitnow",
+      "title": "Frontend Developer (Data Visualisation) (English and French)",
+      "company": "Intetics 2",
+      "location": "France · Remote",
+      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-frontend-developer-data-visualisation-english-and-french-france-95032",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-frontend-developer-data-visualisation-english-and-french-france-95032",
+      "tags": [
+        "Information Technology and Services",
+        "Remote"
+      ],
+      "description": " Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a Frontend Developer (Data Visualisation) to join our team and provide exceptional customer support.    Project Description  The specialist will create intuitive, accessible interfaces that make complex data easier to explore and understand.    Responsibilities  • Develop interactive data visualisations, charts and maps.  • Integrate front-end applications with REST APIs.  • Build responsive user experiences with geospatial visualisation libraries.  • Apply accessibility requirements and collaborate with data and design teams.   Requirements   What you bring  • Confirmed: 3+ years of relevant experience; Senior: 7+ years.  • Strong JavaScript and REST API integration skills.  • Experience with interactive charts, maps and geospatial libraries.  • Understanding of WCAG 2.1 AA accessibility requirements.  • Working proficiency in both English and French is mandatory, with demonstrated experience communicating professionally in both languages",
+      "postedAt": 1797679208,
+      "score": 25,
+      "reasons": [
+        "title: frontend",
+        "title: javascript",
+        "skill: javascript",
+        "skill: git",
+        "skill: rest api",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "remotive-2091138",
+      "source": "Remotive",
+      "title": "Senior React Full-stack Developer",
+      "company": "Lemon.io",
+      "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+      "applyUrl": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+      "tags": [
+        ".Net",
+        "android",
+        "AWS",
+        "C++",
+        "fullstack",
+        "golang",
+        "ios",
+        "java",
+        "magento",
+        "node.js",
+        "php",
+        "python",
+        "react",
+        "react js",
+        "ruby/rails",
+        "scala",
+        "security",
+        "shopify",
+        "UI/UX",
+        "wordpress",
+        "blockchain",
+        "AI/ML",
+        "automation",
+        "project management",
+        "react native",
+        "rust",
+        "product management",
+        "electron",
+        "solidity",
+        "Typescript ",
+        "angular ",
+        "Site Reliability",
+        "infrastructure security",
+        "next.js",
+        "infrastructure"
+      ],
+      "description": "  Lemon.io  helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. \n     \n  What you get  \n \n Competitive rate, based on your seniority and skills \n We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences. \n Flexible schedule. Work async or with a small overlap with the team’s hours. \n No micromanagement, no screen trackers \n Direct work with clients, most of them with technical backgrounds \n Ongoing support from your application through every project, plus a community of engineers from 75+ countries \n \n     \n  Who we’re looking for   Senior Node &amp; React Developers with:  \n \n 5+ years of software development experience \n Relevant commercial experience, meeting one of these combinations: React.js: 3+ years, Node.js: 5+ years React.js: 5+ years, Node.js: 3+ years \n 2+ years of commercial experience with Next.js \n Expertise in TypeScript, AWS and AI-assisted coding is a must. \n \n   \n  Other requirements:  \n \n You own problems end-to-end: you ident",
+      "postedAt": "2026-12-18T17:17:18",
+      "score": 24,
+      "reasons": [
+        "title: react",
+        "title: node",
+        "skill: react",
+        "skill: node",
+        "location: Africa",
+        "posted this week"
+      ]
+    },
+    {
+      "id": "remoteok-1139236",
+      "source": "RemoteOK",
+      "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
+      "company": "Motorola Solutions",
+      "location": "Latin America",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+      "tags": [
+        "programming"
+      ],
+      "description": "  Company Overview   At Motorola Solutions, we believe that everything starts with our people. Weâre a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster the collaboration thatâs critical for safer communities, safer schools, safer hospitals, safer businesses, and ultimately, safer nations. Connect with a career that matters, and help us build a safer future.    Department Overview  Welcome to Motorola Solutions. You'll join the CC Insights team as the product moves from pilot to general availability. The team is remote and spread across the US, South Africa, Brazil and India. We build a unified reporting application that combines several analytics products into one AI-assisted experience. Its core is an AI Chat that lets public safety customers query operational data (CAD, 911 call records, evidence management and more) in natural language and turn the answers into custom dashboard widgets. It runs on an internal Data Platform (Databricks and Azure Synapse) with embedded Power BI.  Job Description    We're looking for two Senior F",
+      "postedAt": "2026-12-18T13:40:09+00:00",
+      "score": 22,
+      "reasons": [
+        "title: software engineer",
+        "title: full stack",
+        "location: Remote",
+        "location: Africa",
+        "posted this week"
+      ]
+    },
+    {
       "id": "remoteok-1139082",
       "source": "RemoteOK",
       "title": "Senior Software Engineer (UI/UX)",
@@ -161,34 +216,12 @@
       ],
       "description": "   About FinStrat Management     FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds.    We are developing    FinStrat OS   , our proprietary accounting and financial agentic platform designed to provide clients with real-time visibility into their accounting operations, financial performance, and business insights.        The Role     We are seeking a highly experienced Senior Frontend Engineer with    strong React expertise, UI/UX       design skills, and experience leveraging AI to build enterprise frontend solutions.     The ideal candidate combines strong technical expertise with exceptional design sensibility and has hands-on experience creating dashboard- and chart-heavy user interfaces. You will take ownership of transforming complex financial data and accounting workflows into intuitive, scalable, and visually compelling user experiences.     Responsibilities      Design, develop, and maintain scalable frontend applications using React and TypeScript.    Create intuitive and visually compelling UI/UX for enterprise accounting and financial applications.    Build interactive",
       "postedAt": "2026-12-17T05:20:06+00:00",
-      "score": 23,
+      "score": 21,
       "reasons": [
         "title: frontend",
         "title: react",
         "title: software engineer",
-        "skill: react",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "remoteok-1139093",
-      "source": "RemoteOK",
-      "title": "Staff Software Engineer, Full Stack",
-      "company": "NVIDIA",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093",
-      "tags": [
-        "programming"
-      ],
-      "description": "  NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people.     Today, weâre tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing whatâs never been done before takes vision, innovation, and the worldâs best talent. As an NVIDIAN, youâll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world. We are looking for a Staff Software Engineer focused on data engineering to join NVIDIAâs FinOps team.      What you will be doing:      Design and deliver scalable web applications spanning frontend, backend, service provisioning, and integration with internal and external services using diverse authentication methods, supported by high-performance databases and data lakes with clearly defined reliability and performance targets (SLOs/SLAs).    Own features end to end: desi",
-      "postedAt": "2026-12-17T09:00:08+00:00",
-      "score": 20,
-      "reasons": [
-        "title: frontend",
-        "title: software engineer",
-        "title: full stack",
-        "posted this week"
+        "skill: react"
       ]
     },
     {
@@ -260,45 +293,23 @@
       ]
     },
     {
-      "id": "remoteok-1139086",
+      "id": "remoteok-1139093",
       "source": "RemoteOK",
-      "title": "SDE II Frontend (Contract)",
-      "company": "Netomi",
-      "location": "Canada Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086",
+      "title": "Staff Software Engineer, Full Stack",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093",
       "tags": [
         "programming"
       ],
-      "description": "  About the Company:  \n  Netomi is the leading agentic AI platform for enterprise customer experience. We work with the largest global brands like Delta Airlines, MetLife, United, and others to enable agentic automation at scale across the entire customer journey. Our no-code platform delivers the fastest time to market, lowest total cost of ownership, and simple, scalable management of AI agents for any CX use case. Backed by WndrCo, Y Combinator, and Index Ventures, we help enterprises drive efficiency, lower costs, and deliver higher quality customer experiences.Â   \n Â  \n  Want to be part of the AI revolution and transform how the worldâs largest global brands do business? Join us!   We are looking for a skilled Frontend Engineer with strong expertise in modern JavaScript frameworks, hands-on experience in building scalable and responsive web applications, and a solid understanding of frontend architecture, performance optimization, and UI/UX best practices.  Responsibilities:  \n\nOwnership of key UI modules\nOwn front-end build and test systems\nEnsure the technical feasibility of UI/UX designs and implement them.\nTranslating designs and wireframes into high-quality code\nBuildi",
-      "postedAt": "2026-12-17T06:40:06+00:00",
-      "score": 17,
+      "description": "  NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people.     Today, weâre tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing whatâs never been done before takes vision, innovation, and the worldâs best talent. As an NVIDIAN, youâll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world. We are looking for a Staff Software Engineer focused on data engineering to join NVIDIAâs FinOps team.      What you will be doing:      Design and deliver scalable web applications spanning frontend, backend, service provisioning, and integration with internal and external services using diverse authentication methods, supported by high-performance databases and data lakes with clearly defined reliability and performance targets (SLOs/SLAs).    Own features end to end: desi",
+      "postedAt": "2026-12-17T09:00:08+00:00",
+      "score": 18,
       "reasons": [
         "title: frontend",
-        "title: javascript",
-        "skill: javascript",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "remoteok-1139081",
-      "source": "RemoteOK",
-      "title": "Senior Frontend Engineer (React",
-      "company": "FinStrat Management",
-      "location": "Latin America",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
-      "tags": [
-        "programming"
-      ],
-      "description": "   About FinStrat Management     FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds.    We are developing    FinStrat OS   , our proprietary accounting and financial agentic platform designed to provide clients with real-time visibility into their accounting operations, financial performance, and business insights.        The Role     We are seeking a highly experienced Senior Frontend Engineer with    strong React expertise, UI/UX       design skills, and experience leveraging AI to build enterprise frontend solutions.     The ideal candidate combines strong technical expertise with exceptional design sensibility and has hands-on experience creating dashboard- and chart-heavy user interfaces. You will take ownership of transforming complex financial data and accounting workflows into intuitive, scalable, and visually compelling user experiences.     Responsibilities      Design, develop, and maintain scalable frontend applications using React and TypeScript.    Create intuitive and visually compelling UI/UX for enterprise accounting and financial applications.    Build interactive",
-      "postedAt": "2026-12-17T05:00:08+00:00",
-      "score": 17,
-      "reasons": [
-        "title: frontend",
-        "title: react",
-        "skill: react",
-        "posted this week"
+        "title: software engineer",
+        "title: full stack"
       ]
     },
     {
@@ -330,43 +341,43 @@
       ]
     },
     {
-      "id": "arbeitnow-senior-full-stack-engineer-bordeaux-337649",
-      "source": "Arbeitnow",
-      "title": "Senior Full Stack Engineer",
-      "company": "The Exploration Company",
-      "location": "Bordeaux, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/senior-full-stack-engineer-bordeaux-337649",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/senior-full-stack-engineer-bordeaux-337649",
+      "id": "remoteok-1139086",
+      "source": "RemoteOK",
+      "title": "SDE II Frontend (Contract)",
+      "company": "Netomi",
+      "location": "Canada Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086",
       "tags": [
-        "Digital Systems"
+        "programming"
       ],
-      "description": " Here at The Exploration Company, we are building spacecraft for humanity.  About the role  Space Vault is The Exploration Company's in-house data management platform: the place where our engineers manage versioned documents, requirements, product breakdown structures (PBS) and configuration data for spacecraft such as Nyx. It combines real-time collaborative editing, fine-grained access control, smart search and AI-assisted authoring in one workspace, and it is used every day by engineering teams across Germany, France, Italy, the USA, Luxembourg and the UAE.    Key Responsibilities  In your capacity as a  Senior Full Stack Engineer , your role will be continuously evolving, but day to day your duties will include software engineering responsibilities:    Helping scale our internal software platform and codebase to support deployment in secure and isolated environments.    Hardening the platform's security, reliability, and compliance for sensitive environments.    Planning and executing data and system migrations across environments.    Managing infrastructure updates, including framework, dependency, and cloud infrastructure upgrades.    Helping with releases, including maintain",
-      "postedAt": 1797651615,
-      "score": 15,
-      "reasons": [
-        "title: software engineer",
-        "title: full stack",
-        "skill: git"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-net-developer-luzern-58665",
-      "source": "Arbeitnow",
-      "title": "Senior .NET Developer",
-      "company": "SwissPeak Partners GmbH",
-      "location": "Luzern, Luzern, Switzerland",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-net-developer-luzern-58665",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-net-developer-luzern-58665",
-      "tags": [
-        "Software Engineering"
-      ],
-      "description": " Wir suchen einen erfahrenen Senior .NET Developer für ein etabliertes Schweizer IT-Dienstleistungsunternehmen im Raum Bern. Du arbeitest in einem motivierten SCRUM-Team an anspruchsvollen Kundenprojekten und übernimmst Verantwortung für Architektur, Codequalität und technische Entscheidungen.     Aufgaben       Entwicklung und Weiterentwicklung von Backend-Services und APIs auf Basis von .NET Core    Mitarbeit an Frontend-Komponenten mit Blazor oder Razor    Design und Umsetzung von Microservices- und Integrationsarchitekturen    Sicherstellung von Codequalität durch automatisierte Tests und Code Reviews    Aktive Mitgestaltung von Architekturentscheidungen im Team               Anforderungen       Mehr als 5 Jahre Erfahrung in der Softwareentwicklung mit .NET    Fundierte Kenntnisse in .NET Core, Entity Framework, Blazor und REST APIs    Erfahrung mit Microsoft Azure und Azure DevOps    Kenntnisse in Microservices und Integrationsarchitekturen    Kenntnisse in Kubernetes, Kafka, xUnit oder API Kana von Vorteil    Erfahrung mit agilen Methoden (Scrum, Kanban oder SAFe)    Sehr gute Deutschkenntnisse       Was dich erwartet       Festanstellung bei einem stabilen, finanzstarken Unt",
-      "postedAt": 1797597109,
+      "description": "  About the Company:  \n  Netomi is the leading agentic AI platform for enterprise customer experience. We work with the largest global brands like Delta Airlines, MetLife, United, and others to enable agentic automation at scale across the entire customer journey. Our no-code platform delivers the fastest time to market, lowest total cost of ownership, and simple, scalable management of AI agents for any CX use case. Backed by WndrCo, Y Combinator, and Index Ventures, we help enterprises drive efficiency, lower costs, and deliver higher quality customer experiences.Â   \n Â  \n  Want to be part of the AI revolution and transform how the worldâs largest global brands do business? Join us!   We are looking for a skilled Frontend Engineer with strong expertise in modern JavaScript frameworks, hands-on experience in building scalable and responsive web applications, and a solid understanding of frontend architecture, performance optimization, and UI/UX best practices.  Responsibilities:  \n\nOwnership of key UI modules\nOwn front-end build and test systems\nEnsure the technical feasibility of UI/UX designs and implement them.\nTranslating designs and wireframes into high-quality code\nBuildi",
+      "postedAt": "2026-12-17T06:40:06+00:00",
       "score": 15,
       "reasons": [
         "title: frontend",
-        "title: software engineer",
-        "skill: rest api"
+        "title: javascript",
+        "skill: javascript"
+      ]
+    },
+    {
+      "id": "remoteok-1139081",
+      "source": "RemoteOK",
+      "title": "Senior Frontend Engineer (React",
+      "company": "FinStrat Management",
+      "location": "Latin America",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
+      "tags": [
+        "programming"
+      ],
+      "description": "   About FinStrat Management     FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds.    We are developing    FinStrat OS   , our proprietary accounting and financial agentic platform designed to provide clients with real-time visibility into their accounting operations, financial performance, and business insights.        The Role     We are seeking a highly experienced Senior Frontend Engineer with    strong React expertise, UI/UX       design skills, and experience leveraging AI to build enterprise frontend solutions.     The ideal candidate combines strong technical expertise with exceptional design sensibility and has hands-on experience creating dashboard- and chart-heavy user interfaces. You will take ownership of transforming complex financial data and accounting workflows into intuitive, scalable, and visually compelling user experiences.     Responsibilities      Design, develop, and maintain scalable frontend applications using React and TypeScript.    Create intuitive and visually compelling UI/UX for enterprise accounting and financial applications.    Build interactive",
+      "postedAt": "2026-12-17T05:00:08+00:00",
+      "score": 15,
+      "reasons": [
+        "title: frontend",
+        "title: react",
+        "skill: react"
       ]
     },
     {
@@ -411,62 +422,121 @@
       ]
     },
     {
-      "id": "arbeitnow-graduate-asic-physical-design-engineer-amsterdam-467152",
-      "source": "Arbeitnow",
-      "title": "Graduate ASIC Physical Design Engineer",
-      "company": "Optiverus",
-      "location": "Amsterdam",
-      "url": "https://www.arbeitnow.nl/jobs/companies/optiverus/graduate-asic-physical-design-engineer-amsterdam-467152",
-      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/optiverus/graduate-asic-physical-design-engineer-amsterdam-467152",
+      "id": "remoteok-1139276",
+      "source": "RemoteOK",
+      "title": "Software Engineer III - AI SDLC Engineer (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
       "tags": [
-        "Hardware"
+        "devops"
       ],
-      "description": "&lt;div class=&quot;_3iDTPbvLZJ renderer-heading-wrapper&quot; data-testid=&quot;renderer-heading-wrapper&quot; data-level=&quot;1&quot;&gt;&amp;nbsp;&lt;/div&gt;\n&lt;p&gt;We are looking for exceptional graduate engineers to take our custom silicon from RTL to GDSII and into the heart of Optiver&#39;s global trading systems. As a Graduate ASIC Physical Design Engineer, you&#39;ll contribute to the digital back-end flow for mission-critical trading blocks, achieving timing closure while optimising power and area on advanced semiconductor process nodes. You’ll work alongside engineers with decades of combined physical design and tapeout experience, and collaborate closely with our FPGA, software and trading teams to bring new silicon from concept to working system.&lt;/p&gt;\n&lt;p&gt;Financial markets are among the most competitive, data-rich environments in the world. As markets evolve, so do our engineering challenges, with decisions at the chip level opening up new ways to gain an edge. With advanced design tools and compute resources at your disposal, you&#39;ll have the freedom to experiment with technologies beyond their conventional applications and help push the boundaries of",
-      "postedAt": 1797620145,
+      "description": " As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. Weâre always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community ",
+      "postedAt": "2026-12-19T10:00:07+00:00",
       "score": 12,
       "reasons": [
-        "title: node",
-        "skill: git",
-        "skill: node"
+        "title: software engineer",
+        "location: Remote",
+        "posted this week"
       ]
     },
     {
-      "id": "arbeitnow-graduate-asic-front-end-design-engineer-amsterdam-368147",
-      "source": "Arbeitnow",
-      "title": "Graduate ASIC Front-End Design Engineer",
-      "company": "Optiverus",
-      "location": "Amsterdam",
-      "url": "https://www.arbeitnow.nl/jobs/companies/optiverus/graduate-asic-front-end-design-engineer-amsterdam-368147",
-      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/optiverus/graduate-asic-front-end-design-engineer-amsterdam-368147",
+      "id": "remoteok-1139237",
+      "source": "RemoteOK",
+      "title": "Full Stack Engineer III - Infrastructure team (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
       "tags": [
-        "Hardware"
+        "programming"
       ],
-      "description": "&lt;p data-local-id=&quot;6618a4c09482&quot; data-prosemirror-content-type=&quot;node&quot; data-prosemirror-node-name=&quot;paragraph&quot; data-prosemirror-node-block=&quot;true&quot; data-pm-slice=&quot;1 1 []&quot;&gt;&lt;/p&gt;\n&lt;p data-renderer-start-pos=&quot;42&quot; data-local-id=&quot;a065dd276486&quot;&gt;We are looking for exceptional graduate engineers to develop custom silicon for Optiver&#39;s global trading systems. As a Graduate &lt;span data-highlighted=&quot;true&quot; data-vc=&quot;highlighted-text&quot;&gt;ASIC&lt;/span&gt; Front-End Design Engineer, you&#39;&lt;span data-highlighted=&quot;true&quot; data-vc=&quot;highlighted-text&quot;&gt;ll&lt;/span&gt; design high-performance digital architectures for mission-critical trading and networking blocks on advanced semiconductor process nodes. From architecture and &lt;span data-highlighted=&quot;true&quot; data-vc=&quot;highlighted-text&quot;&gt;&lt;span class=&quot;_1mT5xdRAKS&quot;&gt;&lt;span class=&quot;_0nmozVaHVx _2V7sgO2M4S _3BoeIDwZ7G _30zrXRyxdf _0ReiIH7zJH&quot; data-testid=&quot;definition-highlighter&quot;&gt;RTL&lt;/span&gt;&lt;/span&gt;&lt;/span&gt; design through verification and synthesis, you&#",
-      "postedAt": 1797620145,
+      "description": " As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. Weâre always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community ",
+      "postedAt": "2026-12-18T14:00:12+00:00",
       "score": 12,
       "reasons": [
-        "title: node",
-        "skill: git",
-        "skill: node"
+        "title: full stack",
+        "location: Remote",
+        "posted this week"
       ]
     },
     {
-      "id": "arbeitnow-test-engineer-rotterdam-348821",
+      "id": "arbeitnow-software-engineer-architect-475466",
       "source": "Arbeitnow",
-      "title": "Test Engineer",
-      "company": "Payter B.V.",
-      "location": "Rotterdam, Zuid-Holland, Nederland",
-      "url": "https://www.arbeitnow.nl/jobs/companies/payter-bv/test-engineer-rotterdam-348821",
-      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/payter-bv/test-engineer-rotterdam-348821",
+      "title": "Software Engineer/Architect",
+      "company": "orcristtechnologies",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/orcristtechnologies/software-engineer-architect-475466",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/orcristtechnologies/software-engineer-architect-475466",
       "tags": [
         "Engineering"
       ],
-      "description": " As Test Engineer, you will be the point of contact for developing and maintaining functionalities for payment terminals and our Payters portal. You’ll work in a diverse team of engineers, including a hardware engineer, embedded software engineers, backend and frontend engineers, and test engineers. Together, you make sure new features work as intended: you ask questions, investigate, test, uncover the true meaning of the requirements, and make quality visible.    You read and understand requirements and translate them into clear test plans.    You perform tests on both hardware and software, together with fellow engineers.    You ask critical questions when things are unclear and observe with curiosity: what’s really happening, and why?    You report findings, coordinate with your team, and help improve features.    You support the maintenance of existing functionalities for both the payment terminals and the portal.       What makes this role unique   Your work makes a real impact on products used daily by real people. You’ll work with both hardware and software, without needing to master everything upfront. Join a close-knit tech team where curiosity is welcomed and your growth ",
-      "postedAt": 1797607897,
-      "score": 12,
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Orcrist is building a next generation data intelligence platform using cutting-edge technologies. We&#39;re handling petabyte-scale data with sub-second queries. Our product is a Kubernetes‑based platform delivered as B2B SaaS or as a self‑hosted on‑prem solution, including air‑gapped deployments. We enable customers across defense, law enforcement, and enterprise to turn mission-critical data into actionable intelligence.&lt;/p&gt;&lt;/div&gt;&lt;h3&gt;Rolle&lt;/h3&gt;\n&lt;p&gt;Wir suchen erfahrene Software Engineers und Architects für ein Projekt im sicherheitskritischen Umfeld in Berlin. Gemeinsam bauen wir Anwendungen auf einer neuen Datenplattform und führen sie technisch. Ziel ist, dass Fachanwender große Datenmengen deutlich schneller und besser nutzen können, auch mit KI-gestützten Funktionen. Das Spektrum reicht von Analyse- und Anwendungslogik über Visualisierung bis zur Integration moderner, auch KI-gestützter Funktionen. Dabei setzen wir selbst auf KI-gestützte Entwicklung, Prototyping mit Tools wie Claude und agentische Workflows, um schneller und besser zu arbeiten.&lt;/p&gt;\n&lt;p&gt;Gefragt ist Expertise in Softwar",
+      "postedAt": 1797728123,
+      "score": 10,
+      "reasons": [
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-software-engineer-ai-ml-7227",
+      "source": "Arbeitnow",
+      "title": "Senior Software Engineer - AI/ML",
+      "company": "mitratech",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/mitratech/senior-software-engineer-ai-ml-7227",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/mitratech/senior-software-engineer-ai-ml-7227",
+      "tags": [
+        "Development"
+      ],
+      "description": "&lt;p&gt;At Mitratech, we are a team of technocrats focused on building world-class products that simplify operations in the Legal, Risk, Compliance, and HR functions. We are a close-knit, globally dispersed team that thrives in an ecosystem that supports individual excellence and takes pride in its diverse and inclusive work culture centered around great people practices, learning opportunities, and having fun! Our culture is the ideal blend of entrepreneurial spirit and enterprise investment, enabling the chance to move at a rapid pace with some of the most complex, leading-edge technologies available.&lt;/p&gt;\n&lt;p&gt;For over 35 years, the experts at Mitratech have been focused on solving complex needs. Today, we serve 20,000 client companies of all sizes globally, representing 30% of the Fortune 500 and over 500,000 users in over 160 countries.&lt;/p&gt;\n&lt;p&gt;As we continue to grow, we’re always looking for resourceful, enthusiastic, and fresh perspectives. Join our global team and see what makes Mitratech a truly exceptional place to work!&lt;/p&gt;\n&lt;p&gt;Given our continued growth, we always have room for more intellect, energy, and enthusiasm - join our global team",
+      "postedAt": 1797695725,
+      "score": 10,
+      "reasons": [
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-security-engineer-appsec-and-iam-451719",
+      "source": "Arbeitnow",
+      "title": "Security Engineer - AppSec and IAM",
+      "company": "shifttechnology",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.fr/jobs/companies/shifttechnology/security-engineer-appsec-and-iam-451719",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/shifttechnology/security-engineer-appsec-and-iam-451719",
+      "tags": [
+        "Technology - Software Engineering",
+        "Infrastructure",
+        "and Security"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: arial, helvetica, sans-serif;&quot;&gt;Shift delivers AI agents that transform insurers&#39; most critical work. By combining deep industry expertise and unmatched data resources, Shift provides proven results that have earned the trust of hundreds of the world&#39;s leading insurers. Our insurance-grade AI is accurate, explainable, and secure—empowering human experts to move with unmatched speed, total confidence, and a renewed focus on the people they serve.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;video poster=&quot;https://8595762.fs1.hubspotusercontent-na1.net/hubfs/8595762/2026%20Website%20Refresh/2026%20Shift%20Brand%20Video/thumbnail-violet.jpg&quot; controls=&quot;controls&quot; width=&quot;300&quot; height=&quot;150&quot;&gt;\n&amp;nbsp;&amp;nbsp;&lt;source src=&quot;https://8595762.fs1.hubspotusercontent-na1.net/hubfs/8595762/2026%20Website%20Refresh/2026%20Shift%20Brand%20Video/2026%20Shift%20Brand%20Video%20(English).mp4&quot; type=&quot;video/mp4&quot;&gt;\n&amp;nbsp;&amp;nbsp;Your browser does not support the video tag.&lt;/video&gt;&lt;/p&gt;",
+      "postedAt": 1797749720,
+      "score": 10,
+      "reasons": [
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-staff-engineer-fullstack-js-ts-paris-259614",
+      "source": "Arbeitnow",
+      "title": "Staff Engineer - Fullstack JS/TS",
+      "company": "Lemlist",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/lemlist/staff-engineer-fullstack-js-ts-paris-259614",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/lemlist/staff-engineer-fullstack-js-ts-paris-259614",
+      "tags": [
+        "Tech"
+      ],
+      "description": " About lemlist  lemlist is a global B2B SaaS business with one mission:  help any business grow .    We’re doing  60M+ ARR , while being:     Bootstrapped &amp; profitable      170 people, remote-friendly, agile      Majority-owned by our founder Guillaume Moubeche , giving us freedom and independence      We run two product lines:     Sales Engagement  with lemlist &amp; Claap ($50M ARR, growing +60% YoY)     Social selling  with Taplio &amp; Tweet Hunter ($4.5M ARR)    Our ambition: become a world-class giant in Sales Tech.  Our mantra:  Keep growing.     About the role  We’re looking for a  Staff Engineer  to join our team.    You’ll design, build, and ship features across frontend and backend, improve performance, and progressively take leadership on more transversal topics, mentor peers, and drive delivery.    What you’ll do     Build  new features end-to-end (frontend + backend) by working hand-in-hand with a strong Product team     Improve  the codebase (refactoring, bug fixes, optimization)     Collaborate  with the rest of the team to solve technical issues     Mentor  fellow developers, share knowledge, and raise the bar     Step up  as Tech Lead on specific topics: drive",
+      "postedAt": 1797684018,
+      "score": 10,
       "reasons": [
         "title: frontend",
-        "title: software engineer"
+        "location: Remote"
       ]
     },
     {
@@ -486,6 +556,32 @@
       "reasons": [
         "title: frontend",
         "location: Remote"
+      ]
+    },
+    {
+      "id": "remoteok-1139244",
+      "source": "RemoteOK",
+      "title": "Advanced Support Lead",
+      "company": "Cloudbeds",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-advanced-support-lead-cloudbeds-1139244",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-advanced-support-lead-cloudbeds-1139244",
+      "tags": [
+        "technical",
+        "customer support",
+        "dev",
+        "exec",
+        "ops",
+        "engineer",
+        "digital nomad"
+      ],
+      "description": "What Makes Cloudbeds Unique\nAt Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel their commercial strategy through a unified platform that integrates with hundreds of partners. And we do it with a completely remote team. Imagine working alongside global innovators to build AI-powered solutions that solve hoteliers' biggest challenges. Since our founding in 2012, we've continually been recognized for excellence, most recently earning top honors at the 2026 HotelTechAwards for Best Hotel Management Software and landing on Deloitte's Technology Fast 500 again, but we're just getting started.\nHow You'll Make an Impact:\nAs the Advanced Support Lead for NORAM, you'll lead a team of Advanced Support Specialists who resolve Cloudbeds' most complex technical, integrations and product issues, while staying hands-on yourself. You'll make sure the team covers North American hours with the right expertise, that high-priority customers get fast, thorough investigations, and that wha",
+      "postedAt": "2026-12-19T00:00:23+00:00",
+      "score": 9,
+      "reasons": [
+        "skill: git",
+        "location: Remote",
+        "posted this week"
       ]
     },
     {
@@ -509,18 +605,18 @@
       ]
     },
     {
-      "id": "arbeitnow-head-of-infrastructure-gpu-fleet-berlin-10962",
+      "id": "arbeitnow-data-protection-and-compliance-consultant-munchen-bayern-210389",
       "source": "Arbeitnow",
-      "title": "Head of Infrastructure (GPU Fleet)",
-      "company": "Lyceum",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/lyceum/head-of-infrastructure-gpu-fleet-berlin-10962",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/lyceum/head-of-infrastructure-gpu-fleet-berlin-10962",
+      "title": "Data Protection and Compliance Consultant (m/f/d)",
+      "company": "commercetools",
+      "location": "München, Bayern",
+      "url": "https://www.arbeitnow.com/jobs/companies/commercetools/data-protection-and-compliance-consultant-munchen-bayern-210389",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/commercetools/data-protection-and-compliance-consultant-munchen-bayern-210389",
       "tags": [
         "Operations"
       ],
-      "description": "  Your mission   Demand for sovereign European compute is not our constraint. Capacity is. As Head of Infrastructure you own Lyceum's GPU fleet end to end: every GPU we own, lease or operate for partners, from the first conversation with a data center to the day a node goes live and every day it runs after that.  The job has two halves. Grow the fleet: turn new financing into live GPUs, fast. Run the fleet: keep everything we operate available, efficient and under contract. Your north star is GPUs under management. You report directly to the CEO and work closely with the CFO, CTO and engineering. Depending on experience, we hire this role at Head or VP level.     What You'll Do     Secure data center capacity across Europe: power, liquid cooling, space, connectivity and colocation leases    Own relationships with OEMs and suppliers for servers, networking and storage, and manage lead times so hardware arrives when we need it    Run every deployment as a programme, from logistics and installation to burn-in, acceptance and handover to engineering    Keep the financing side of deployments clean: schedules, drawdown milestones, asset records, insurance and lender reporting    Run the ",
-      "postedAt": 1797662416,
+      "description": "&lt;div class=&quot;ng-tns-c879422873-771&quot;&gt;\n&lt;section id=&quot;processing-state-26&quot; class=&quot;processing-state_container ng-tns-c879422873-771 is-gpi-avatar is-done-processing ng-trigger ng-trigger-processingStateShowHide ng-star-inserted&quot;&gt;\n&lt;div id=&quot;processing-state-26-summary&quot; class=&quot;processing-state_details ng-trigger ng-trigger-menuExpansion ng-tns-c879422873-771 is-gpi-avatar ng-star-inserted&quot;&gt;\n&lt;h2&gt;About Commercetools&lt;/h2&gt;\n&lt;/div&gt;\n&lt;/section&gt;\n&lt;/div&gt;\n&lt;div class=&quot;response-content ng-tns-c263290053-769&quot;&gt;\n&lt;div class=&quot;container&quot;&gt;\n&lt;div id=&quot;model-response-message-contentr_bfb50fc8f1f4512c&quot; class=&quot;markdown markdown-main-panel stronger enable-updated-hr-color&quot;&gt;\n&lt;p data-path-to-node=&quot;1&quot;&gt;Real innovation starts with a strong foundation, and at commercetools, that comes from the perfect balance of our product and our people. Behind every leap forward is a collective of builders, explorers, doers, makers, and problem-solvers. The kind of people who not only pioneered a more flexible approach to commerce architecture but also shaped the cultu",
+      "postedAt": 1797738932,
       "score": 9,
       "reasons": [
         "title: node",
@@ -528,41 +624,60 @@
       ]
     },
     {
-      "id": "arbeitnow-senior-fullstack-entwicklerin-typescript-react-react-native-fellbach-164414",
+      "id": "arbeitnow-sales-development-representative-iberia-amsterdam-161458",
       "source": "Arbeitnow",
-      "title": "Senior Fullstack-Entwickler:in [TypeScript, React, React-Native] (w/m/d)",
-      "company": "Steuerbot",
-      "location": "Stuttgart (Fellbach)",
-      "url": "https://www.arbeitnow.com/jobs/companies/steuerbot/senior-fullstack-entwicklerin-typescript-react-react-native-fellbach-164414",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/steuerbot/senior-fullstack-entwicklerin-typescript-react-react-native-fellbach-164414",
+      "title": "Sales Development Representative, Iberia",
+      "company": "Horizon3Ai",
+      "location": "Amsterdam, Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/horizon3ai/sales-development-representative-iberia-amsterdam-161458",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/horizon3ai/sales-development-representative-iberia-amsterdam-161458",
       "tags": [
-        "Entwicklung"
+        "Marketing"
       ],
-      "description": " Das ist Steuerbot 🤖  Steuerbot ist ein innovatives Start-up aus Stuttgart (Fellbach). Unsere Mission: Allen Menschen eine Steuererklärung auf dem Niveau eines Steuerberaters ermöglichen – einfach, schnell und verständlich. Dazu führt Steuerbot den Nutzer im Chat mit persönlichen, leicht verständlichen und individuell angepassten Fragen auf dem optimalen Weg zu seiner Steuererklärung.  Mit unserer Steuer-App kämpfen wir dafür, dass wirklich jeder das Maximum aus seiner Steuererklärung herausholt – unabhängig von Gehalt und Lebenssituation! 💪    Das sind wir 👫  Bei uns geht es darum, kreative Ideen umzusetzen und unsere Vision Wirklichkeit werden zu lassen. Wir verstecken uns nicht hinter ausgefallenen Berufsbezeichnungen oder bürokratischen Prozessen – stattdessen behandeln wir alle im Team gleich, fair und mit jeder Menge Freiheit, um gemeinsam etwas Großartiges zu schaffen.  Jeder macht Fehler, wir auch! Wir lernen aus ihnen und treffen unsere Entscheidungen immer mit Daten, Logik 📈 und gesundem Menschenverstand 🧠  Seit fast 10 Jahren zählt Steuerbot zu den bestbewerteten Steuer-Apps in Deutschland – mit  4,8 Sternen bei über 120.000 Bewertungen  🤩 Seit zwei Jahren bieten w",
-      "postedAt": 1797640813,
+      "description": "  Get to Know Us   Horizon3 is a fast-growing cybersecurity company dedicated to the mission of enabling organizations to proactively find and fix and verify exploitable attack vectors before criminals exploit them. Our flagship product, the NodeZeroTM platform, delivers production-safe autonomous pentests and other key assessment operations that scale across the largest internal, external, cloud, and hybrid cloud environments. NodeZero has been adopted by organizations of all sizes, from small educational institutions to government agencies and Global 100 enterprises. It is used by ITOps/SecOps teams, consulting pentesters, and MSSPs and MSPs.   We are a fusion of former U.S. Special Operations cyber operators, startup engineers, and formerly frustrated cybersecurity practitioners. We're committed to helping solve our common security problems: ineffective security tools, false positives resulting in alert fatigue, blind spots, \"checkbox” security culture, cybersecurity skills shortage, and the long lead time and expense of hiring outside consultants. Collectively, we are a team of learn it alls, committed to a culture of respect, collaboration, ownership, and results.      What Yo",
+      "postedAt": 1797673215,
       "score": 9,
       "reasons": [
-        "title: react",
-        "skill: react"
+        "title: node",
+        "skill: node"
       ]
     },
     {
-      "id": "arbeitnow-senior-software-engineer-aachen-492743",
+      "id": "arbeitnow-sales-development-representative-france-amsterdam-447956",
       "source": "Arbeitnow",
-      "title": "Senior Software Engineer",
-      "company": "Keyfactorinc",
-      "location": "Aachen",
-      "url": "https://www.arbeitnow.com/jobs/companies/keyfactorinc/senior-software-engineer-aachen-492743",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/keyfactorinc/senior-software-engineer-aachen-492743",
+      "title": "Sales Development Representative, France",
+      "company": "Horizon3Ai",
+      "location": "Amsterdam, Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/horizon3ai/sales-development-representative-france-amsterdam-447956",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/horizon3ai/sales-development-representative-france-amsterdam-447956",
       "tags": [
-        "Engineering"
+        "Marketing"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Keyfactor&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-teams=&quot;true&quot;&gt;Our mission is to securely connect the world: humans, machines, and AI. Keyfactor is the leader in trust infrastructure for AI and machines, helping the world&#39;s largest enterprises and government agencies take control of the cryptographic identities that safeguard every digital interaction. Behind the platform is a global team of people who care deeply about the work and each other. We move fast, think big, and show up for one another every day. If you&#39;re looking for work that matters and a team that brings out your best, we hope you&#39;ll trust your future with Keyfactor!&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;Title:&lt;/strong&gt; Senior Software Engineer&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Location: &lt;/strong&gt;Aachen, Germany (Hybrid)&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Experience:&lt;/strong&gt; Senior&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Job Function:&lt;/strong&gt; Engineering&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Employment Type:&lt;/strong&gt; Full-Time&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt",
-      "postedAt": 1797630919,
+      "description": "  Get to Know Us   Horizon3 is a fast-growing cybersecurity company dedicated to the mission of enabling organizations to proactively find and fix and verify exploitable attack vectors before criminals exploit them. Our flagship product, the NodeZeroTM platform, delivers production-safe autonomous pentests and other key assessment operations that scale across the largest internal, external, cloud, and hybrid cloud environments. NodeZero has been adopted by organizations of all sizes, from small educational institutions to government agencies and Global 100 enterprises. It is used by ITOps/SecOps teams, consulting pentesters, and MSSPs and MSPs.   We are a fusion of former U.S. Special Operations cyber operators, startup engineers, and formerly frustrated cybersecurity practitioners. We're committed to helping solve our common security problems: ineffective security tools, false positives resulting in alert fatigue, blind spots, \"checkbox” security culture, cybersecurity skills shortage, and the long lead time and expense of hiring outside consultants. Collectively, we are a team of learn it alls, committed to a culture of respect, collaboration, ownership, and results.      What Yo",
+      "postedAt": 1797673215,
       "score": 9,
       "reasons": [
-        "title: software engineer",
-        "skill: git"
+        "title: node",
+        "skill: node"
+      ]
+    },
+    {
+      "id": "arbeitnow-sales-development-representative-meta-amsterdam-63002",
+      "source": "Arbeitnow",
+      "title": "Sales Development Representative, META",
+      "company": "Horizon3Ai",
+      "location": "Amsterdam, Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/horizon3ai/sales-development-representative-meta-amsterdam-63002",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/horizon3ai/sales-development-representative-meta-amsterdam-63002",
+      "tags": [
+        "Marketing"
+      ],
+      "description": "  Get to Know Us   Horizon3 is a fast-growing cybersecurity company dedicated to the mission of enabling organizations to proactively find and fix and verify exploitable attack vectors before criminals exploit them. Our flagship product, the NodeZeroTM platform, delivers production-safe autonomous pentests and other key assessment operations that scale across the largest internal, external, cloud, and hybrid cloud environments. NodeZero has been adopted by organizations of all sizes, from small educational institutions to government agencies and Global 100 enterprises. It is used by ITOps/SecOps teams, consulting pentesters, and MSSPs and MSPs.   We are a fusion of former U.S. Special Operations cyber operators, startup engineers, and formerly frustrated cybersecurity practitioners. We're committed to helping solve our common security problems: ineffective security tools, false positives resulting in alert fatigue, blind spots, \"checkbox” security culture, cybersecurity skills shortage, and the long lead time and expense of hiring outside consultants. Collectively, we are a team of learn it alls, committed to a culture of respect, collaboration, ownership, and results.      What Yo",
+      "postedAt": 1797673215,
+      "score": 9,
+      "reasons": [
+        "title: node",
+        "skill: node"
       ]
     }
   ]

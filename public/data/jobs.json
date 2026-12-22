@@ -1,34 +1,9 @@
 {
-  "scannedAt": "2026-12-21T12:38:03.116Z",
+  "scannedAt": "2026-12-22T12:25:45.827Z",
   "profileHeadline": "Software developer open to remote and Kenya-based roles",
   "sourceErrors": [],
-  "count": 36,
+  "count": 24,
   "jobs": [
-    {
-      "id": "arbeitnow-full-stack-engineer-london-theodo-uk-102534",
-      "source": "Arbeitnow",
-      "title": "Full Stack Engineer - London - Theodo UK",
-      "company": "Theodo",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/theodo/full-stack-engineer-london-theodo-uk-102534",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/theodo/full-stack-engineer-london-theodo-uk-102534",
-      "tags": [
-        "Software Engineering"
-      ],
-      "description": " &nbsp; \n  Role Mission  \n  From day one, you will be given the opportunity to engage directly with clients including CEO’s and co-founders to understand their needs and deliver bespoke solutions.&nbsp; You’ll dive straight into hands-on learning, guided by experienced developers who will mentor you and set you up to manage your own projects.&nbsp; As you grow, you’ll take on more responsibility, mentor junior developers and become an essential technical advisor within your team.&nbsp; You’ll thrive on solving complex problems, continuously expanding your technical skills and tackling new challenges.&nbsp;  \n &nbsp; \n  You will work as a   Full Stack Developer   working on creating innovative web and mobile applications for our clients, working as part of a small, dynamic team of developers.&nbsp; You’ll collaborate closely with agile and technical coaches to build scalable solutions using cutting edge technologies.&nbsp;  \n &nbsp; \n  Skills&nbsp;  \n *  React.JS   or React Native&nbsp;  \n *  Node.Js   (javascript/Typescript) or Python&nbsp;Proven   \n  * Ability to work directly with stakeholders&nbsp;  \n  * Strong communication skills and comfortable working in cross-functional tea",
-      "postedAt": 1797800867,
-      "score": 39,
-      "reasons": [
-        "title: react",
-        "title: javascript",
-        "title: software engineer",
-        "title: full stack",
-        "title: node",
-        "skill: javascript",
-        "skill: react",
-        "skill: node"
-      ]
-    },
     {
       "id": "remotive-2069746",
       "source": "Remotive",
@@ -126,30 +101,6 @@
       ]
     },
     {
-      "id": "arbeitnow-engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216",
-      "source": "Arbeitnow",
-      "title": "Engineering Lead (m/w/d) TS, React, Next.js & AI 100% Remote",
-      "company": "notara GmbH",
-      "location": "Berlin · Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216",
-      "tags": [
-        "Remote",
-        "Software Development"
-      ],
-      "description": " notara baut die digitale Arbeitsumgebung für das deutsche Notariat. Mandanten erfassen ihre Daten online selbst, Termine werden online gebucht, und unsere KI-Assistenz Tara unterstützt das Kanzleiteam bei Rückfragen, Entwürfen und der Vorbereitung von Vorgängen. Dazu kommen digitale Akten und die Urkundenerstellung - eingebunden in Word, Outlook und die bestehende Notarsoftware.  Wir wachsen und bauen dafür ein Inhouse-Engineering-Team auf.  Als Engineering Lead führst du unser Entwicklungsteam und schreibst gleichzeitig selbst Code. Du kommst in ein Team aus drei festen Engineers und Product, das in den nächsten Monaten wachsen wird. Kurze Wege, direkter Draht zur Geschäftsführung, technische Entscheidungen ohne Gremien.  Aufgaben  - Du führst unser Engineering-Team fachlich und disziplinarisch: 1:1s, Weiterentwicklung, klare Erwartungen, ehrliches Feedback.  - Du bleibst hands-on. Ein erheblicher Teil deiner Zeit fließt weiter in Code, Reviews und Architekturarbeit mit React, Next.js, TypeScript, Node.js und PostgreSQL.  - Du verantwortest die technische Architektur unserer Multi-Tenant-Plattform und machst sie fit für deutlich mehr angeschlossene Notariate - Performance, Datenm",
-      "postedAt": 1797823040,
-      "score": 25,
-      "reasons": [
-        "title: react",
-        "title: node",
-        "skill: react",
-        "skill: git",
-        "skill: node",
-        "location: Remote"
-      ]
-    },
-    {
       "id": "remotive-2091138",
       "source": "Remotive",
       "title": "Senior React Full-stack Developer",
@@ -196,14 +147,13 @@
       ],
       "description": "  Lemon.io  helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. \n     \n  What you get  \n \n Competitive rate, based on your seniority and skills \n We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences. \n Flexible schedule. Work async or with a small overlap with the team’s hours. \n No micromanagement, no screen trackers \n Direct work with clients, most of them with technical backgrounds \n Ongoing support from your application through every project, plus a community of engineers from 75+ countries \n \n     \n  Who we’re looking for   Senior Node &amp; React Developers with:  \n \n 5+ years of software development experience \n Relevant commercial experience, meeting one of these combinations: React.js: 3+ years, Node.js: 5+ years React.js: 5+ years, Node.js: 3+ years \n 2+ years of commercial experience with Next.js \n Expertise in TypeScript, AWS and AI-assisted coding is a must. \n \n   \n  Other requirements:  \n \n You own problems end-to-end: you ident",
       "postedAt": "2026-12-18T17:17:18",
-      "score": 24,
+      "score": 22,
       "reasons": [
         "title: react",
         "title: node",
         "skill: react",
         "skill: node",
-        "location: Africa",
-        "posted this week"
+        "location: Africa"
       ]
     },
     {
@@ -219,55 +169,12 @@
       ],
       "description": "  Company Overview   At Motorola Solutions, we believe that everything starts with our people. Weâre a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster the collaboration thatâs critical for safer communities, safer schools, safer hospitals, safer businesses, and ultimately, safer nations. Connect with a career that matters, and help us build a safer future.    Department Overview  Welcome to Motorola Solutions. You'll join the CC Insights team as the product moves from pilot to general availability. The team is remote and spread across the US, South Africa, Brazil and India. We build a unified reporting application that combines several analytics products into one AI-assisted experience. Its core is an AI Chat that lets public safety customers query operational data (CAD, 911 call records, evidence management and more) in natural language and turn the answers into custom dashboard widgets. It runs on an internal Data Platform (Databricks and Azure Synapse) with embedded Power BI.  Job Description    We're looking for two Senior F",
       "postedAt": "2026-12-18T13:40:09+00:00",
-      "score": 22,
+      "score": 20,
       "reasons": [
         "title: software engineer",
         "title: full stack",
         "location: Remote",
-        "location: Africa",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "remoteok-1139082",
-      "source": "RemoteOK",
-      "title": "Senior Software Engineer (UI/UX)",
-      "company": "FinStrat Management",
-      "location": "Asia",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082",
-      "tags": [
-        "design"
-      ],
-      "description": "   About FinStrat Management     FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds.    We are developing    FinStrat OS   , our proprietary accounting and financial agentic platform designed to provide clients with real-time visibility into their accounting operations, financial performance, and business insights.        The Role     We are seeking a highly experienced Senior Frontend Engineer with    strong React expertise, UI/UX       design skills, and experience leveraging AI to build enterprise frontend solutions.     The ideal candidate combines strong technical expertise with exceptional design sensibility and has hands-on experience creating dashboard- and chart-heavy user interfaces. You will take ownership of transforming complex financial data and accounting workflows into intuitive, scalable, and visually compelling user experiences.     Responsibilities      Design, develop, and maintain scalable frontend applications using React and TypeScript.    Create intuitive and visually compelling UI/UX for enterprise accounting and financial applications.    Build interactive",
-      "postedAt": "2026-12-17T05:20:06+00:00",
-      "score": 21,
-      "reasons": [
-        "title: frontend",
-        "title: react",
-        "title: software engineer",
-        "skill: react"
-      ]
-    },
-    {
-      "id": "arbeitnow-full-stack-engineer-united-kingdom-387817",
-      "source": "Arbeitnow",
-      "title": "Full Stack Engineer",
-      "company": "Kpler",
-      "location": "United Kingdom",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/kpler/full-stack-engineer-united-kingdom-387817",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/kpler/full-stack-engineer-united-kingdom-387817",
-      "tags": [
-        "IT"
-      ],
-      "description": "  At Kpler, we are dedicated to helping our clients navigate complex markets with ease. By simplifying global trade information and providing valuable insights, we empower organisations to make informed decisions in commodities, energy, and maritime sectors.   \n &nbsp; \n  Since our founding in 2014, we have focused on delivering top-tier intelligence through user-friendly platforms. Our team of over 850 experts from 69 countries works tirelessly to transform intricate data into actionable strategies, ensuring our clients stay ahead in a dynamic market landscape. Join us to leverage cutting-edge innovation for impactful results and experience unparalleled support on your journey to success.  \n &nbsp;     \n About the Role \n  As a Mid Full-Stack Engineer at Kpler, you will play a pivotal role in building and scaling the core systems and internal tools that power our product ecosystem      . Working across the full software stack, you will construct resilient PHP backend services—including our Stripe-driven payments and subscription billing infrastructure—while crafting responsive, user-friendly frontend interfaces with React and TypeScript      . Partnering closely with Product, Finan",
-      "postedAt": 1797823629,
-      "score": 21,
-      "reasons": [
-        "title: frontend",
-        "title: react",
-        "title: full stack",
-        "skill: react"
+        "location: Africa"
       ]
     },
     {
@@ -339,26 +246,6 @@
       ]
     },
     {
-      "id": "remoteok-1139093",
-      "source": "RemoteOK",
-      "title": "Staff Software Engineer, Full Stack",
-      "company": "NVIDIA",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093",
-      "tags": [
-        "programming"
-      ],
-      "description": "  NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people.     Today, weâre tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing whatâs never been done before takes vision, innovation, and the worldâs best talent. As an NVIDIAN, youâll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world. We are looking for a Staff Software Engineer focused on data engineering to join NVIDIAâs FinOps team.      What you will be doing:      Design and deliver scalable web applications spanning frontend, backend, service provisioning, and integration with internal and external services using diverse authentication methods, supported by high-performance databases and data lakes with clearly defined reliability and performance targets (SLOs/SLAs).    Own features end to end: desi",
-      "postedAt": "2026-12-17T09:00:08+00:00",
-      "score": 18,
-      "reasons": [
-        "title: frontend",
-        "title: software engineer",
-        "title: full stack"
-      ]
-    },
-    {
       "id": "remoteok-1139306",
       "source": "RemoteOK",
       "title": "Senior Full-Stack Software Engineer, Storage Management Platform - DGX Cloud",
@@ -377,150 +264,6 @@
         "title: node",
         "skill: node",
         "posted this week"
-      ]
-    },
-    {
-      "id": "arbeitnow-junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
-      "source": "Arbeitnow",
-      "title": "Junior Product Engineer (m/w/d) TS, React, Next.js & AI 100% Remote",
-      "company": "notara GmbH",
-      "location": "Berlin · Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
-      "tags": [
-        "Remote",
-        "Software Development"
-      ],
-      "description": " notara baut die digitale Arbeitsumgebung für das deutsche Notariat. Mandanten erfassen ihre Daten online selbst, Termine werden online gebucht, und unsere KI-Assistenz Tara unterstützt das Kanzleiteam bei Rückfragen, Entwürfen und der Vorbereitung von Vorgängen. Dazu kommen digitale Akten und die Urkundenerstellung - eingebunden in Word, Outlook und die bestehende Notarsoftware.  Wir wachsen und bauen dafür ein Inhouse-Engineering-Team auf.  Als Junior Product Engineer verantwortest du Funktionen vom Problem im Kanzleialltag bis zur fertigen Lösung - mit echtem Einfluss auf Produkt, Architektur und Tempo.  Aufgaben  - Du verantwortest Funktionen von Anfang bis Ende: Du verstehst das Problem, entwirfst die Lösung, baust sie mit TypeScript, React und Next.js und begleitest sie bis in den Betrieb.  - Du arbeitest direkt mit Product-Owner und Notaren zusammen - kurze Wege, keine Ticket-Schleifen, du sprichst mit den Menschen, die die Software täglich nutzen.  - Du leitest aus den Rückmeldungen der Kanzleien ab, was als Nächstes gebaut wird, und verbesserst bestehende Funktionen in kurzen Schritten.  - Du entwickelst KI-Funktionen rund um unsere Assistenz Tara weiter - Entwürfe, Dokume",
-      "postedAt": 1797823040,
-      "score": 16,
-      "reasons": [
-        "title: react",
-        "skill: react",
-        "skill: git",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "remoteok-1139086",
-      "source": "RemoteOK",
-      "title": "SDE II Frontend (Contract)",
-      "company": "Netomi",
-      "location": "Canada Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086",
-      "tags": [
-        "programming"
-      ],
-      "description": "  About the Company:  \n  Netomi is the leading agentic AI platform for enterprise customer experience. We work with the largest global brands like Delta Airlines, MetLife, United, and others to enable agentic automation at scale across the entire customer journey. Our no-code platform delivers the fastest time to market, lowest total cost of ownership, and simple, scalable management of AI agents for any CX use case. Backed by WndrCo, Y Combinator, and Index Ventures, we help enterprises drive efficiency, lower costs, and deliver higher quality customer experiences.Â   \n Â  \n  Want to be part of the AI revolution and transform how the worldâs largest global brands do business? Join us!   We are looking for a skilled Frontend Engineer with strong expertise in modern JavaScript frameworks, hands-on experience in building scalable and responsive web applications, and a solid understanding of frontend architecture, performance optimization, and UI/UX best practices.  Responsibilities:  \n\nOwnership of key UI modules\nOwn front-end build and test systems\nEnsure the technical feasibility of UI/UX designs and implement them.\nTranslating designs and wireframes into high-quality code\nBuildi",
-      "postedAt": "2026-12-17T06:40:06+00:00",
-      "score": 15,
-      "reasons": [
-        "title: frontend",
-        "title: javascript",
-        "skill: javascript"
-      ]
-    },
-    {
-      "id": "remoteok-1139081",
-      "source": "RemoteOK",
-      "title": "Senior Frontend Engineer (React",
-      "company": "FinStrat Management",
-      "location": "Latin America",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
-      "tags": [
-        "programming"
-      ],
-      "description": "   About FinStrat Management     FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds.    We are developing    FinStrat OS   , our proprietary accounting and financial agentic platform designed to provide clients with real-time visibility into their accounting operations, financial performance, and business insights.        The Role     We are seeking a highly experienced Senior Frontend Engineer with    strong React expertise, UI/UX       design skills, and experience leveraging AI to build enterprise frontend solutions.     The ideal candidate combines strong technical expertise with exceptional design sensibility and has hands-on experience creating dashboard- and chart-heavy user interfaces. You will take ownership of transforming complex financial data and accounting workflows into intuitive, scalable, and visually compelling user experiences.     Responsibilities      Design, develop, and maintain scalable frontend applications using React and TypeScript.    Create intuitive and visually compelling UI/UX for enterprise accounting and financial applications.    Build interactive",
-      "postedAt": "2026-12-17T05:00:08+00:00",
-      "score": 15,
-      "reasons": [
-        "title: frontend",
-        "title: react",
-        "skill: react"
-      ]
-    },
-    {
-      "id": "arbeitnow-software-engineer-net-c-memmingen-59906",
-      "source": "Arbeitnow",
-      "title": "Software Engineer (m/w/x) .NET / C#",
-      "company": "K-tronik GmbH",
-      "location": "Memmingen",
-      "url": "https://www.arbeitnow.com/jobs/companies/k-tronik-gmbh/software-engineer-net-c-memmingen-59906",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/k-tronik-gmbh/software-engineer-net-c-memmingen-59906",
-      "tags": [
-        "Software Development"
-      ],
-      "description": " Projektbeschreibung:  Technologie begeistert Sie? Uns auch!\nZur Verstärkung unseres Expertenteams bei unserem Kunden aus der Messtechnik suchen wir einen Software Engineer (m/w/x) .NET / C# in Festanstellung bei K-tronik.\nWir freuen uns darauf, Sie persönlich kennenzulernen – und gemeinsam mit Leidenschaft und Teamgeist an spannenden Projekten und zukunftsweisenden Technologien zu arbeiten.   Aufgaben:   Observability & Performance: Konzeption und Implementierung eines Logging- und Monitoring-Frameworks auf Basis von OpenTelemetry; Integration in eine bestehende Applikation sowie Planung und Durchführung von Lasttests inklusive Erstellung entsprechender Dashboards  Modernisierung von Frontend-Komponenten: Technische Transformation von proprietären Kaufkomponenten (Closed Source) hin zu offenen Standards (vorzugsweise HTML5) bzw. Aktualisierung auf die jeweils current Version/Plattform  API-Modernisierung: Migration und technische Transformation bestehender Microsoft WCF-Services in moderne REST-Services (ASP.NET WebAPI)  Identity & Access Management (IAM): Transformation des aktuellen Microsoft AD-basierten Account-Managements hin zu einer modernen, tokenbasierten Authentifizierun",
-      "postedAt": 1797849037,
-      "score": 15,
-      "reasons": [
-        "title: frontend",
-        "title: software engineer",
-        "skill: html"
-      ]
-    },
-    {
-      "id": "arbeitnow-werkstudent-it-consulting-ki-frankfurt-am-main-115394",
-      "source": "Arbeitnow",
-      "title": "Werkstudent (m/w/d) - IT Consulting & KI",
-      "company": "MGRP",
-      "location": "Frankfurt am Main",
-      "url": "https://www.arbeitnow.com/jobs/companies/mgrp/werkstudent-it-consulting-ki-frankfurt-am-main-115394",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/mgrp/werkstudent-it-consulting-ki-frankfurt-am-main-115394",
-      "tags": [
-        "Consulting",
-        "Engineering"
-      ],
-      "description": " MGRP ist eine Management-Beratungsboutique für IT-Strategie und Sourcing auf stabilem Wachstumskurs – erfolgreiche Projekte und Kundenzufriedenheit bestätigen MGRP seit über 10 Jahren. \n Aufgaben \n \n Einblick in reale Digitalisierungs- und AI-Projekte sowie Mitarbeit an innovativen Themen wie Agentic AI und Automatisierung \n Unterstützung bei der Entwicklung und Umsetzung von Automatisierungs-Workflows (z. B. mit Tools wie n8n) \n Mitarbeit an AI-Use-Cases (z. B. Agentensysteme, Prompt Engineering, Datenanalyse) \n Analyse und Optimierung von Geschäftsprozessen \n Unterstützung bei der technischen Umsetzung (z. B. kleine Skripte, APIs, Datenverarbeitung) \n Vorbereitung von Workshops und Präsentationen für Kunden \n Schnittstelle zwischen Fachbereich und IT \n \n Qualifikation \n \n Studium der Wirtschaftsinformatik, Informatik, BWL mit IT-Bezug oder vergleichbar \n Erste Erfahrung im oder Interesse an Projektmanagement \n Grundverständnis von Programmierung (z. B. Python, JavaScript oder ähnliche) \n Interesse an Künstlicher Intelligenz, Automatisierung und digitalen Geschäftsmodellen \n Erste Erfahrungen mit Tools/APIs/No-Code sind ein Plus (z. B. n8n, Zapier, REST APIs), ebenso wie Erfahrun",
-      "postedAt": 1797843654,
-      "score": 15,
-      "reasons": [
-        "title: javascript",
-        "skill: javascript",
-        "skill: git",
-        "skill: rest api"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-frontend-engineer-react-berlin-276551",
-      "source": "Arbeitnow",
-      "title": "Senior Frontend Engineer - React",
-      "company": "Researchgate",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/researchgate/senior-frontend-engineer-react-berlin-276551",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/researchgate/senior-frontend-engineer-react-berlin-276551",
-      "tags": [
-        "Engineering"
-      ],
-      "description": " \n ResearchGate is the professional network for scientists and researchers. From climate change and emerging diseases to food security and the responsible development of AI, the challenges facing our world are complex. Still, we’re optimistic about the power of millions of scientists working together to tackle them. We provide scientists with the help and support they need by connecting them to the world’s most active scientific community. \n We've built a platform that gives the world's scientists the tools and services they need to connect, collaborate, and advance their research. Over 25 million members from 193 countries use ResearchGate to share, discover, and discuss research. \n   Objective of the role   \n We're looking for an enthusiastic frontend engineer with the skills and ability to turn great ideas into reality. You should have an in-depth understanding of current web technologies and front-end development, and be passionate about creating a great user experience. Your input will help us grow and maintain our React front-end. \n Join a team that encourages you to explore, learn, and go beyond, while seeing your work lead to actionable results. Put your creative problem-so",
-      "postedAt": 1797823625,
-      "score": 15,
-      "reasons": [
-        "title: frontend",
-        "title: react",
-        "skill: react"
-      ]
-    },
-    {
-      "id": "arbeitnow-forward-deployed-engineer-munich-449268",
-      "source": "Arbeitnow",
-      "title": "Forward Deployed Engineer",
-      "company": "Auterion",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/auterion/forward-deployed-engineer-munich-449268",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/auterion/forward-deployed-engineer-munich-449268",
-      "tags": [
-        "Engineering"
-      ],
-      "description": "&lt;p&gt;As a Forward Deployed Engineer at Auterion, you will build software that runs on real drones. You will take Auterion’s platform into a specific customer program and make it work on their hardware, for their mission, in the field.&lt;/p&gt;\n&lt;p&gt;This is a software engineering role. You will design, write, integrate and debug C++ and Python code on a Linux-based autonomy stack, working with AuterionOS, our operating system for autonomous vehicles, and Skynode, our flight and mission computer running PX4 and AuterionOS. Your work will span autonomy, computer vision, video streaming and long-range radio links, on partner platforms across aerial, maritime and ground vehicles. What sets this role apart is that your work isn’t finished when the code is merged; it’s finished when the system flies.&lt;/p&gt;\n&lt;p&gt;You will join a forward deployed team dedicated to a single customer program, which owns the outcome from first requirement to deployed system. You will work directly with partners and customers, as well as with Auterion’s core platform, hardware and flight test teams. Between trips, you will work from our Munich office, both at your desk and on the bench.&lt;/p&gt",
-      "postedAt": 1797814522,
-      "score": 15,
-      "reasons": [
-        "title: software engineer",
-        "title: node",
-        "skill: node"
       ]
     },
     {
@@ -551,41 +294,41 @@
       ]
     },
     {
-      "id": "remoteok-1139276",
+      "id": "remoteok-1139350",
       "source": "RemoteOK",
-      "title": "Software Engineer III - AI SDLC Engineer (Remote)",
+      "title": "Full Stack Engineer II - Infrastructure Team (Remote)",
       "company": "CrowdStrike",
       "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350",
       "tags": [
-        "devops"
+        "programming"
       ],
       "description": " As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. Weâre always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community ",
-      "postedAt": "2026-12-19T10:00:07+00:00",
+      "postedAt": "2026-12-21T02:20:09+00:00",
       "score": 12,
       "reasons": [
-        "title: software engineer",
+        "title: full stack",
         "location: Remote",
         "posted this week"
       ]
     },
     {
-      "id": "remoteok-1139237",
+      "id": "remoteok-1139343",
       "source": "RemoteOK",
-      "title": "Full Stack Engineer III - Infrastructure team (Remote)",
-      "company": "CrowdStrike",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
+      "title": "Senior Manager, Software Engineering",
+      "company": "Freenome",
+      "location": "Worldwide",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343",
       "tags": [
         "programming"
       ],
-      "description": " As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. Weâre always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community ",
-      "postedAt": "2026-12-18T14:00:12+00:00",
+      "description": "  About this opportunity:     \n  As a Senior Manager, Software Engineering you will join our team to build and manage a team developing Freenomeâs engineering software platform that is part of our diagnostic products. You will partner cross-functionally with our product, regulatory, quality and science teams to lead the development of our platform and contribute to the success of Engineering and Freenome as a whole. This high-impact role will have ownership for key engineering elements for our diagnostic tests changing the landscape on early cancer detection.  \n  The role reports to the Vice President, Engineering. This role will be a remote role.  \n  What youâll do:  \n \n  Lead a team of software engineers through clear priorities and hands-on management to enable focused execution in alignment with company objectives.  \n  Develop the team, building technical capabilities and coaching for high-performance proficiency.  \n  Member of the software engineering leadership team, partnering to establish establish unified principles for software development at Freenome.  \n  Evaluate the team's performance, utilizing Freenome talent programs and engineering leveling matrices.   \n  Eleva",
+      "postedAt": "2026-12-21T00:00:10+00:00",
       "score": 12,
       "reasons": [
-        "title: full stack",
+        "title: software engineer",
         "location: Remote",
         "posted this week"
       ]
@@ -631,81 +374,160 @@
       ]
     },
     {
-      "id": "arbeitnow-developpeur-full-stack-practice-software-engineering-paris-70062",
+      "id": "arbeitnow-java-fullstack-developer-camunda-munich-212216",
       "source": "Arbeitnow",
-      "title": "Développeur Full Stack |  Practice Software Engineering",
-      "company": "MARGO",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/margo/developpeur-full-stack-practice-software-engineering-paris-70062",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/margo/developpeur-full-stack-practice-software-engineering-paris-70062",
+      "title": "Java Fullstack Developer – Camunda (m/w/d)",
+      "company": "Collaboration Betters The World GmbH",
+      "location": "Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/java-fullstack-developer-camunda-munich-212216",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/java-fullstack-developer-camunda-munich-212216",
       "tags": [
-        "Software Engineering"
+        "Software Development"
       ],
-      "description": "  Qui sommes nous ?  \n &nbsp; \n  Chez MARGO, nos consultants travaillent sur ce qui compte vraiment : des projets complexes qui allient challenge intellectuel et impact business réel. C’est pourquoi nous accompagnons les plus grands acteurs de la finance, de l’industrie et de la tech dans la conception et le développement de solutions logicielles à haute performance : architectures distribuées, plateformes cloud, systèmes temps réel et applications critiques à grande échelle.  \n &nbsp; \n  Pourquoi rejoindre la practice Software Engineering ?  \n &nbsp; \n  Vous évoluerez au sein d’une équipe encadrée par Paul Blois, Practice Manager chez MARGO depuis 5 ans. Travailler à leurs côtés, c’est bénéficier d'une parfaite connaissance de l’entreprise, être accompagné de près dans votre évolution et contribuer à des projets IT exigeants et à fort impact pour nos clients.  \n &nbsp; \n  Vos missions  \n &nbsp; \n -Concevoir, développer et optimiser une nouvelle application web destinée à la déclaration, au suivi et à l’audit des initiés (personnel ayant accès à des informations sensibles) pour un grand compte bancaire \n -Participer à la définition et à la mise en place d’une architecture performan",
-      "postedAt": 1797823628,
+      "description": " Willkommen bei CBTW! Wir sind ein innovatives Team mit über 3.000 Mitarbeitern in 21 Ländern und führend in den Bereichen Strategie & Governance, Software-Engineering, Datenanalyse & KI und mehr.  Du möchtest moderne Softwareentwicklung mit intelligenter Prozessautomatisierung verbinden? Du begeisterst Dich für Java, Spring Boot und Camunda und möchtest komplexe Geschäftsprozesse technisch gestalten?  Dann entwickle gemeinsam mit uns digitale Lösungen, die Unternehmen effizienter und zukunftsfähiger machen!  Aufgaben  Als Java Fullstack Developer mit Schwerpunkt Camunda entwickelst Du moderne Anwendungen und automatisierst komplexe Geschäftsprozesse für unsere Kunden.   Deine Aufgaben:     Entwicklung und Weiterentwicklung anspruchsvoller Anwendungen mit Java und Spring Boot    Modellierung, Implementierung und Automatisierung von Geschäftsprozessen mit Camunda und BPMN    Integration von Camunda in bestehende Anwendungen und Systemlandschaften    Entwicklung moderner Frontend- und Backend-Komponenten    Konzeption und Implementierung von REST APIs und technischen Schnittstellen    Optimierung bestehender Anwendungen und Prozesslandschaften    Sicherstellung hoher Softwarequalität",
+      "postedAt": 1797935490,
       "score": 12,
       "reasons": [
-        "title: software engineer",
-        "title: full stack"
+        "title: frontend",
+        "skill: git",
+        "skill: rest api"
       ]
     },
     {
-      "id": "arbeitnow-senior-software-engineer-tech-lead-real-time-3d-ui-zurich-32909",
-      "source": "Arbeitnow",
-      "title": "Senior Software Engineer / Tech Lead (Real-time 3D UI)",
-      "company": "Gravis Robotics",
-      "location": "Zurich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/gravis-robotics/senior-software-engineer-tech-lead-real-time-3d-ui-zurich-32909",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/gravis-robotics/senior-software-engineer-tech-lead-real-time-3d-ui-zurich-32909",
-      "tags": [
-        "Interface"
-      ],
-      "description": " \n Gravis Robotics is a high-growth Series A start-up backed by SoftBank, bringing Physical AI to the construction industry, turning heavy construction machines into autonomous robots.&nbsp; \n Gravis began as an ETH Zurich spin-out, and our unique combination of learning-based automation and augmented remote control lets one operator safely conduct a fleet of earthmoving machines in a gamified environment.&nbsp; \n Backed by deep robotics research and now deployed across multiple countries with leading construction and equipment partners, our team is rapidly growing to bring this technology to a trillion-dollar industry.&nbsp; \n The Gravis RACK is a machine-agnostic retrofit kit that adds autonomy to excavators and wheel loaders from 10 to 100+ tonnes: LiDAR and camera sensing, GNSS RTK, networking hardware and rugged edge compute that works offline. Paired with the Slate tablet and our Copilot software, it lets an operator run a machine manually, with AI assistance, or fully autonomously.&nbsp; \n   About the Role   \n You will join the Interface team, building the software operators use to control and monitor autonomous heavy machines. The Gravis Rack is a retrofit kit that turns co",
-      "postedAt": 1797800869,
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-lead-software-engineer-ydb-team-419087",
-      "source": "Arbeitnow",
-      "title": "Lead Software Engineer (YDB Team)",
-      "company": "Nebius",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.ch/jobs/companies/nebius/lead-software-engineer-ydb-team-419087",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/nebius/lead-software-engineer-ydb-team-419087",
-      "tags": [
-        "Backend"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Nebius:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.&lt;/p&gt;\n&lt;p&gt;Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.&lt;/p&gt;\n&lt;p&gt;Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&amp;amp;D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&amp;amp;D.&lt;/p&gt;&lt;/div&gt;&lt;h2 class=&quot;relative z-0 flex min-h-0 w-full flex-1&quot;&gt;The role&lt;/h2&gt;\n&lt;p&gt;The YDB Development Team at Nebius is hiring Lead and senior-level software developers with C++ expertise.&lt;br&gt;&lt;br&gt;&lt;strong&gt;YDB is an open-source platform with",
-      "postedAt": 1797728124,
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "remoteok-1139244",
+      "id": "remoteok-1139276",
       "source": "RemoteOK",
-      "title": "Advanced Support Lead",
-      "company": "Cloudbeds",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-advanced-support-lead-cloudbeds-1139244",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-advanced-support-lead-cloudbeds-1139244",
+      "title": "Software Engineer III - AI SDLC Engineer (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
       "tags": [
-        "technical",
-        "customer support",
-        "dev",
+        "devops"
+      ],
+      "description": " As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. Weâre always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community ",
+      "postedAt": "2026-12-19T10:00:07+00:00",
+      "score": 10,
+      "reasons": [
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "remoteok-1139237",
+      "source": "RemoteOK",
+      "title": "Full Stack Engineer III - Infrastructure team (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
+      "tags": [
+        "programming"
+      ],
+      "description": " As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. Weâre always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community ",
+      "postedAt": "2026-12-18T14:00:12+00:00",
+      "score": 10,
+      "reasons": [
+        "title: full stack",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-software-engineer-in-test-302545",
+      "source": "Arbeitnow",
+      "title": "Software Engineer in Test (f/m/d)",
+      "company": "thinkcellsoftware",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/thinkcellsoftware/software-engineer-in-test-302545",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/thinkcellsoftware/software-engineer-in-test-302545",
+      "tags": [
+        "Product Development"
+      ],
+      "description": "&lt;p&gt;&lt;strong&gt;What you will do&lt;/strong&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;thinkcell provides graphics software that performs most of the painstaking work of creating data-driven slides for professional Excel and PowerPoint users. As a Test Automation Engineer, you will continue developing our internal test automation product.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134233118&amp;quot;:false,&amp;quot;335551550&amp;quot;:0,&amp;quot;335551620&amp;quot;:0,&amp;quot;335559738&amp;quot;:0,&amp;quot;335559739&amp;quot;:0}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;You are expected to be curious, able to teach yourself subjects in depth through experimentation when documentation is unavailable, and to work with a high degree of autonomy. We are looking for someone excited by the engineering challenges of automating testing and verification. You will turn repetitive manual checks into reliable automation that helps us ship better software, faster. This is a full-time, onsite position based in Berlin.&lt;/span&gt; &amp;nbsp;&lt;/p&gt;\n&lt",
+      "postedAt": 1797922520,
+      "score": 10,
+      "reasons": [
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-game-software-engineer-monopoly-go-45017",
+      "source": "Arbeitnow",
+      "title": "Senior Game Software Engineer — MONOPOLY GO!",
+      "company": "Scopely",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/scopely/senior-game-software-engineer-monopoly-go-45017",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/scopely/senior-game-software-engineer-monopoly-go-45017",
+      "tags": [
+        "MonopolyGo"
+      ],
+      "description": "&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Scopely is looking for a&amp;nbsp; &lt;strong&gt;Senior Game Software Engineer&lt;/strong&gt;&amp;nbsp;to join our &lt;strong&gt;MONOPOLY GO!&lt;/strong&gt; team. The role can be based remotely in the UK, or in Barcelona or Seville on a hybrid basis, with three days a week in the office.&lt;/p&gt;\n&lt;p&gt;MONOPOLY GO! is a global phenomenon and the biggest mobile game launch in history, captivating millions of players worldwide.&lt;/p&gt;\n&lt;p&gt;At Scopely, we care deeply about what we do and want to inspire play every day—whether in our work environments alongside our talented colleagues or through our deep connections with our communities. We are a global team of game lovers developing, publishing, and innovating across the games industry, connecting millions of players around the world every day.&lt;/p&gt;\n&lt;p&gt;&lt;/p&gt;\n&lt;p&gt;The MONOPOLY GO! Tech team builds the game systems and engineering capabilities behind a reliable, responsive experience for millions of players. We’re looking for a senior mobile game engineer with strong software design and architecture skills, who can work across game systems, services, and development t",
+      "postedAt": 1797922523,
+      "score": 10,
+      "reasons": [
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-enterprise-account-executive-uk-191172",
+      "source": "Arbeitnow",
+      "title": "Enterprise Account Executive, UK",
+      "company": "chainguard",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/chainguard/enterprise-account-executive-uk-191172",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/chainguard/enterprise-account-executive-uk-191172",
+      "tags": [
+        "International Sales"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk.&amp;nbsp;&lt;br&gt;&lt;br&gt;Our customers include Fortune 500 enterprises and global industry leaders, including Anduril, Canva, Fortinet, Hewlett Packard Enterprise, OpenAI, Snap Inc., and Snowflake. &lt;br&gt;&lt;br&gt;Chainguard is venture-backed by leading investors, including Amplify, IVP, Kleiner Perkins, Lightspeed Venture Partners, Mantis VC, Redpoint Ventures, Sequoia Capital, and Spark Capital.&lt;/p&gt;&lt;/div&gt;&lt;table&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;strong&gt;The role, in a nutshell:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;We’re looking for highly motivated sales executives who have strong market knowledge and enjoy building relationships with key decision makers to evangelize building secure and reliable software. Our sales team walks a mile in their customers shoes and wants our customers and prosp",
+      "postedAt": 1797911727,
+      "score": 10,
+      "reasons": [
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-frontend-engineer-united-kingdom-13213",
+      "source": "Arbeitnow",
+      "title": "Frontend Engineer",
+      "company": "Airalo",
+      "location": "United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/airalo/frontend-engineer-united-kingdom-13213",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/airalo/frontend-engineer-united-kingdom-13213",
+      "tags": [
+        "User Experience"
+      ],
+      "description": "  Help Us Build The Future of Travel  \n At Airalo, we're making it easier for people to stay connected wherever they travel. As the world's first eSIM store, we help millions of travelers access affordable mobile data in 200+ countries and regions around the world. \n Today, we're a team of 400+ people across 60+ countries, building a product used by travelers every day. We've grown quickly, but we've worked hard to keep what matters: trust, ownership, and the freedom for people to do great work without unnecessary layers or bureaucracy. \n We're fully remote by design, genuinely global, and united by a shared mission to make travel simpler for everyone. \n  Your Next Destination  \n \n  Location:  Remote, anywhere in Spain or the UK. \n  Contract: \n \n Spain: Full-time, permanent  contrato indefinido  via Deel (our employer of record in Spain) \n UK: Full-time, permanent \n \n \n  Benefits:  Learn more about our benefits here in this link -  https://airalo-public.notion.site/Benefits-25396a97ffca81fb9bc1f0be479f1be3?pvs=74 &nbsp; \n  Languages:  English is our main working language day to day, so you'll need to be comfortable communicating in it both in meetings and async. \n \n \n Curious what ",
+      "postedAt": 1797908862,
+      "score": 10,
+      "reasons": [
+        "title: frontend",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "remoteok-1139342",
+      "source": "RemoteOK",
+      "title": "Senior Account Manager",
+      "company": "RevX",
+      "location": "Brazil",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-account-manager-revx-1139342",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-account-manager-revx-1139342",
+      "tags": [
         "exec",
-        "ops",
+        "design",
+        "marketing",
+        "mobile",
+        "senior",
+        "sales",
         "engineer",
+        "ads",
         "digital nomad"
       ],
-      "description": "What Makes Cloudbeds Unique\nAt Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel their commercial strategy through a unified platform that integrates with hundreds of partners. And we do it with a completely remote team. Imagine working alongside global innovators to build AI-powered solutions that solve hoteliers' biggest challenges. Since our founding in 2012, we've continually been recognized for excellence, most recently earning top honors at the 2026 HotelTechAwards for Best Hotel Management Software and landing on Deloitte's Technology Fast 500 again, but we're just getting started.\nHow You'll Make an Impact:\nAs the Advanced Support Lead for NORAM, you'll lead a team of Advanced Support Specialists who resolve Cloudbeds' most complex technical, integrations and product issues, while staying hands-on yourself. You'll make sure the team covers North American hours with the right expertise, that high-priority customers get fast, thorough investigations, and that wha",
-      "postedAt": "2026-12-19T00:00:23+00:00",
+      "description": "  Senior Account Manager  \n Remote in Brazil \n  About RevX  \n RevX runs mobile programmatic advertising campaigns (app retargeting, user acquisition, and performance branding) to retain and accelerate revenue. We're all about taking your app business to a new growth level. \n We rely on data science, innovative technology, AI, and a skilled team, to create and deliver seamless ad experiences to delight your app users. \n Thatâs why RevX is the ideal partner for app marketers that demand trustworthy insights, a hands-on team, and a commitment to growth.&nbsp; \n We help you build sound mobile strategies, combining programmatic UA, app re-engagement, and performance branding to drive real and verifiable results so you can scale your business: with real users, high retention, and incremental revenue. \n Weâre fully SKAN-ready and compliant with user privacy policies. \n  Position Summary  \n RevX is seeking a highly driven and client-obsessed Senior Account Manager to join our team in the Americas. You will manage key advertiser relationships and drive revenue growth across mobile user acquisition, app retargeting, and connected TV campaigns. This client-facing, performance-driven role ",
+      "postedAt": "2026-12-20T16:00:29+00:00",
       "score": 9,
       "reasons": [
         "skill: git",
@@ -714,21 +536,40 @@
       ]
     },
     {
-      "id": "arbeitnow-fullstack-software-developer-java-angular-nuremberg-334312",
+      "id": "arbeitnow-ai-native-product-engineer-munich-407877",
       "source": "Arbeitnow",
-      "title": "Fullstack Software Developer (m/w/d) – Java, Angular",
-      "company": "isento GmbH",
-      "location": "Nuremberg",
-      "url": "https://www.arbeitnow.com/jobs/companies/isento-gmbh/fullstack-software-developer-java-angular-nuremberg-334312",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/isento-gmbh/fullstack-software-developer-java-angular-nuremberg-334312",
+      "title": "AI-Native Product Engineer (m/w/d)",
+      "company": "Collaboration Betters The World GmbH",
+      "location": "Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/ai-native-product-engineer-munich-407877",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/ai-native-product-engineer-munich-407877",
       "tags": [
         "Software Development"
       ],
-      "description": " Deine Rolle  Du möchtest Software ganzheitlich entwickeln und das Zusammenspiel aus modernem Frontend und stabiler Backend-Architektur aktiv prägen? Dann bist Du bei isento genau richtig.  Als Fullstack Developer verbindest Du interaktive Benutzeroberflächen in Angular und TypeScript mit performanten Services in Java und Spring Boot. Dabei geht es um moderne Cloudanwendungen, durchdachte APIs und datengetriebene Architekturen, die wir im Team konzipieren, automatisiert testen und zuverlässig betreiben.  Du arbeitest dabei in unseren eigenen, eingespielten Entwicklungsteams an anspruchsvollen Kundenprojekten oder unseren eigenen Produkten. Bei isento hast du kurze Wege und den Freiraum, Deine eigenen Ideen einzubringen und mitzugestalten.  Deine Aufgaben bei isento    Mit Deinem crossfunktionalen Team entwickelst Du eine Cloudanwendung zur Digitalisierung und Automatisierung zentraler Geschäftsprozesse    Du begleitest Deine Features über den gesamten Lebenszyklus: von der technischen Konzeption und Entwicklung über automatisierte Tests bis hin zum Deployment und Monitoring    Verständlicher Code, Unit- und Integrationstests, Code Reviews, Wissensaustausch und Pair Programming gehö",
-      "postedAt": 1797841861,
+      "description": " Willkommen bei CBTW! Wir sind ein innovatives Team mit über 3.000 Mitarbeitern in 21 Ländern und führend in den Bereichen Strategie & Governance, Software-Engineering, Datenanalyse & KI und mehr.  Du möchtest digitale Produkte entwickeln und gleichzeitig die Möglichkeiten moderner AI-Technologien voll ausschöpfen? Du denkst über klassischen Code hinaus, verstehst Nutzerbedürfnisse und möchtest AI als festen Bestandteil moderner Produkt- und Softwareentwicklung einsetzen?  Dann gestalte gemeinsam mit uns die nächste Generation digitaler Produkte!  Aufgaben  Als AI-Native Product Engineer verbindest Du modernes Software Engineering mit Product Thinking und AI. Du entwickelst digitale Produkte von der ersten Idee bis zum produktiven Einsatz und nutzt AI-Technologien gezielt, um Entwicklungsprozesse, Nutzererlebnisse und Produktfunktionen zu verbessern.   Deine Aufgaben:     Konzeption, Entwicklung und Weiterentwicklung moderner digitaler Produkte und Anwendungen    Integration von AI-Funktionen, LLMs und intelligenten Services in bestehende und neue Softwarelösungen    Einsatz AI-gestützter Entwicklungstools zur Verbesserung von Produktivität und Softwarequalität    Entwicklung skali",
+      "postedAt": 1797935488,
       "score": 9,
       "reasons": [
-        "title: frontend",
+        "title: software engineer",
+        "skill: git"
+      ]
+    },
+    {
+      "id": "arbeitnow-software-engineer-kernel-development-storage-rdma-berlin-113476",
+      "source": "Arbeitnow",
+      "title": "Software Engineer (w/m/d) - Kernel development (Storage, RDMA)",
+      "company": "IONOS SE",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/ionos-se/software-engineer-kernel-development-storage-rdma-berlin-113476",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/ionos-se/software-engineer-kernel-development-storage-rdma-berlin-113476",
+      "tags": [
+        "Software Development"
+      ],
+      "description": " Über IONOS \n Bei IONOS verwalten wir nicht nur Server, wir prägen mit unseren Lösungen die digitale Zukunft für über 6,2 Millionen Kundinnen und Kunden weltweit. Als Europas führender Hosting-Anbieter und Pionier für unabhängige Cloud-Lösungen bauen wir eine Infrastruktur der nächsten Generation: von souveränen Cloud-Architekturen und hochperformanten GPU-Clustern bis hin zu integrierten KI-Automatisierungstools.  \n Was uns antreibt: Digitale Entscheidungsfreiheit für Europa und echter Impact für kleine und mittlere Unternehmen (KMU) sowie Großunternehmen. Wir arbeiten in agilen Teams, setzen auf transparente Strukturen und glauben daran, dass Exzellenz und Innovation nur mit echtem Teamgeist entstehen.  \n Bereit für Deinen nächsten Schritt? Werde ein Teil von IONOS und wachse mit uns. \n Die Rechenzentren hinter der IONOS Cloud IaaS bestehen aus Hypervisor-Systemen, die die Kunden-VMs hosten, und Storage-Systemen, die den persistenten Speicher bereitstellen. Die Systeme sind über ein Low-Latency-RDMA-Netzwerk miteinander verbunden. Auf Softwareseite basiert unser Storage-Stack auf Upstream-Linux-Kernel-Treibern, noch zu veröffentlichenden Open-Source-Eigenentwicklungen sowie der P",
+      "postedAt": 1797930110,
+      "score": 9,
+      "reasons": [
+        "title: software engineer",
         "skill: git"
       ]
     },
@@ -752,136 +593,42 @@
       ]
     },
     {
-      "id": "arbeitnow-devops-practice-cloud-transformation-paris-311627",
+      "id": "arbeitnow-senior-pr-content-manager-contractor-lausanne-26371",
       "source": "Arbeitnow",
-      "title": "DevOps | Practice Cloud Transformation",
-      "company": "MARGO",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/margo/devops-practice-cloud-transformation-paris-311627",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/margo/devops-practice-cloud-transformation-paris-311627",
+      "title": "Senior PR & Content Manager (Contractor)",
+      "company": "Neuralconcept",
+      "location": "Lausanne",
+      "url": "https://www.arbeitnow.ch/jobs/companies/neuralconcept/senior-pr-content-manager-contractor-lausanne-26371",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/neuralconcept/senior-pr-content-manager-contractor-lausanne-26371",
       "tags": [
-        "Cloud Transformation"
+        "Marketing",
+        "Communications and Branding"
       ],
-      "description": "  À PROPOS DE MARGO  \n &nbsp; \n  MARGO est une société de conseil spécialisée dans la Data, l'Intelligence Artificielle et l'Ingénierie Logicielle. Réunissant les meilleurs experts, MARGO se positionne uniquement sur des missions techniques à haute complexité.En 2005, lors de la création de MARGO, nous avons fait le choix d’un positionnement unique afin de monter sur les projets les plus stimulants du marché et recruter les meilleurs talents.  \n &nbsp; \n  Aujourd'hui nous réunissons plus de 350 collaborateurs répartis entre Paris, Londres et Varsovie et couvrons 6 domaines d'expertise : Artificial Intelligence, Software Engineering, Data &amp; Architecture, Cloud Transformation, Capital Market Technologies &amp; Insurance Digital Transformation.  \n &nbsp; \n  POURQUOI NOUS REJOINDRE ?  \n &nbsp; \n  1. Missions de haute complexité   : Nos collaborateurs ont accès aux meilleures missions du marché, leur permettant de travailler sur des projets stimulants et à forte valeur ajoutée, leur permettant de se dépasser au quotidien.  \n   2. Accompagnement personnalisé “Consultant First”   : Le pôle Excellence est dédié exclusivement à l'accompagnement de nos consultants, et à leur montée en co",
-      "postedAt": 1797823628,
+      "description": " About the role  We are looking for a Senior PR &amp; Content Manager to join the Brand &amp; Communication team as a full-time contractor. You will take part in team meetings and rituals like any other team member.   From January, you will cover both PR and editorial, working alongside a team member before and during their leave. We are looking for a long-term collaboration that continues after their return.  Leadership sets the company's point of view and the angles we stand for. Your job is to turn them into stories that land: find how each angle works for a given journalist, outlet or audience, connect it to what is happening in the news, and tell us when a message will not work.    What success looks like in your first six months     A steady flow of announcements:  press releases written and shipped on time for launches, customer results, partnerships and events.     A tight partnership with our PR agencies:  shared priorities, sharper pitches and every opportunity followed through.     Reactive commentary as a habit:  our executives quoted on the news that matters to engineering and industrial AI.     A recognisable executive voice:  a regular rhythm of thought-leadership pi",
+      "postedAt": 1797889219,
       "score": 9,
+      "reasons": [
+        "title: react",
+        "skill: react"
+      ]
+    },
+    {
+      "id": "remoteok-1139346",
+      "source": "RemoteOK",
+      "title": "Manager/Senior Manager, Forward Deployed Engineering",
+      "company": "Databricks",
+      "location": "Asia",
+      "url": "https://remoteOK.com/remote-jobs/remote-manager-senior-manager-forward-deployed-engineering-databricks-1139346",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-manager-senior-manager-forward-deployed-engineering-databricks-1139346",
+      "tags": [
+        "programming"
+      ],
+      "description": " CSQ427R331 \n About the Team \n Databricks' Forward Deployed Engineering (FDE) organization is a highly specialized, customer-facing engineering team. We work with our most strategic customers to design, build, and productionize first-of-their-kind data and AI solutions. We deliver impactful business solutions built on the Databricks Data Intelligence Platform while enabling our team to push their curiosity across the latest trends in AI, data engineering, and enterprise application architecture. \n Role Description \n As a  Manager or Leader, Forward Deployed Engineering , you will hire, develop, and lead a team of Forward Deployed Engineers who build production-grade solutions for our most strategic customers. You will set the technical bar for your team, participate in architecture and design decisions as a hands-on engineering leader, and ensure your team delivers transformational outcomes on the Databricks platform. \n Â  \n This role sits at the intersection of engineering leadership, customer delivery, and talent development. You will be responsible for building a team of exceptional software engineers who thrive in customer-facing environments, driving delivery excellence across",
+      "postedAt": "2026-12-21T01:00:10+00:00",
+      "score": 8,
       "reasons": [
         "title: software engineer",
-        "skill: git"
-      ]
-    },
-    {
-      "id": "arbeitnow-tech-lead-google-cloud-cdi-paris-theodo-data-ia-440230",
-      "source": "Arbeitnow",
-      "title": "Tech Lead Google Cloud - CDI Paris - Theodo Data & IA",
-      "company": "Theodo",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/tech-lead-google-cloud-cdi-paris-theodo-data-ia-440230",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/theodo/tech-lead-google-cloud-cdi-paris-theodo-data-ia-440230",
-      "tags": [
-        "Tech Lead"
-      ],
-      "description": "  L’histoire du groupe Theodo et son succès  \n  Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le développement et le déploiement de produits digitaux ingénieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identité Numérique - en tirant parti du meilleur de la technologie et de l’approche Lean.  \n &nbsp; \n  Theodo connait une croissance exceptionnelle depuis 15 ans : nos équipes rassemblent plus de 750 Theodoers, principalement des Software Engineers, passionnés de technologie et d’amélioration continue.&nbsp; En 2025, le groupe Theodo génère 100M€ de CA.  \n &nbsp; \n  Créée en 2016,  &nbsp;Theodo Data &amp; AI est&nbsp;  l'entité Data et IA de Theodo  . Notre ambition est d'accompagner nos clients dans la conception et le déploiement de leur stratégie data ainsi que la recherche et le développement de solutions d’intelligence artificielle à l’état de l’art.  \n  L'entreprise est en pleine croissance : chaque année, Theodo Data &amp; AI enregistre une croissance de plus de 30 % de son chiffre d'affaires, ouvrant ainsi de nouvelles opportunités passionnantes pour les Theodoers !      Nous cherchons en urgence un  Tech Lead ",
-      "postedAt": 1797800866,
-      "score": 9,
-      "reasons": [
-        "title: software engineer",
-        "skill: git"
-      ]
-    },
-    {
-      "id": "arbeitnow-sre-devops-stage-de-fin-detudes-paris-theodo-cloud-343199",
-      "source": "Arbeitnow",
-      "title": "SRE / DevOps - Stage de fin d'études Paris -  Theodo Cloud",
-      "company": "Theodo",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/sre-devops-stage-de-fin-detudes-paris-theodo-cloud-343199",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/theodo/sre-devops-stage-de-fin-detudes-paris-theodo-cloud-343199",
-      "tags": [
-        "SRE"
-      ],
-      "description": "  L’histoire du groupe Theodo et son succès  \n \n  Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le développement et le déploiement de produits digitaux ingénieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identité Numérique - en tirant parti du meilleur de la technologie et de l’approche Lean.  \n &nbsp; \n  Theodo connait une croissance exceptionnelle depuis 15 ans : nos équipes rassemblent plus de 750 Theodoers, principalement des Software Engineers, passionnés de technologie et d’amélioration continue. En 2025, le groupe Theodo génère 100M€ de CA.  \n \n &nbsp; \n  Theodo Cloud est la practice DevSecOps de Theodo, spécialisée dans la construction d’infrastructures et la cybersécurité cloud.   Notre mission : aider les scale-ups et grands comptes à résoudre leurs problématiques business grâce à la tech.  \n  Nos équipes construisent des infrastructures scalables, résilientes et sécurisées pour les développeurs et les utilisateurs finaux. L’objectif : faire de l’infrastructure un levier de croissance plutôt qu’un frein.      \n Depuis sa création, Theodo Cloud connaît une croissance constante et compte aujourd'hui une équip",
-      "postedAt": 1797800866,
-      "score": 9,
-      "reasons": [
-        "title: software engineer",
-        "skill: git"
-      ]
-    },
-    {
-      "id": "arbeitnow-software-engineer-net-woerden-474958",
-      "source": "Arbeitnow",
-      "title": "Software Engineer (.NET)",
-      "company": "CCS Connects",
-      "location": "Woerden, Utrecht, Nederland",
-      "url": "https://www.arbeitnow.nl/jobs/companies/ccs-connects/software-engineer-net-woerden-474958",
-      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/ccs-connects/software-engineer-net-woerden-474958",
-      "tags": [
-        "Development"
-      ],
-      "description": "  Your Mission    As a Software Engineer at CCS, you'll play a key role in our modernization journey—bridging legacy systems with future-ready solutions. You’ll help deliver innovative, high-quality software that transforms how our clients operate. Modernization is not just about adopting new technologies—it’s about continuously improving how we build, learn, and grow. You love experimenting, learning by doing, and inspiring others to raise the bar.     What You’ll Do     You’ll join a team focused on modernizing our insurance back-office systems—critical components in our clients' ecosystems. Your main focus will be on  SureCore , our next-gen solution that works in tandem with  Level , our trusted legacy platform. This hybrid approach lets us evolve system functionality domain by domain. You enjoy working at the intersection of old and new tech, and you thrive on technical challenges that require creativity and collaboration.        Your Skills &amp; Experience    &nbsp;    Must-have:   &nbsp;    Strong experience with .NET    Hands-on knowledge of Domain-Driven Design (DDD)    Comfortable with Docker and container orchestration    Proficient in GitHub for version control and col",
-      "postedAt": 1797759088,
-      "score": 9,
-      "reasons": [
-        "title: software engineer",
-        "skill: git"
-      ]
-    },
-    {
-      "id": "arbeitnow-sales-development-representative-iberia-amsterdam-161458",
-      "source": "Arbeitnow",
-      "title": "Sales Development Representative, Iberia",
-      "company": "Horizon3Ai",
-      "location": "Amsterdam, Netherlands",
-      "url": "https://www.arbeitnow.nl/jobs/companies/horizon3ai/sales-development-representative-iberia-amsterdam-161458",
-      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/horizon3ai/sales-development-representative-iberia-amsterdam-161458",
-      "tags": [
-        "Marketing"
-      ],
-      "description": "  Get to Know Us   Horizon3 is a fast-growing cybersecurity company dedicated to the mission of enabling organizations to proactively find and fix and verify exploitable attack vectors before criminals exploit them. Our flagship product, the NodeZeroTM platform, delivers production-safe autonomous pentests and other key assessment operations that scale across the largest internal, external, cloud, and hybrid cloud environments. NodeZero has been adopted by organizations of all sizes, from small educational institutions to government agencies and Global 100 enterprises. It is used by ITOps/SecOps teams, consulting pentesters, and MSSPs and MSPs.   We are a fusion of former U.S. Special Operations cyber operators, startup engineers, and formerly frustrated cybersecurity practitioners. We're committed to helping solve our common security problems: ineffective security tools, false positives resulting in alert fatigue, blind spots, \"checkbox” security culture, cybersecurity skills shortage, and the long lead time and expense of hiring outside consultants. Collectively, we are a team of learn it alls, committed to a culture of respect, collaboration, ownership, and results.      What Yo",
-      "postedAt": 1797673215,
-      "score": 9,
-      "reasons": [
-        "title: node",
-        "skill: node"
-      ]
-    },
-    {
-      "id": "arbeitnow-sales-development-representative-france-amsterdam-447956",
-      "source": "Arbeitnow",
-      "title": "Sales Development Representative, France",
-      "company": "Horizon3Ai",
-      "location": "Amsterdam, Netherlands",
-      "url": "https://www.arbeitnow.nl/jobs/companies/horizon3ai/sales-development-representative-france-amsterdam-447956",
-      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/horizon3ai/sales-development-representative-france-amsterdam-447956",
-      "tags": [
-        "Marketing"
-      ],
-      "description": "  Get to Know Us   Horizon3 is a fast-growing cybersecurity company dedicated to the mission of enabling organizations to proactively find and fix and verify exploitable attack vectors before criminals exploit them. Our flagship product, the NodeZeroTM platform, delivers production-safe autonomous pentests and other key assessment operations that scale across the largest internal, external, cloud, and hybrid cloud environments. NodeZero has been adopted by organizations of all sizes, from small educational institutions to government agencies and Global 100 enterprises. It is used by ITOps/SecOps teams, consulting pentesters, and MSSPs and MSPs.   We are a fusion of former U.S. Special Operations cyber operators, startup engineers, and formerly frustrated cybersecurity practitioners. We're committed to helping solve our common security problems: ineffective security tools, false positives resulting in alert fatigue, blind spots, \"checkbox” security culture, cybersecurity skills shortage, and the long lead time and expense of hiring outside consultants. Collectively, we are a team of learn it alls, committed to a culture of respect, collaboration, ownership, and results.      What Yo",
-      "postedAt": 1797673215,
-      "score": 9,
-      "reasons": [
-        "title: node",
-        "skill: node"
-      ]
-    },
-    {
-      "id": "arbeitnow-sales-development-representative-meta-amsterdam-63002",
-      "source": "Arbeitnow",
-      "title": "Sales Development Representative, META",
-      "company": "Horizon3Ai",
-      "location": "Amsterdam, Netherlands",
-      "url": "https://www.arbeitnow.nl/jobs/companies/horizon3ai/sales-development-representative-meta-amsterdam-63002",
-      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/horizon3ai/sales-development-representative-meta-amsterdam-63002",
-      "tags": [
-        "Marketing"
-      ],
-      "description": "  Get to Know Us   Horizon3 is a fast-growing cybersecurity company dedicated to the mission of enabling organizations to proactively find and fix and verify exploitable attack vectors before criminals exploit them. Our flagship product, the NodeZeroTM platform, delivers production-safe autonomous pentests and other key assessment operations that scale across the largest internal, external, cloud, and hybrid cloud environments. NodeZero has been adopted by organizations of all sizes, from small educational institutions to government agencies and Global 100 enterprises. It is used by ITOps/SecOps teams, consulting pentesters, and MSSPs and MSPs.   We are a fusion of former U.S. Special Operations cyber operators, startup engineers, and formerly frustrated cybersecurity practitioners. We're committed to helping solve our common security problems: ineffective security tools, false positives resulting in alert fatigue, blind spots, \"checkbox” security culture, cybersecurity skills shortage, and the long lead time and expense of hiring outside consultants. Collectively, we are a team of learn it alls, committed to a culture of respect, collaboration, ownership, and results.      What Yo",
-      "postedAt": 1797673215,
-      "score": 9,
-      "reasons": [
-        "title: node",
-        "skill: node"
+        "posted this week"
       ]
     }
   ]

@@ -1,42 +1,42 @@
-# Job Radar digest (2026-12-21)
+# Job Radar digest (2026-12-22)
 
-1. **Full Stack Engineer - London - Theodo UK** — Theodo (39)
-   https://www.arbeitnow.co.uk/jobs/companies/theodo/full-stack-engineer-london-theodo-uk-102534
-2. **Tech Lead Full-Stack Rails Engineer** — Mitre Media (27)
+1. **Tech Lead Full-Stack Rails Engineer** — Mitre Media (27)
    https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746
-3. **Full-Stack Developer** — Fluence International, Inc. (27)
+2. **Full-Stack Developer** — Fluence International, Inc. (27)
    https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165
-4. **Engineering Lead (m/w/d) TS, React, Next.js & AI 100% Remote** — notara GmbH (25)
-   https://www.arbeitnow.com/jobs/companies/notara-gmbh/engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216
-5. **Senior React Full-stack Developer** — Lemon.io (24)
+3. **Senior React Full-stack Developer** — Lemon.io (22)
    https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138
-6. **Senior Full Stack Software Engineer (C#/.NET and Angular)** — Motorola Solutions (22)
+4. **Senior Full Stack Software Engineer (C#/.NET and Angular)** — Motorola Solutions (20)
    https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236
-7. **Senior Software Engineer (UI/UX)** — FinStrat Management (21)
-   https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082
-8. **Full Stack Engineer** — Kpler (21)
-   https://www.arbeitnow.co.uk/jobs/companies/kpler/full-stack-engineer-united-kingdom-387817
-9. **Remote Office Assistant** — Coalition Technologies  (19)
+5. **Remote Office Assistant** — Coalition Technologies  (19)
    https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495
-10. **Produktspezialist:in (German-speaking)** — Creative Force  (19)
+6. **Produktspezialist:in (German-speaking)** — Creative Force  (19)
    https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212
-11. **Staff Software Engineer, Full Stack** — NVIDIA (18)
-   https://remoteOK.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093
-12. **Senior Full-Stack Software Engineer, Storage Management Platform - DGX Cloud** — NVIDIA (17)
+7. **Senior Full-Stack Software Engineer, Storage Management Platform - DGX Cloud** — NVIDIA (17)
    https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-storage-management-platform-dgx-cloud-nvidia-1139306
-13. **Junior Product Engineer (m/w/d) TS, React, Next.js & AI 100% Remote** — notara GmbH (16)
-   https://www.arbeitnow.com/jobs/companies/notara-gmbh/junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653
-14. **SDE II Frontend (Contract)** — Netomi (15)
-   https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086
-15. **Senior Frontend Engineer (React** — FinStrat Management (15)
-   https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081
-16. **Software Engineer (m/w/x) .NET / C#** — K-tronik GmbH (15)
-   https://www.arbeitnow.com/jobs/companies/k-tronik-gmbh/software-engineer-net-c-memmingen-59906
-17. **Werkstudent (m/w/d) - IT Consulting & KI** — MGRP (15)
-   https://www.arbeitnow.com/jobs/companies/mgrp/werkstudent-it-consulting-ki-frankfurt-am-main-115394
-18. **Senior Frontend Engineer - React** — Researchgate (15)
-   https://www.arbeitnow.com/jobs/companies/researchgate/senior-frontend-engineer-react-berlin-276551
-19. **Forward Deployed Engineer** — Auterion (15)
-   https://www.arbeitnow.com/jobs/companies/auterion/forward-deployed-engineer-munich-449268
-20. **Senior Software Engineer AI Enablement** — NinjaOne (13)
+8. **Senior Software Engineer AI Enablement** — NinjaOne (13)
    https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116
+9. **Full Stack Engineer II - Infrastructure Team (Remote)** — CrowdStrike (12)
+   https://remoteOK.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350
+10. **Senior Manager, Software Engineering** — Freenome (12)
+   https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343
+11. **Senior Engineering Manager** — Nectar (12)
+   https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-nectar-1139217
+12. **Java Fullstack Developer – Camunda (m/w/d)** — Collaboration Betters The World GmbH (12)
+   https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/java-fullstack-developer-camunda-munich-212216
+13. **Software Engineer III - AI SDLC Engineer (Remote)** — CrowdStrike (10)
+   https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276
+14. **Full Stack Engineer III - Infrastructure team (Remote)** — CrowdStrike (10)
+   https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237
+15. **Software Engineer in Test (f/m/d)** — thinkcellsoftware (10)
+   https://www.arbeitnow.com/jobs/companies/thinkcellsoftware/software-engineer-in-test-302545
+16. **Senior Game Software Engineer — MONOPOLY GO!** — Scopely (10)
+   https://www.arbeitnow.co.uk/jobs/companies/scopely/senior-game-software-engineer-monopoly-go-45017
+17. **Enterprise Account Executive, UK** — chainguard (10)
+   https://www.arbeitnow.co.uk/jobs/companies/chainguard/enterprise-account-executive-uk-191172
+18. **Frontend Engineer** — Airalo (10)
+   https://www.arbeitnow.co.uk/jobs/companies/airalo/frontend-engineer-united-kingdom-13213
+19. **Senior Account Manager** — RevX (9)
+   https://remoteOK.com/remote-jobs/remote-senior-account-manager-revx-1139342
+20. **AI-Native Product Engineer (m/w/d)** — Collaboration Betters The World GmbH (9)
+   https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/ai-native-product-engineer-munich-407877

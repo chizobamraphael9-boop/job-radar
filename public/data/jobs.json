@@ -1,9 +1,32 @@
 {
-  "scannedAt": "2026-12-24T12:08:44.471Z",
+  "scannedAt": "2026-12-25T11:57:21.155Z",
   "profileHeadline": "Software developer open to remote and Kenya-based roles",
   "sourceErrors": [],
-  "count": 25,
+  "count": 29,
   "jobs": [
+    {
+      "id": "arbeitnow-full-stack-software-engineer-berlin-82401",
+      "source": "Arbeitnow",
+      "title": "Full Stack / Software Engineer (m/w/d)",
+      "company": "Neotaste",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/neotaste/full-stack-software-engineer-berlin-82401",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/neotaste/full-stack-software-engineer-berlin-82401",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "  Let us give you a taste   Join us in revolutionizing the food-tech industry and become part of one of the fastest-growing restaurant-discovery platforms.     Your mission     Build and scale our user-facing web application and API, which reach millions of users    Develop essential partner-facing and internal web applications that are crucial for NeoTaste's operational success and scalability    Raise the quality of our existing codebase and actively look for ways to improve our tooling and development processes    Collaborate closely with our product and design teams to discover, define and ship new features that improve the NeoTaste experience for users, partners and our team    Write clean, efficient and scalable code, following best practices and making use of the latest Next.js, React and Node capabilities across the full stack    Take an active part in sprint planning and refinement, helping to break down user stories and estimate the complexity of work    Work closely with our data scientists to build features and ship experiments       Your profile     You have a proven track record of developing and scaling high-quality web apps, with at least 2–3 years of working experi",
+      "postedAt": 1798116020,
+      "score": 30,
+      "reasons": [
+        "title: react",
+        "title: software engineer",
+        "title: full stack",
+        "title: node",
+        "skill: react",
+        "skill: node"
+      ]
+    },
     {
       "id": "remotive-2069746",
       "source": "Remotive",
@@ -157,27 +180,6 @@
       ]
     },
     {
-      "id": "arbeitnow-remote-full-stack-developer-java-react-357658",
-      "source": "Arbeitnow",
-      "title": "Full Stack Developer - Java & React (f/m/d)",
-      "company": "ecosio",
-      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-full-stack-developer-java-react-357658",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-full-stack-developer-java-react-357658",
-      "tags": [
-        "Web App Development"
-      ],
-      "description": "&lt;div&gt;\n&lt;h2 class=&quot;title&quot;&gt;Company Description&lt;/h2&gt;\n&lt;/div&gt;\n&lt;div class=&quot;wysiwyg&quot;&gt;\n&lt;p&gt;ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions listed on Nasdaq (VERX).&lt;br&gt;&lt;br&gt;Our brand slogan is&amp;nbsp;&lt;em data-stringify-type=&quot;italic&quot;&gt;Connections That Work&lt;/em&gt; as we believe strong connections are central to successful business relationships - both external and internal. At ecosio, we hire individuals from all backgrounds and are committed to creating an inclusive work environment. We are technology lovers, set the highest standards for our solutions, and put innovative ideas first.&lt;/p&gt;\n&lt;div&gt;\n&lt;h2 class=&quot;title&quot;&gt;Job Description&lt;/h2&gt;\n&lt;/div&gt;\n&lt;div class=&quot;wysiwyg&quot;&gt;\n&lt;p&gt;&lt;strong&gt;You&#39;ll connect with the role if you enjoy...&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Develop and maintain features for our web applications&lt;/li&gt;\n&lt;li",
-      "postedAt": 1798073726,
-      "score": 19,
-      "reasons": [
-        "title: react",
-        "title: full stack",
-        "skill: react",
-        "location: Remote"
-      ]
-    },
-    {
       "id": "remotive-1680495",
       "source": "Remotive",
       "title": "Remote Office Assistant",
@@ -218,41 +220,23 @@
       ]
     },
     {
-      "id": "remoteok-1139306",
-      "source": "RemoteOK",
-      "title": "Senior Full-Stack Software Engineer, Storage Management Platform - DGX Cloud",
-      "company": "NVIDIA",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-storage-management-platform-dgx-cloud-nvidia-1139306",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-storage-management-platform-dgx-cloud-nvidia-1139306",
-      "tags": [
-        "programming"
-      ],
-      "description": "  We are looking for a  Senior Software Engineer  to become part of our storage management plane team. The management plane is a web-based application crafted to provide our storage customers the capabilities to handle and supervise our distributed storage infrastructure. Our team is continually dedicated to acquiring and implementing ground breaking technologies to overcome obstacles and innovate solutions for improving our ability to handle large clusters of machines efficiently.      What You Will Be Doing:      Maintain and develop Kubernetes operators and our Container Storage Interface (CSI) plugin.      Develop a web-based solution that manages, operates and monitors our distributed storage.      Work closely with other teams to define and implement new APIs.        What We Need to See:      B.Sc., M.Sc. or Ph.D. in Computer Science, or related discipline, or equivalent experience.      8+ years of experience in web development ( both client and server )      Proven experience with Kubernetes (K8s), including developing or maintaining operators and/or CSI plugins.      Experience scripting with  Python, Bash  or similar.  Experience with nodejs is a must     At least 5 years",
-      "postedAt": "2026-12-20T04:00:08+00:00",
-      "score": 15,
-      "reasons": [
-        "title: software engineer",
-        "title: node",
-        "skill: node"
-      ]
-    },
-    {
-      "id": "arbeitnow-lead-frontend-engineer-magenwil-491918",
+      "id": "arbeitnow-senior-fullstack-ts-developer-backend-oriented-paris-20824",
       "source": "Arbeitnow",
-      "title": "Lead Frontend Engineer",
-      "company": "Brack.Alltron AG",
-      "location": "Mägenwil, Aargau, Schweiz",
-      "url": "https://www.arbeitnow.ch/jobs/companies/brackalltron-ag/lead-frontend-engineer-magenwil-491918",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/brackalltron-ag/lead-frontend-engineer-magenwil-491918",
-      "tags": [],
-      "description": " Als Lead Frontend Engineer mit Schwerpunkt Frontend gestaltest du die technische Richtung unserer eCommerce-Plattform genau dort, wo Architektur, Developer Experience und Conversion aufeinandertreffen. Du arbeitest team- und domänenübergreifend, setzt Standards für die gesamte Frontend-Landschaft und sorgst dafür, dass unsere unabhängig deploybaren Systeme (Self-Contained Systems / Micro-Frontends) eine konsistente, schnelle und barrierefreie Customer Experience liefern - ohne die Autonomie der Teams einzuschränken.  Du führst über technische Exzellenz statt über eine Reporting-Line: Auf unserer Principal-Engineer-Stufe (Individual-Contributor-Track) übernimmst du technische Leadership und bist Coach, Vorbild und Sparringspartner für Engineers, Team Leads und unsere Domain Architecture.      Das erwartet dich       Du verantwortest die Frontend-Architektur über mehrere Teams und Domänen hinweg - von der Storefront über Checkout und Search bis zu Account- und Loyalty-Flows.      Du etablierst und entwickelst unsere Standards für React, TypeScript und Server-Side Rendering (SSR) sowie für Micro-Frontend-Integration, Design-System und gemeinsame Component-Foundations.      Du treibst",
-      "postedAt": 1798039894,
+      "title": "Senior Fullstack TS Developer (backend-oriented)",
+      "company": "Lemlist",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/lemlist/senior-fullstack-ts-developer-backend-oriented-paris-20824",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/lemlist/senior-fullstack-ts-developer-backend-oriented-paris-20824",
+      "tags": [
+        "Tech"
+      ],
+      "description": "  About us 👇🏼   lemlist is the sales engagement platform that gives sales teams the unfair advantage they deserve. Bootstrapped since day one, we’ve grown from 0 to $60M ARR in 8 years, without raising a single dollar.  Today, we’re a profitable B2B SaaS company valued at $150M+, trusted by 40,000+ sales teams worldwide to book more meetings and close more deals.    We're looking for a Senior Fullstack TypeScript Developer to join our team. You'll be responsible for designing and developing new features for our SaaS products. We need someone who is passionate, autonomous, and loves technical challenges. You will be using Node.js a lot.      Your main missions will be:     Design and develop new features from scratch, both on the frontend and backend, Independently developing new features that enhance user experience and increase product functionality.    Improve the code base with refactoring, bug fixes, and optimization    Work on multiple projects simultaneously    Help the customer support team on technical issues, providing prompt and effective solutions    Facilitating knowledge sharing and capacity building by training fellow developers, enhancing overall team competency an",
+      "postedAt": 1798170018,
       "score": 15,
       "reasons": [
         "title: frontend",
-        "title: react",
-        "skill: react"
+        "title: node",
+        "skill: node"
       ]
     },
     {
@@ -296,6 +280,26 @@
       ]
     },
     {
+      "id": "remoteok-1139483",
+      "source": "RemoteOK",
+      "title": "Senior Employee Relations Partner",
+      "company": "Guidewire",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-employee-relations-partner-guidewire-1139483",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-employee-relations-partner-guidewire-1139483",
+      "tags": [
+        "other"
+      ],
+      "description": "  Summary    The Global People Relations team at Guidewire is seeking a senior Employee Relations practitioner to support our business and colleagues across AMER with critical employee lifecycle interventions.  The key aim of Guidewire's Global Employee Relations team is to promote a safe, fair and trusted environment - where colleagues can thrive in order to do their best work.  As a Senior ER Partner, you will play a central role in ensuring that Guidewireâs Employee Relations processes are delivered with fairness, consistency, and care. Youâll balance both proactive and reactive work - guiding managers through complex people-focused situations while ensuring that key processes are handled with integrity and compliance. This role demands precision, sound judgment, and empathy - helping Guidewire uphold high standards of respect, fairness, and professionalism in every employee interaction.  Responsible AI use is a key focus - leveraging where AI can enable ER processes and approaches at all times and where appropriate. Employee Relations Core Purpose  Promote a safe, fair, and trusted environment across our expanding markets; foster positive employee relations while managing r",
+      "postedAt": "2026-12-23T21:00:21+00:00",
+      "score": 11,
+      "reasons": [
+        "title: react",
+        "skill: react",
+        "posted this week"
+      ]
+    },
+    {
       "id": "remoteok-1139369",
       "source": "RemoteOK",
       "title": "Frontend Engineer",
@@ -308,49 +312,141 @@
       ],
       "description": "  Help Us Build The Future of Travel  \n At Airalo, we're making it easier for people to stay connected wherever they travel. As the world's first eSIM store, we help millions of travelers access affordable mobile data in 200+ countries and regions around the world. \n Today, we're a team of 400+ people across 60+ countries, building a product used by travelers every day. We've grown quickly, but we've worked hard to keep what matters: trust, ownership, and the freedom for people to do great work without unnecessary layers or bureaucracy. \n We're fully remote by design, genuinely global, and united by a shared mission to make travel simpler for everyone. \n  Your Next Destination  \n \n  Location:  Remote, anywhere in Spain or the UK. \n  Contract: \n \n Spain: Full-time, permanent  contrato indefinido  via Deel (our employer of record in Spain) \n UK: Full-time, permanent \n \n \n  Benefits:  Learn more about our benefits here in this link -  https://airalo-public.notion.site/Benefits-25396a97ffca81fb9bc1f0be479f1be3?pvs=74 Â  \n  Languages:  English is our main working language day to day, so you'll need to be comfortable communicating in it both in meetings and async. \n \n \n Curious what it's",
       "postedAt": "2026-12-21T17:40:07+00:00",
-      "score": 12,
+      "score": 10,
       "reasons": [
         "title: frontend",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-remote-senior-software-engineer-database-reliability-175150",
+      "source": "Arbeitnow",
+      "title": "Senior Software Engineer, Database Reliability",
+      "company": "LangChain",
+      "location": "Remote · Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/langchain/remote-senior-software-engineer-database-reliability-175150",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/langchain/remote-senior-software-engineer-database-reliability-175150",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "  About Us   At LangChain, our mission is to enable every company to own its intelligence. We believe agents will transform how companies operate, and we're building the foundation to make that future possible. Our open-source harnesses and LangSmith platform give developers and enterprises the infrastructure to run, improve, and govern agents at scale.  We've raised $460M to date, with our most recent funding round valuing the company at $3B, backed by leading investors including Sequoia, Benchmark, IVP, and CapitalG. As we continue to expand our platform and tackle some of the hardest challenges in agent engineering, every team member has the opportunity to make a meaningful impact and help shape both our technology and the future of the industry.  More than 7,000 organizations rely on LangSmith, from fast-growing startups to Fortune 500 enterprises, including NVIDIA, Bridgewater, LinkedIn, Workday, and Rippling. We're just getting started on making high-performing agents easier to build and manage at scale.     About The Role   SmithDB is LangChain's database team. Only a handful of companies build their own database, and we're one of them.  We build the storage and query layer ",
+      "postedAt": 1798191613,
+      "score": 10,
+      "reasons": [
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-lead-software-engineer-181093",
+      "source": "Arbeitnow",
+      "title": "Lead Software Engineer",
+      "company": "nice",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nice/lead-software-engineer-181093",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/nice/lead-software-engineer-181093",
+      "tags": [
+        "VM",
+        "Public Safety"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;At NiCE, we don’t limit our challenges. We challenge our limits. Always. We’re ambitious. We’re game changers. And we play to win. We set the highest standards and execute beyond them. And if you’re like us, we can offer you the ultimate career opportunity that will light a fire within you.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;At NICE, we don’t limit our challenges. We challenge our limits. Always. We’re ambitious. We’re game changers. And we play to win. We set the highest standards and execute beyond them. And if you’re like us, we can offer you the ultimate career opportunity that will light a fire within you.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;So, what&#39;s the role all about?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Here at NICE Public Safety, we provide state of the art solutions for the Public Safety &amp;amp; Justice market, providing software as a service for multi-media evidence management and Emergency Contact Centres to a worldwide customer base.&lt;/p&gt;\n&lt;p&gt;We are currently expanding our development team to allow us to continue to develop an exciting product that enables law enforcement agencies ",
+      "postedAt": 1798181717,
+      "score": 10,
+      "reasons": [
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-fullstack-typescript-developer-product-engineer-paris-337948",
+      "source": "Arbeitnow",
+      "title": "Senior Fullstack TypeScript Developer (Product Engineer)",
+      "company": "Lemlist",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/lemlist/senior-fullstack-typescript-developer-product-engineer-paris-337948",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/lemlist/senior-fullstack-typescript-developer-product-engineer-paris-337948",
+      "tags": [
+        "Tech"
+      ],
+      "description": " 🚀  About lemlist   lemlist is a global B2B SaaS business with the mission to help any business grow.  We are doing over $54M in ARR while being:    Bootstrapped    Profitable    A small, agile team of 170 highly talented people, remote-friendly    Majority owned by an entrepreneur, Guillaume Moubeche, Founder &amp; Chairman — which gives us maximum freedom    We operate 2 business lines:    Sales Engagement with our flagship products lemlist &amp; Claap, generating $58M ARR and growing over 50% year over year    Personal Branding with Taplio &amp; Tweet Hunter, generating $4M ARR      lemlist is a highly ambitious company that aims to become a world-class giant in the Sales Tech space.  Our mantra: Keep growing – and we live by it every day.     Job Description   We're looking for a Senior Fullstack TypeScript Developer to join our team. You'll be responsible for designing and developing new features for our SaaS products. We need someone who is passionate, autonomous, and loves technical challenges.   Your main missions will be:     Design and develop new features from scratch, both on the frontend and backend, Independently developing new features that enhance user experience a",
+      "postedAt": 1798170018,
+      "score": 10,
+      "reasons": [
+        "title: frontend",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-principal-java-engineer-distributed-systems-serverless-elasticsearch-147626",
+      "source": "Arbeitnow",
+      "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
+      "company": "Elastic",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.ch/jobs/companies/elastic/principal-java-engineer-distributed-systems-serverless-elasticsearch-147626",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/elastic/principal-java-engineer-distributed-systems-serverless-elasticsearch-147626",
+      "tags": [
+        "Platform - Elasticsearch"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.&lt;/p&gt;&lt;/div&gt;&lt;h3&gt;&lt;strong&gt;What Is The Role:&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;We are on the lookout for a &lt;strong&gt;Principal Software Engineer&lt;/strong&gt;&lt;span style=&quot;margin: 0px; padding: 0px;&quot;&gt;&lt;strong&gt; &lt;/strong&gt;&lt;/span&gt;to join our &lt;strong&gt;Elasticsearch - Distributed Systems team &lt;/strong&gt;and focus on how Elasticsearch provides scale, performance, and resilience, especially in the context of our Serverless offering. You will be tackling d",
+      "postedAt": 1798116921,
+      "score": 10,
+      "reasons": [
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "remoteok-1139467",
+      "source": "RemoteOK",
+      "title": "Trust & Safety Legal Operations Specialist - US Remote",
+      "company": "Hugging Face",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-trust-safety-legal-operations-specialist-us-remote-hugging-face-1139467",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-trust-safety-legal-operations-specialist-us-remote-hugging-face-1139467",
+      "tags": [
+        "programming"
+      ],
+      "description": "   At Hugging Face, we're on a journey to democratize good AI. We are building the fastest growing platform for AI builders with over 20 million users who collectively shared over 3 million models, 1 million datasets &amp; 1.5 million apps. Our open-source libraries have more than 750,000 stars on GitHub.  About the Role  Hugging Face is the open platform where the ML community hosts and collaborates on models, datasets, and Spaces. Because we sit at the center of open-source AI, we regularly receive DMCA takedowns, trademark and licensing disputes, subpoenas, civil legal demands, and regulatory notices.  Weâre looking for a  hands-on Trust &amp; Safety Legal Operations Specialist to own this queue end-to-end . This is not a rubber-stamp intake seat, and it is not a traditional risk-averse corporate legal role. We want someone who cares deeply about open source and free expression, can spot weak or overbroad claims, and pushes back firmly within legal boundaries.  Youâll take over a queue that several people share today. Some of the process exists, some of it lives in Slack threads, and some of it youâll have to figure out as you go.   What youâll do:     Own DMCA and conte",
+      "postedAt": "2026-12-23T16:00:32+00:00",
+      "score": 9,
+      "reasons": [
+        "skill: git",
         "location: Remote",
         "posted this week"
       ]
     },
     {
-      "id": "arbeitnow-senior-application-software-engineer-data-analyitcs-parsdorf-bavaria-211326",
-      "source": "Arbeitnow",
-      "title": "Senior Application Software Engineer, Data & Analyitcs (f/m/d)",
-      "company": "isaraerospace",
-      "location": "Parsdorf, Bavaria",
-      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-application-software-engineer-data-analyitcs-parsdorf-bavaria-211326",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-application-software-engineer-data-analyitcs-parsdorf-bavaria-211326",
+      "id": "remoteok-1139466",
+      "source": "RemoteOK",
+      "title": "IT & Security Lead",
+      "company": "OpsMill",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-it-security-lead-opsmill-1139466",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-it-security-lead-opsmill-1139466",
       "tags": [
-        "Ground Systems"
+        "infosec",
+        "design",
+        "saas",
+        "education",
+        "technical",
+        "customer support",
+        "dev",
+        "exec",
+        "finance",
+        "cloud",
+        "admin",
+        "ops",
+        "engineer",
+        "part time",
+        "digital nomad"
       ],
-      "description": "&lt;p&gt;&lt;strong&gt;Mission Brief&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Our Data Platform consolidates structured and unstructured test, flight, and process data from across the company, so that engineering, analysis, and launch teams can make data-driven decisions from one place.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335551550&amp;quot;:6,&amp;quot;335551620&amp;quot;:6,&amp;quot;335559740&amp;quot;:360}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;As Senior Application Software Engineer on the Data Platform you own the application and frontend architecture and build the web applications that make that data usable: live monitoring of real-time data, exploration of time-series and frequency-domain measurements, and dashboards that hold up at high data rates. You set the direction of our design system, define how high-frequency data is rendered, and own the performance and maintainability of the platform.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335551550&amp;quot;:6,&amp;quot;335551620&amp;qu",
-      "postedAt": 1798084538,
-      "score": 12,
+      "description": " About OpsMill  OpsMill builds the foundation for infrastructure automation. With Infrahub at the core, network and infrastructure teams build the automation platform their business needs, and spend their engineering time on what is specific to their business instead of on the parts every team has to build.  Our products include Infrahub, the data foundation for automation and AI workflows, and Infrahub Sync, with more products in development. We are a commercial open-source company founded by infrastructure automation practitioners. We are also the steward of the Nornir open-source project, and our community of users and contributors is growing.    About the role  We are looking for a part-time IT &amp; Security Lead to build and own a secure, scalable and highly automated IT environment for OpsMill. You are our IT manager first, with a focus on security. You have a lot of autonomy to shape this function: you design our internal IT, and you build our security policies, processes and controls with our teams and own them over time.  As we grow, internal IT needs a technical owner. Our customers and investors expect enterprise-grade security. Customers send us security questionnaires",
+      "postedAt": "2026-12-23T16:00:22+00:00",
+      "score": 9,
       "reasons": [
-        "title: frontend",
-        "title: software engineer"
-      ]
-    },
-    {
-      "id": "arbeitnow-staff-engineer-platform-paris-3343",
-      "source": "Arbeitnow",
-      "title": "Staff Engineer Platform",
-      "company": "Malt",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/malt/staff-engineer-platform-paris-3343",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/malt/staff-engineer-platform-paris-3343",
-      "tags": [
-        "Software Engineers"
-      ],
-      "description": "  🪐&nbsp;Discover our galaxy  \n &nbsp; \n  Join the Future of Work ! Malt is Europe's leading freelance marketplace, connecting over 1,000,000 talented freelancers with 100,000+ companies. Founded in 2013, we're transforming how work gets done through our tech-powered, human-centered platform. What makes us different:  \n &nbsp; \n  - A diverse team of 600 Malters across 6 European countries  \n  - A culture that champions equality (50% of our Comex are women) and inclusive growth  \n  - Backed by top investors including ISAI, Serena Capital,   Eurazeo Growth,   Goldman Sachs, and BPI  \n  - A mission to give everyone the freedom to work differently  \n &nbsp; \n  Ready to help shape the future of work? Your next chapter starts here! 🪐  \n &nbsp; \n  At Malt we believe that Ambition is the Way, so all lists of missions and responsibilities are non-exhaustive.    Key responsibilities    \n\n \n  Set the Long-Term Platform Tech Strategy:  Define the 2–3 year technical vision and roadmap for Malt's engineering platform — backend, frontend — alongside platform leads, ensuring architectural consistency, security, and high reliability across all engineering squads. Agentic capabilities are a centra",
-      "postedAt": 1798093638,
-      "score": 12,
-      "reasons": [
-        "title: frontend",
-        "title: software engineer"
+        "skill: git",
+        "location: Remote",
+        "posted this week"
       ]
     },
     {
@@ -379,11 +475,10 @@
       ],
       "description": "  About Lyzr   Lyzr is a Series Aâbacked enterprise AI company building a full-stack agent infrastructure platform that helps organizations design, deploy, and govern AI agents. Our platform enables enterprises to move beyond isolated AI use cases and into reliable, production-grade agentic workflows with strong controls around security, accuracy, and compliance.  Recognized by Accenture and Harvard Business Schoolâled innovation ecosystems, Lyzr works with global enterprises to reimagine complex workflows using agentic AI. We focus on making AI agents dependable at scale - so teams can replace fragmented tool stacks with a unified, governed intelligence layer.     About the role   The Finance team gives Lyzr's leaders a clear view of how the business is performing and where to invest next.  As a Business Finance Manager, you own our business P&amp;Ls, budgeting and forecasting, and unit economics, including inference and compute costs. You work directly with department heads and turn numbers into clear recommendations they can act on.  This is a full-time role based in Bangalore.     What you'll do     Own the business P&amp;Ls together with department heads    Lead budgeting,",
       "postedAt": "2026-12-22T08:00:40+00:00",
-      "score": 11,
+      "score": 9,
       "reasons": [
         "title: full stack",
-        "skill: git",
-        "posted this week"
+        "skill: git"
       ]
     },
     {
@@ -399,117 +494,67 @@
       ],
       "description": "  GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. \n The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our valuesÂ and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems.  Co-create the future with us  as we build technology that transforms how the world develops software. \n * Fortune 500Â® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies",
       "postedAt": "2026-12-22T01:20:07+00:00",
-      "score": 11,
+      "score": 9,
       "reasons": [
         "title: software engineer",
-        "skill: git",
-        "posted this week"
+        "skill: git"
       ]
     },
     {
-      "id": "remoteok-1139350",
-      "source": "RemoteOK",
-      "title": "Full Stack Engineer II - Infrastructure Team (Remote)",
-      "company": "CrowdStrike",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350",
-      "tags": [
-        "programming"
-      ],
-      "description": " As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. Weâre always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community ",
-      "postedAt": "2026-12-21T02:20:09+00:00",
-      "score": 10,
-      "reasons": [
-        "title: full stack",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "remoteok-1139343",
-      "source": "RemoteOK",
-      "title": "Senior Manager, Software Engineering",
-      "company": "Freenome",
-      "location": "Worldwide",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343",
-      "tags": [
-        "programming"
-      ],
-      "description": "  About this opportunity:     \n  As a Senior Manager, Software Engineering you will join our team to build and manage a team developing Freenomeâs engineering software platform that is part of our diagnostic products. You will partner cross-functionally with our product, regulatory, quality and science teams to lead the development of our platform and contribute to the success of Engineering and Freenome as a whole. This high-impact role will have ownership for key engineering elements for our diagnostic tests changing the landscape on early cancer detection.  \n  The role reports to the Vice President, Engineering. This role will be a remote role.  \n  What youâll do:  \n \n  Lead a team of software engineers through clear priorities and hands-on management to enable focused execution in alignment with company objectives.  \n  Develop the team, building technical capabilities and coaching for high-performance proficiency.  \n  Member of the software engineering leadership team, partnering to establish establish unified principles for software development at Freenome.  \n  Evaluate the team's performance, utilizing Freenome talent programs and engineering leveling matrices.   \n  Eleva",
-      "postedAt": "2026-12-21T00:00:10+00:00",
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-staff-software-engineer-firefox-enterprise-13575",
+      "id": "arbeitnow-fullstack-engineer-with-frontend-focus-leipzig-485390",
       "source": "Arbeitnow",
-      "title": "Staff Software Engineer, Firefox Enterprise",
-      "company": "mozilla",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/mozilla/staff-software-engineer-firefox-enterprise-13575",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/mozilla/staff-software-engineer-firefox-enterprise-13575",
+      "title": "Fullstack Engineer with Frontend Focus (f/m/d)",
+      "company": "Spread Group",
+      "location": "Leipzig, Sachsen, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/spread-group/fullstack-engineer-with-frontend-focus-leipzig-485390",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/spread-group/fullstack-engineer-with-frontend-focus-leipzig-485390",
       "tags": [
-        "New Products"
+        "Tech"
       ],
-      "description": "&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt;\n&lt;div&gt;\n&lt;p&gt;&lt;strong&gt;Why Mozilla?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology and helping to reclaim an internet built for people, not companies. Our work focuses on diverse areas including AI, social media, security and more. And we’re doing this while never losing our focus on our core mission – to make the internet better for people.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;The Mozilla Corporation is wholly owned by the non-profit 501(c) Mozilla Foundation. This means we aren’t beholden to any shareholders — only to our mission. Along with thousands of volunteer contributors and collaborators all over the world, Mozillians design, build and distribute &lt;/span&gt;&lt;st",
-      "postedAt": 1798084525,
-      "score": 10,
+      "description": "   Who We Are     Spread Group is a renowned global provider of customized apparel and lifestyle products, distinguished by our commitment to made-to-order technology. Our core business model revolves around producing precisely what our customers desire, precisely when they desire it. As pioneers in this space, we combine sustainability with on-demand personalization, enabling individuals and businesses to express their unique identities through bespoke creations. Join us to be part of a global leader in the exciting world of personalized apparel and lifestyle products!    As we continue to expand our business, we are seeking a curious and passionate individual to join our team as    Fullstack Engineer (f/m/d)    and drive our business forward.&nbsp;       What Will Your Role Be     As a Fullstack Engineer (f/m/d) with a frontend focus, you will build and evolve the digital products our partners and merchants use every day. You will work across the entire merchant journey. This starts in the Partner Area, where designers manage their designs and shops. It continues with the sign-up and publishing experience that turns an idea into a live SpreadShop. It ends in the Merchant Area, wh",
+      "postedAt": 1798147898,
+      "score": 9,
       "reasons": [
-        "title: software engineer",
-        "location: Remote"
+        "title: frontend",
+        "skill: git"
       ]
     },
     {
-      "id": "remoteok-1139387",
-      "source": "RemoteOK",
-      "title": "Senior UX Researcher",
-      "company": "Blink UX",
-      "location": "All Locations",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-ux-researcher-blink-ux-1139387",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-ux-researcher-blink-ux-1139387",
+      "id": "arbeitnow-senior-technical-recruiter-stuttgart-326579",
+      "source": "Arbeitnow",
+      "title": "Senior Technical Recruiter",
+      "company": "Sereact GmbH",
+      "location": "Stuttgart Schockenriedstr. 17",
+      "url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/senior-technical-recruiter-stuttgart-326579",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/senior-technical-recruiter-stuttgart-326579",
       "tags": [
-        "design",
-        "amazon",
-        "embedded",
-        "consulting",
-        "customer support",
-        "microsoft",
-        "exec",
-        "senior",
-        "recruiter",
-        "digital nomad"
+        "Business Operations"
       ],
-      "description": " \n  Blink is the user experience firm for the worldâs leading companies. We use evidence-driven design to create products that people use, love and remember. With studios in Boston, New York, San Diego, San Francisco, and Seattle, Blink brings two decades of experience to research, design, and strategy for clients such as Amazon, Meta, Microsoft, NASA, Starbucks, and USAA. \n &nbsp; \n This opportunity is a part of Blink's Embedded practice which supports long-term opportunities with some of Blinkâs largest client partners. \n &nbsp; \n Duration: 3 months, potential to extend \n Location: Remote within the United States \n \n  We are looking for a Qualitative Researcher with strong foundational research and storytelling   skills to support our client's innovation team. The team solves complex business problems through a customer lens, turning insights into better user experiences for their products and services. \n This role is ideal for a researcher who excels at uncovering human insights through qualitative methods, can synthesize complexity into clear stories, and is comfortable operating in fast-moving, client-facing consulting environments. \n  \n  \\n      What you'll be doing  \n \n ",
-      "postedAt": "2026-12-22T00:00:25+00:00",
+      "description": "  Senior Technical Recruiter  Location: Germany Employment Type: Full time Location Type: Hybrid Department: Talent   Who We Are:  We build the intelligence that lets robots sense, reason, and act in the real world, moving beyond the lab and into everyday industrial settings like warehouses and factories. Our technology closes the automation gaps that traditional systems can't solve. We are on a mission to redefine how physical work gets done, and we're looking for curious, bold thinkers to help shape the future of robotics with us.   Overview:  We're scaling fast across research, engineering, and deployment as Cortex, our vision-language-action model, moves into more live robotic cells across the EU and US. We're looking for a Senior Recruiter to own full-cycle recruiting for a portfolio of roles, working closely with hiring managers to build pipelines, run a rigorous process, and close strong candidates in a market where the best people have options. You'll operate with real autonomy over your reqs and be expected to build process, not just execute one handed to you.   Your Responsibilities:   Full-Cycle Recruiting &amp; Ownership    Own full-cycle recruiting for a portfolio of r",
+      "postedAt": 1798116021,
       "score": 9,
       "reasons": [
-        "skill: git",
-        "location: Remote",
-        "posted this week"
+        "title: react",
+        "skill: react"
       ]
     },
     {
-      "id": "remoteok-1139383",
-      "source": "RemoteOK",
-      "title": "Senior Product Manager, Clinical Quality",
-      "company": "Reveleer",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-clinical-quality-reveleer-1139383",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-clinical-quality-reveleer-1139383",
+      "id": "arbeitnow-machine-learning-data-scientist-munich-409553",
+      "source": "Arbeitnow",
+      "title": "Machine Learning Data Scientist",
+      "company": "Differential.bio",
+      "location": "Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/differentialbio/machine-learning-data-scientist-munich-409553",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/differentialbio/machine-learning-data-scientist-munich-409553",
       "tags": [
-        "product"
+        "Research & Development"
       ],
-      "description": "   Senior Product Manager, Clinical Quality     US Remote     About Reveleer     Reveleer delivers a unified platform spanning risk adjustment, quality improvement, clinical intelligence, and member management for health plans and provider organizations navigating the complexity of value-based care. Trusted by 80+ customer organizations nationwide, the platform integrates data, analytics, and intelligent workflow automation into one governed system designed to support traceable documentation across diagnoses, quality measures, and submissions. With regulatory expertise and transparent, human-in-the-loop AI at its core, Reveleer supports organizations working to advance care quality, strengthen documentation integrity, and sustain the operational readiness needed to navigate audits with confidence.     About the role     Reveleer helps health plans run quality programs with AI-enabled technology and clinical expertise. Today, much of that work centers on retrieving medical records and abstracting HEDISÂ® measures. NCQA is moving measurement toward digital, FHIR-based data and retiring hybrid measures on a published, measure-by-measure timeline. The work health plans rely on is chang",
-      "postedAt": "2026-12-21T23:00:07+00:00",
+      "description": "  Role summary:   At Differential Bio, our mission is to unlock the potential of the bioeconomy by fixing how biological R&amp;D and scale-up are done.  We’re looking for a  Machine Learning Data Scientist  to join our growing cutting-edge modelling team. You will develop novel machine learning algorithms and mechanistic models of bioprocess systems and push them from research proof-of-concept into production-ready commercial use.  This role is focused on  research , including creating  hybrid models that combine mechanistic and machine learning approaches to predict how microbial fermentations behave , and that keep working when we move to a new organism, a new sensor, or a larger reactor. You’ll play an instrumental role  on two existing grants  and work with leading academic groups and industrial partners on pilot- and production-scale data. In addition, you’ll develop new research projects and drive them to completion and application on customer projects.  We’re interested in researchers who want their work to end up in real bioreactors and are excited about working at an early-stage startup. You should be comfortable owning hard, open-ended problems where nobody has the answer",
+      "postedAt": 1798116015,
       "score": 9,
       "reasons": [
-        "skill: git",
-        "location: Remote",
-        "posted this week"
+        "title: react",
+        "skill: react"
       ]
     },
     {
@@ -532,22 +577,41 @@
       ]
     },
     {
-      "id": "arbeitnow-senior-partner-sales-account-executive-paris-42008",
+      "id": "arbeitnow-data-analyst-london-177023",
       "source": "Arbeitnow",
-      "title": "Senior Partner Sales Account Executive",
-      "company": "boxinc",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/boxinc/senior-partner-sales-account-executive-paris-42008",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/boxinc/senior-partner-sales-account-executive-paris-42008",
+      "title": "Data Analyst",
+      "company": "Sensor Tower",
+      "location": "London, UK",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/sensor-tower/data-analyst-london-177023",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/sensor-tower/data-analyst-london-177023",
       "tags": [
-        "Sales Other"
+        "Data Science"
       ],
-      "description": "&lt;div class=&quot;ace-line&quot;&gt;\n&lt;div class=&quot;ace-line&quot; data-node-type=&quot;line&quot;&gt;\n&lt;div class=&quot;page&quot; data-page-number=&quot;1&quot; data-loaded=&quot;true&quot;&gt;\n&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;&lt;strong&gt;WHAT IS BOX?&lt;/strong&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Box (NYSE:BOX) is the leader in Intelligent Content Management. Our platform enables organizations to fuel collaboration, manage the entire content lifecycle, secure critical content, and transform business workflows with enterprise AI. We help companies thrive in the new AI-first era of business. Founded in 2005, Box simplifies work for leading global organizations, including JLL, Morgan Stanley, and Nationwide. Box is headquartered in Redwood City, CA, with offices across the United States, Europe, and Asia.&lt;/p&gt;\n&lt;p&gt;By joining Box, you will have the unique opportunity to continue driving our platform forward. Content powers how we work. It’s the billions of files and information flowing across teams, departments, and key business processes every single day: contracts, invoices, employee records, financials, product specs, marketing assets, and more. Our mis",
-      "postedAt": 1798084523,
+      "description": " Sensor Tower’s digital intelligence platform provides unparalleled insight into market trends, advertising, competitor’s strategies, and consumer/user audience across mobile, web, and gaming. Sensor Tower’s insights are trusted by more than 2,500 enterprises worldwide across tech, retail/commerce, entertainment/media, gaming, consumer packaged goods and finance.     About this role:   We are seeking an outstanding Data Analyst interested in working in the hot space of mobile and digital analytics to join the Data Science organization at Sensor Tower. Sensor Tower is the gold standard for the mobile app market and first party data, leveraging a variety of data sources, machine learning algorithms, artificial intelligence, data science methodologies, and software engineering  to create market estimates, market insights, and other KPI’s for mobile apps, websites and beyond. We need self-driven and motivated performers who can take full ownership of the tasks they work on to join our stellar team.    As a Data Analyst at Sensor Tower, you will help analyze, monitor, and deliver comprehensive and high-quality app and web market data to professionals. You will be empowered to work indep",
+      "postedAt": 1798170017,
       "score": 9,
       "reasons": [
-        "title: node",
-        "skill: node"
+        "title: software engineer",
+        "skill: git"
+      ]
+    },
+    {
+      "id": "arbeitnow-operations-manager-medical-teleconsultation-paris-185217",
+      "source": "Arbeitnow",
+      "title": "Operations Manager – Medical & Teleconsultation",
+      "company": "Lucis",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/lucis/operations-manager-medical-teleconsultation-paris-185217",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/lucis/operations-manager-medical-teleconsultation-paris-185217",
+      "tags": [
+        "Operations"
+      ],
+      "description": "  Making preventive health the default for every human in Europe   The mission  At  Lucis , we believe healthcare should be preventive, not reactive. We’re building the OS for human longevity to help people add more healthy years to their lives. You can read more about who we are and how we work  here .  The role  After their blood test, every Lucis member receives a personalised protocol: a plan covering diet, movement, sleep and supplements, reviewed by a doctor before it reaches them. We promise members their results and plan within days. With 20,000+ people tested and volume growing fast, keeping that promise without compromising quality is one of our most critical operational challenges.  We’re hiring an Operations Manager to own protocol review end to end, run and scale teleconsultation, lead the team of doctors behind both, and take on other ops projects between build and run.  What you will own  Protocol review  Protocol review sits where doctors, product and ops meet: speed and quality depend as much on our tools and workflows as on doctor capacity. You own the whole system.     Hit the SLA:  Make sure every protocol is delivered on time, with live tracking of backlog and ",
+      "postedAt": 1798148412,
+      "score": 9,
+      "reasons": [
+        "title: react",
+        "skill: react"
       ]
     },
     {
@@ -563,6 +627,25 @@
       ],
       "description": " Quantum Digital begeistert Unternehmen mit integrierten Kommunikationslösungen und unterstützt diese langfristig bei deren Auftritt am Markt. Wir verbinden Technologie- mit Designverständnis und entwickeln smarte Lösungen für E-Commerce und crossmediales Marketing.  Für einen der grössten B2B-Shops der Schweiz entwickeln wir seit Jahren die komplette Plattform: Shop, PIM, Schnittstellen zu SAP, Produktsuche und Apps. Heute arbeiten wir dabei mit KI-Agenten: Der Agent plant, analysiert und schreibt Code, die Entwickler geben die Richtung vor, prüfen und entscheiden. Dafür suchen wir Verstärkung.  Deine Aufgaben   Du entwickelst die Shop-Plattform weiter: Features, Bugfixes, Performance und Betrieb, vom Jira-Ticket bis zum Go-Live.Du kannst Anforderungen hinterfragen, Zusammenhänge erkennen, sinnvolle Lösungen vorschlagen und diese auch produktiv zum Laufen bringen.  Du pflegst unser gemeinsames Kontext-Repo mit: Systembeschreibungen, Entscheide, Tickets und Coding Guidelines. Davon profitieren Menschen und Agenten gleichermassen.  Du bringst gewachsenen Code und neue Technologien zusammen. ColdFusion und SQL-Prozeduren mit über zehn Jahren Geschichte stehen neben Vue 3, Python-Dien",
       "postedAt": 1798106441,
+      "score": 9,
+      "reasons": [
+        "title: software engineer",
+        "skill: git"
+      ]
+    },
+    {
+      "id": "arbeitnow-software-engineer-net-woerden-54303",
+      "source": "Arbeitnow",
+      "title": "Software Engineer (.NET)",
+      "company": "CCS Connects",
+      "location": "Woerden, Utrecht, Nederland",
+      "url": "https://www.arbeitnow.nl/jobs/companies/ccs-connects/software-engineer-net-woerden-54303",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/ccs-connects/software-engineer-net-woerden-54303",
+      "tags": [
+        "Development"
+      ],
+      "description": "  Your Mission    As a Software Engineer at CCS, you'll play a key role in our modernization journey—bridging legacy systems with future-ready solutions. You’ll help deliver innovative, high-quality software that transforms how our clients operate. Modernization is not just about adopting new technologies—it’s about continuously improving how we build, learn, and grow. You love experimenting, learning by doing, and inspiring others to raise the bar.     What You’ll Do     You’ll join a team focused on modernizing our insurance back-office systems—critical components in our clients' ecosystems. Your main focus will be on  SureCore , our next-gen solution that works in tandem with  Level , our trusted legacy platform. This hybrid approach lets us evolve system functionality domain by domain. You enjoy working at the intersection of old and new tech, and you thrive on technical challenges that require creativity and collaboration.        Your Skills &amp; Experience    &nbsp;    Must-have:   &nbsp;    Strong experience with .NET    Hands-on knowledge of Domain-Driven Design (DDD)    Comfortable with Docker and container orchestration    Proficient in GitHub for version control and col",
+      "postedAt": 1798180293,
       "score": 9,
       "reasons": [
         "title: software engineer",
@@ -608,22 +691,22 @@
       ]
     },
     {
-      "id": "remoteok-1139391",
-      "source": "RemoteOK",
-      "title": "Staff Software Engineer - Procurement Integrations",
-      "company": "agiloft",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391",
+      "id": "arbeitnow-head-of-tax-united-kingdom-228560",
+      "source": "Arbeitnow",
+      "title": "Head of Tax",
+      "company": "Midnite",
+      "location": "United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/midnite/head-of-tax-united-kingdom-228560",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/midnite/head-of-tax-united-kingdom-228560",
       "tags": [
-        "product"
+        "Operations"
       ],
-      "description": " As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement Platform (DAP). With contract data as the foundation, customers quickly and collaboratively reach agreement and leverage contract visibility to thrive with competitive advantage. Employing powerful, pragmatic artificial intelligence as a legal force multiplier, and robust integration capabilities as a data liberator, organizations around the world trust Agiloftâs certified implementers to deliver connected, intelligent, and autonomous solutions across the entire contract lifecycle.     Top analysts like Gartner, Forrester, and IDC agree, all showing Agiloft as a leader in the CLM space. Our no code platform is easily managed and administered by business users, which is why Agiloft is the contract you keep: nearly a full 100% of new customers are satisfied with their initial implementations, and some 97% of customers renew every year. Ours is a growing, vibrant, successful company that is at the forefront of a market that is becomi",
-      "postedAt": "2026-12-22T01:00:07+00:00",
+      "description": "  🚀 Why Midnite?   Midnite is a next-generation sports betting and gaming platform built for a new wave of players.  We combine sharp product thinking, bold brand, and fast execution to create experiences that feel modern, intuitive, and built for how people actually play today.  Over 400,000 players have already made the move, and we’re only just getting started.  We’re a high-performance team operating at pace. High ownership. Constant iteration. No hiding behind processes. We move quickly, test relentlessly, and turn ambitious ideas into real impact. If you’re driven, creative, and thrive in fast-moving environments where you can shape meaningful outcomes - keep reading.  Built Different.   👀 The Role    Title:  Head of Tax   Team:  Tax   Location:  UK, Remote  Tax at Midnite isn't a back-office function. We operate in one of the most heavily taxed and regulated industries, and we're expanding into new markets fast. As Head of Tax, you'll own Midnite's tax strategy and set-up across the UK&amp;I, Gibraltar, Malta, South Africa and Canada, plus whatever comes next. You'll report directly to our founders.  You'll make the big structural calls on new markets, joint ventures, IP a",
+      "postedAt": 1798180813,
       "score": 8,
       "reasons": [
-        "title: software engineer",
-        "posted this week"
+        "location: Remote",
+        "location: Africa"
       ]
     }
   ]

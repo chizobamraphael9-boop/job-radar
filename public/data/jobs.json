@@ -1,9 +1,56 @@
 {
-  "scannedAt": "2026-12-26T11:27:33.432Z",
+  "scannedAt": "2026-12-27T11:36:58.301Z",
   "profileHeadline": "Software developer open to remote and Kenya-based roles",
   "sourceErrors": [],
-  "count": 20,
+  "count": 28,
   "jobs": [
+    {
+      "id": "remoteok-1139530",
+      "source": "RemoteOK",
+      "title": "Full Stack Software Engineer",
+      "company": "SkyCell AG",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+      "tags": [
+        "full stack",
+        "dev",
+        "design",
+        "react",
+        "front end",
+        "infosec",
+        "docker",
+        "technical",
+        "customer support",
+        "testing",
+        "marketing",
+        "quality assurance",
+        "finance",
+        "java",
+        "postgres",
+        "typescript",
+        "api",
+        "ops",
+        "sys admin",
+        "medical",
+        "engineer",
+        "backend",
+        "digital nomad"
+      ],
+      "description": " Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely around the world, to ULD tracking for airlines. You'll own features from refinement to production, across backend and frontend, in a regulated environment where quality and reliability matter.    ð  Location:  We are open to candidates based anywhere within Poland, Spain and Romania, with  remote full working available within these countries .     Founded in Switzerland in 2012, SkyCell is transforming global pharmaceutical supply chains through a combination of advanced temperature-controlled containers, IoT connectivity, and digital solutions.  Our integrated product ecosystem helps leading pharmaceutical companies reduce risk, improve operational efficiency, and ensure the safe delivery of life-saving medicines worldwide.  Today, SkyCell operates at the intersection of hardware, software, data, and logistics - combining Swiss engineering excellence with a growing digital platform to shape the future of c",
+      "postedAt": "2026-12-26T00:00:04+00:00",
+      "score": 36,
+      "reasons": [
+        "title: frontend",
+        "title: react",
+        "title: software engineer",
+        "title: full stack",
+        "skill: react",
+        "skill: git",
+        "location: Remote",
+        "posted this week"
+      ]
+    },
     {
       "id": "remotive-2069746",
       "source": "Remotive",
@@ -218,6 +265,67 @@
       ]
     },
     {
+      "id": "arbeitnow-senior-frontend-engineer-react-berlin-145815",
+      "source": "Arbeitnow",
+      "title": "Senior Frontend Engineer - React",
+      "company": "Researchgate",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/researchgate/senior-frontend-engineer-react-berlin-145815",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/researchgate/senior-frontend-engineer-react-berlin-145815",
+      "tags": [
+        "Engineering"
+      ],
+      "description": " \n ResearchGate is the professional network for scientists and researchers. From climate change and emerging diseases to food security and the responsible development of AI, the challenges facing our world are complex. Still, we’re optimistic about the power of millions of scientists working together to tackle them. We provide scientists with the help and support they need by connecting them to the world’s most active scientific community. \n We've built a platform that gives the world's scientists the tools and services they need to connect, collaborate, and advance their research. Over 25 million members from 193 countries use ResearchGate to share, discover, and discuss research. \n   Objective of the role   \n We're looking for an enthusiastic frontend engineer with the skills and ability to turn great ideas into reality. You should have an in-depth understanding of current web technologies and front-end development, and be passionate about creating a great user experience. Your input will help us grow and maintain our React front-end. \n Join a team that encourages you to explore, learn, and go beyond, while seeing your work lead to actionable results. Put your creative problem-so",
+      "postedAt": 1798342052,
+      "score": 15,
+      "reasons": [
+        "title: frontend",
+        "title: react",
+        "skill: react"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-net-developer-luzern-308479",
+      "source": "Arbeitnow",
+      "title": "Senior .NET Developer",
+      "company": "SwissPeak Partners GmbH",
+      "location": "Luzern, Luzern, Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-net-developer-luzern-308479",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-net-developer-luzern-308479",
+      "tags": [
+        "Software Engineering"
+      ],
+      "description": " Wir suchen einen erfahrenen Senior .NET Developer für ein etabliertes Schweizer IT-Dienstleistungsunternehmen im Raum Bern. Du arbeitest in einem motivierten SCRUM-Team an anspruchsvollen Kundenprojekten und übernimmst Verantwortung für Architektur, Codequalität und technische Entscheidungen.     Aufgaben       Entwicklung und Weiterentwicklung von Backend-Services und APIs auf Basis von .NET Core    Mitarbeit an Frontend-Komponenten mit Blazor oder Razor    Design und Umsetzung von Microservices- und Integrationsarchitekturen    Sicherstellung von Codequalität durch automatisierte Tests und Code Reviews    Aktive Mitgestaltung von Architekturentscheidungen im Team               Anforderungen       Mehr als 5 Jahre Erfahrung in der Softwareentwicklung mit .NET    Fundierte Kenntnisse in .NET Core, Entity Framework, Blazor und REST APIs    Erfahrung mit Microsoft Azure und Azure DevOps    Kenntnisse in Microservices und Integrationsarchitekturen    Kenntnisse in Kubernetes, Kafka, xUnit oder API Kana von Vorteil    Erfahrung mit agilen Methoden (Scrum, Kanban oder SAFe)    Sehr gute Deutschkenntnisse       Was dich erwartet       Festanstellung bei einem stabilen, finanzstarken Unt",
+      "postedAt": 1798363890,
+      "score": 15,
+      "reasons": [
+        "title: frontend",
+        "title: software engineer",
+        "skill: rest api"
+      ]
+    },
+    {
+      "id": "arbeitnow-remote-senior-cloud-software-engineer-bonn-115614",
+      "source": "Arbeitnow",
+      "title": "Senior Cloud Software Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice · Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-115614",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-115614",
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "description": " Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden einen Senior Cloud Software Engineer (m/w/d).      Projektstandort: Bonn/Nürnberg    Zeitraum:    8.Februar 2027 bis 30.Juni 2027    Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort    Wichtig: Remote-Arbeit nur in Deutschland möglich    Wichtig: Projektsprache in deutsch    Wichtig: Bereitschaft zur  SÜ2 nach § 9 SÜG Geheim/Sabotageschutz        DEINE MISSION   Bei unserem Kunden werden Anwendungen und Applikationen im Cloud Umfeld bearbeitet. Dazu gehört das Testing, Dokumentation und Erstellen von Schulungsmaterial.    Die Aufgaben im Detail:    Applikationen auf die ODC Cloud überführen und bereitstellen bzw. ausrollen    Erstellung von Test-Cases zum Überprüfen des automatischen Deployments und Validierung bestimmter Software-Features    Integration von Testcases in CI/CD-Pipelines in deklarativen Deployments mit Git und Helm Charts    Erprobung und Verbesserung von Open und Closed Sourc",
+      "postedAt": 1798332704,
+      "score": 13,
+      "reasons": [
+        "title: software engineer",
+        "skill: git",
+        "location: Remote"
+      ]
+    },
+    {
       "id": "arbeitnow-project-manager-data-science-integrations-munich-459438",
       "source": "Arbeitnow",
       "title": "Project Manager - Data Science Integrations",
@@ -238,23 +346,42 @@
       ]
     },
     {
-      "id": "remoteok-1139483",
-      "source": "RemoteOK",
-      "title": "Senior Employee Relations Partner",
-      "company": "Guidewire",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-employee-relations-partner-guidewire-1139483",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-employee-relations-partner-guidewire-1139483",
+      "id": "arbeitnow-senior-sales-engineer-france-372443",
+      "source": "Arbeitnow",
+      "title": "Senior Sales Engineer, France",
+      "company": "Horizon3Ai",
+      "location": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/horizon3ai/senior-sales-engineer-france-372443",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/horizon3ai/senior-sales-engineer-france-372443",
       "tags": [
-        "other"
+        "Sales"
       ],
-      "description": "  Summary    The Global People Relations team at Guidewire is seeking a senior Employee Relations practitioner to support our business and colleagues across AMER with critical employee lifecycle interventions.  The key aim of Guidewire's Global Employee Relations team is to promote a safe, fair and trusted environment - where colleagues can thrive in order to do their best work.  As a Senior ER Partner, you will play a central role in ensuring that Guidewireâs Employee Relations processes are delivered with fairness, consistency, and care. Youâll balance both proactive and reactive work - guiding managers through complex people-focused situations while ensuring that key processes are handled with integrity and compliance. This role demands precision, sound judgment, and empathy - helping Guidewire uphold high standards of respect, fairness, and professionalism in every employee interaction.  Responsible AI use is a key focus - leveraging where AI can enable ER processes and approaches at all times and where appropriate. Employee Relations Core Purpose  Promote a safe, fair, and trusted environment across our expanding markets; foster positive employee relations while managing r",
-      "postedAt": "2026-12-23T21:00:21+00:00",
-      "score": 11,
+      "description": "  Get to Know Us   Horizon3 is a fast-growing, remote cybersecurity company dedicated to the mission of enabling organizations to proactively find and fix and verify exploitable attack vectors before criminals exploit them. Our flagship product, the NodeZeroTM platform, delivers production-safe autonomous pentests and other key assessment operations that scale across the largest internal, external, cloud, and hybrid cloud environments. NodeZero has been adopted by organizations of all sizes, from small educational institutions to government agencies and Global 100 enterprises. It is used by ITOps/SecOps teams, consulting pentesters, and MSSPs and MSPs.   We are a fusion of former U.S. Special Operations cyber operators, startup engineers, and formerly frustrated cybersecurity practitioners. We're committed to helping solve our common security problems: ineffective security tools, false positives resulting in alert fatigue, blind spots, \"checkbox” security culture, cybersecurity skills shortage, and the long lead time and expense of hiring outside consultants. Collectively, we are a team of learn it alls, committed to a culture of respect, collaboration, ownership, and results.     ",
+      "postedAt": 1798288812,
+      "score": 13,
       "reasons": [
-        "title: react",
-        "skill: react",
-        "posted this week"
+        "title: node",
+        "skill: node",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-full-stack-software-engineer-paris-289487",
+      "source": "Arbeitnow",
+      "title": "Full Stack Software Engineer",
+      "company": "Infinit",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/infinit/full-stack-software-engineer-paris-289487",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/infinit/full-stack-software-engineer-paris-289487",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "  Job Title:  &nbsp;Full Stack Software Engineer  \n  Type:   Full-time   \n  Location:   Paris  \n &nbsp; \n  What about us?  \n &nbsp; \n  Launched in 2023, INFINIT is a fast-growing fintech scale-up operating in multiple countries across Europe and Americas.  \n &nbsp; \n  At INFINIT we are on a mission to reshape the future of SMEs with AI at the forefront. Our all-in-one operating system has banking at its core, and empowers small business owners and their teams to seamlessly manage and optimize every aspect of their business with AI agents.  \n &nbsp; \n  By focussing on specific industries, INFINIT delivers tailored, high-value solutions, while building innovative AI products to further unlock significant growth opportunities for our customers. INFINIT operates globally, with ambitions to further expand its footprint to redefine the fintech landscape for SMEs worldwide.  \n &nbsp; \n  Join us on the INFINIT journey as we revolutionise the SME economy and drive meaningful impact through innovation 🚀&nbsp;   \n &nbsp; \n  The Role  \n &nbsp; \n  We are hiring a   Full Stack Software Engineer   to drive our product development cycle. This role is built on the philosophy that the best engineer",
+      "postedAt": 1798286849,
+      "score": 12,
+      "reasons": [
+        "title: software engineer",
+        "title: full stack"
       ]
     },
     {
@@ -296,18 +423,38 @@
       ]
     },
     {
-      "id": "arbeitnow-principal-java-engineer-distributed-systems-serverless-elasticsearch-147626",
+      "id": "arbeitnow-remote-software-engineer-operations-research-212898",
       "source": "Arbeitnow",
-      "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
-      "company": "Elastic",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.ch/jobs/companies/elastic/principal-java-engineer-distributed-systems-serverless-elasticsearch-147626",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/elastic/principal-java-engineer-distributed-systems-serverless-elasticsearch-147626",
+      "title": "Software Engineer, Operations Research",
+      "company": "Circuithub",
+      "location": "Remote · Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898",
       "tags": [
-        "Platform - Elasticsearch"
+        "Software Engineering"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.&lt;/p&gt;&lt;/div&gt;&lt;h3&gt;&lt;strong&gt;What Is The Role:&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;We are on the lookout for a &lt;strong&gt;Principal Software Engineer&lt;/strong&gt;&lt;span style=&quot;margin: 0px; padding: 0px;&quot;&gt;&lt;strong&gt; &lt;/strong&gt;&lt;/span&gt;to join our &lt;strong&gt;Elasticsearch - Distributed Systems team &lt;/strong&gt;and focus on how Elasticsearch provides scale, performance, and resilience, especially in the context of our Serverless offering. You will be tackling d",
-      "postedAt": 1798116921,
+      "description": " About CircuitHub  CircuitHub is reshaping electronics manufacturing with The Grid, a factory-scale robotics platform that makes small-batch, high-mix electronics assembly radically more efficient. Think semiconductor-fab precision applied to the chaotic world of prototyping and low-volume production: a 10x throughput improvement in one of the world's most foundational industries.  We've raised $45M from top-tier investors including Plural, Y Combinator and Google Ventures, and we're already profitable. Our customers include a major EV maker, a top AI lab and many of the worlds largest companies.  The Grid isn't a prototype. It's live, scaling fast and delivering real revenue, and we're building the team that will scale it further.  What you'll do  CircuitHub builds circuit boards on demand, every order different. Each day thousands of decisions are made: which orders run on which machines, which parts to buy and when, what to promise a customer and what to charge. You'll build the models behind those decisions.     Plan the factory.  Schedule orders, panels and machines across our factories for throughput and on-time delivery, and know days ahead when we will run out of work or ca",
+      "postedAt": 1798321212,
+      "score": 10,
+      "reasons": [
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-remote-software-test-engineer-bern-151541",
+      "source": "Arbeitnow",
+      "title": "Software Test Engineer",
+      "company": "SwissPeak Partners GmbH",
+      "location": "Remote job · Remote",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-151541",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-151541",
+      "tags": [
+        "Software Engineering",
+        "Remote"
+      ],
+      "description": " Wir rekrutieren einen Software Test Engineer (m/w/d) für ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt.  Du testest im Sprint mit und verantwortest gleichzeitig die Teststrategie, das Testkonzept und die Testplanung. Du koordinierst die UAT mit dem Fachbereich und bringst Qualitätsstandards in ein Team, das seine Testing-Reife gerade aufbaut. Der Fokus liegt überwiegend auf manuellem Testing, mit der Möglichkeit, später in die Automatisierung hineinzuwachsen.     Must-have Anforderungen     Mehrjährige Erfahrung im Software-Testing in agilen Umgebungen, sicher im Testfalldesign und in der Erstellung von Testkonzepten    Erfahrung mit Azure DevOps (Boards, Test Plans) oder Jira Xray    Erfahrung im Testing konfigurierter Business-Plattformen, idealerweise Dynamics 365 (CE/CRM) oder Power Platform    Sehr gutes Deutsch und fliessendes Englisch       Nice-to-have Anforderungen     ISTQB Zertifizierung    Kenntnisse in Power Platform oder Azure       Das erwartet dich     Flexibler Homeoffice-Anteil, du entscheidest frei, ob du von zu Hause oder im Büro arbeites",
+      "postedAt": 1798363890,
       "score": 10,
       "reasons": [
         "title: software engineer",
@@ -353,57 +500,22 @@
       ]
     },
     {
-      "id": "remoteok-1139467",
+      "id": "remoteok-1139483",
       "source": "RemoteOK",
-      "title": "Trust & Safety Legal Operations Specialist - US Remote",
-      "company": "Hugging Face",
+      "title": "Senior Employee Relations Partner",
+      "company": "Guidewire",
       "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-trust-safety-legal-operations-specialist-us-remote-hugging-face-1139467",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-trust-safety-legal-operations-specialist-us-remote-hugging-face-1139467",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-employee-relations-partner-guidewire-1139483",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-employee-relations-partner-guidewire-1139483",
       "tags": [
-        "programming"
+        "other"
       ],
-      "description": "   At Hugging Face, we're on a journey to democratize good AI. We are building the fastest growing platform for AI builders with over 20 million users who collectively shared over 3 million models, 1 million datasets &amp; 1.5 million apps. Our open-source libraries have more than 750,000 stars on GitHub.  About the Role  Hugging Face is the open platform where the ML community hosts and collaborates on models, datasets, and Spaces. Because we sit at the center of open-source AI, we regularly receive DMCA takedowns, trademark and licensing disputes, subpoenas, civil legal demands, and regulatory notices.  Weâre looking for a  hands-on Trust &amp; Safety Legal Operations Specialist to own this queue end-to-end . This is not a rubber-stamp intake seat, and it is not a traditional risk-averse corporate legal role. We want someone who cares deeply about open source and free expression, can spot weak or overbroad claims, and pushes back firmly within legal boundaries.  Youâll take over a queue that several people share today. Some of the process exists, some of it lives in Slack threads, and some of it youâll have to figure out as you go.   What youâll do:     Own DMCA and conte",
-      "postedAt": "2026-12-23T16:00:32+00:00",
+      "description": "  Summary    The Global People Relations team at Guidewire is seeking a senior Employee Relations practitioner to support our business and colleagues across AMER with critical employee lifecycle interventions.  The key aim of Guidewire's Global Employee Relations team is to promote a safe, fair and trusted environment - where colleagues can thrive in order to do their best work.  As a Senior ER Partner, you will play a central role in ensuring that Guidewireâs Employee Relations processes are delivered with fairness, consistency, and care. Youâll balance both proactive and reactive work - guiding managers through complex people-focused situations while ensuring that key processes are handled with integrity and compliance. This role demands precision, sound judgment, and empathy - helping Guidewire uphold high standards of respect, fairness, and professionalism in every employee interaction.  Responsible AI use is a key focus - leveraging where AI can enable ER processes and approaches at all times and where appropriate. Employee Relations Core Purpose  Promote a safe, fair, and trusted environment across our expanding markets; foster positive employee relations while managing r",
+      "postedAt": "2026-12-23T21:00:21+00:00",
       "score": 9,
       "reasons": [
-        "skill: git",
-        "location: Remote",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "remoteok-1139466",
-      "source": "RemoteOK",
-      "title": "IT & Security Lead",
-      "company": "OpsMill",
-      "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-it-security-lead-opsmill-1139466",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-it-security-lead-opsmill-1139466",
-      "tags": [
-        "infosec",
-        "design",
-        "saas",
-        "education",
-        "technical",
-        "customer support",
-        "dev",
-        "exec",
-        "finance",
-        "cloud",
-        "admin",
-        "ops",
-        "engineer",
-        "part time",
-        "digital nomad"
-      ],
-      "description": " About OpsMill  OpsMill builds the foundation for infrastructure automation. With Infrahub at the core, network and infrastructure teams build the automation platform their business needs, and spend their engineering time on what is specific to their business instead of on the parts every team has to build.  Our products include Infrahub, the data foundation for automation and AI workflows, and Infrahub Sync, with more products in development. We are a commercial open-source company founded by infrastructure automation practitioners. We are also the steward of the Nornir open-source project, and our community of users and contributors is growing.    About the role  We are looking for a part-time IT &amp; Security Lead to build and own a secure, scalable and highly automated IT environment for OpsMill. You are our IT manager first, with a focus on security. You have a lot of autonomy to shape this function: you design our internal IT, and you build our security policies, processes and controls with our teams and own them over time.  As we grow, internal IT needs a technical owner. Our customers and investors expect enterprise-grade security. Customers send us security questionnaires",
-      "postedAt": "2026-12-23T16:00:22+00:00",
-      "score": 9,
-      "reasons": [
-        "skill: git",
-        "location: Remote",
-        "posted this week"
+        "title: react",
+        "skill: react"
       ]
     },
     {
@@ -496,6 +608,82 @@
       ]
     },
     {
+      "id": "arbeitnow-lead-software-engineerjava-london-469715",
+      "source": "Arbeitnow",
+      "title": "Lead Software Engineer(Java)",
+      "company": "Arq",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/arq/lead-software-engineerjava-london-469715",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/arq/lead-software-engineerjava-london-469715",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "  About ARQ   ARQ is one of the fastest-growing fintechs in the world. Our mission is to redefine how people interact with money across borders, building the infrastructure to move value seamlessly. We’re still early in our journey, which means every person who joins shapes the future of our product, culture, and growth. If you’re excited by big challenges, global impact, and the chance to grow fast with a world-class team, ARQ is the place to do it.    What we're looking for  As a Backend Engineer, you’ll design, develop, and maintain scalable, secure, and high-performing backend systems that power our innovative products. You’ll collaborate with a talented team to create solutions that drive financial inclusion and transform the way people manage their money.   What you'll be doing    The work will focus on greenfield development and improvement of existing systems    Projects will include building REST APIs, engineering microservices and evolving a number of systems that our business depends on (e.g. card payments, treasury management, transactions booking, crypto liquidity)    Our technology stack is based predominantly on Java 25 on the backend with Postgres database    We rel",
+      "postedAt": 1798364420,
+      "score": 9,
+      "reasons": [
+        "title: software engineer",
+        "skill: rest api"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-software-engineer-java-london-270490",
+      "source": "Arbeitnow",
+      "title": "Senior Software Engineer  (Java)",
+      "company": "Arq",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/arq/senior-software-engineer-java-london-270490",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/arq/senior-software-engineer-java-london-270490",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "  About ARQ   ARQ is one of the fastest-growing fintechs in the world. Our mission is to redefine how people interact with money across borders, building the infrastructure to move value seamlessly. We’re still early in our journey, which means every person who joins shapes the future of our product, culture, and growth. If you’re excited by big challenges, global impact, and the chance to grow fast with a world-class team, ARQ is the place to do it.    What we're looking for  As a Backend Engineer, you’ll design, develop, and maintain scalable, secure, and high-performing backend systems that power our innovative products. You’ll collaborate with a talented team to create solutions that drive financial inclusion and transform the way people manage their money.   What you'll be doing    The work will focus on greenfield development and improvement of existing systems    Projects will include building REST APIs, engineering microservices and evolving a number of systems that our business depends on (e.g. card payments, treasury management, transactions booking, crypto liquidity)    Our technology stack is based predominantly on Java 25 on the backend with Postgres database    We rel",
+      "postedAt": 1798364420,
+      "score": 9,
+      "reasons": [
+        "title: software engineer",
+        "skill: rest api"
+      ]
+    },
+    {
+      "id": "arbeitnow-software-engineer-java-london-385307",
+      "source": "Arbeitnow",
+      "title": "Software Engineer  (Java)",
+      "company": "Arq",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/arq/software-engineer-java-london-385307",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/arq/software-engineer-java-london-385307",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "  About ARQ   ARQ is one of the fastest-growing fintechs in the world. Our mission is to redefine how people interact with money across borders, building the infrastructure to move value seamlessly. We’re still early in our journey, which means every person who joins shapes the future of our product, culture, and growth. If you’re excited by big challenges, global impact, and the chance to grow fast with a world-class team, ARQ is the place to do it.    What we're looking for  As a Backend Engineer, you’ll design, develop, and maintain scalable, secure, and high-performing backend systems that power our innovative products. You’ll collaborate with a talented team to create solutions that drive financial inclusion and transform the way people manage their money.   What you'll be doing    The work will focus on greenfield development and improvement of existing systems    Projects will include building REST APIs, engineering microservices and evolving a number of systems that our business depends on (e.g. card payments, treasury management, transactions booking, crypto liquidity)    Our technology stack is based predominantly on Java 25 on the backend with Postgres database    We rel",
+      "postedAt": 1798364420,
+      "score": 9,
+      "reasons": [
+        "title: software engineer",
+        "skill: rest api"
+      ]
+    },
+    {
+      "id": "arbeitnow-product-manager-cdi-paris-theodo-retailtech-163109",
+      "source": "Arbeitnow",
+      "title": "Product Manager - CDI Paris - Theodo RetailTech",
+      "company": "Theodo",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/product-manager-cdi-paris-theodo-retailtech-163109",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/theodo/product-manager-cdi-paris-theodo-retailtech-163109",
+      "tags": [
+        "Product Management"
+      ],
+      "description": "  L’histoire du groupe Theodo et son succès  \n  Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le développement et le déploiement de produits digitaux ingénieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identité Numérique - en tirant parti du meilleur de la technologie et de l’approche Lean.  \n &nbsp; \n  Theodo connait une croissance exceptionnelle depuis 15 ans : nos équipes rassemblent plus de 750 Theodoers, principalement des Software Engineers, passionnés de technologie et d’amélioration continue. En 2025, le groupe Theodo génère 100M€ de CA.  \n &nbsp; \n  La practice RetailTech regroupe nos clients du retail et de l'e-commerce : des acteurs qui transforment l'expérience d'achat de millions d'utilisateurs, en magasin comme en ligne. Elle rassemble les équipes produit, tech et design qui les accompagnent au quotidien sur des programmes à fort enjeu business.&nbsp;  \n &nbsp; \n  C'est un domaine en pleine structuration : on y construit la communauté produit, on outille le staffing, on anime les rituels collectifs (all-hands, dojos) et on contribue aux avant-ventes pour faire grandie le portefeuille.&nbsp;       Tes fu",
+      "postedAt": 1798286849,
+      "score": 9,
+      "reasons": [
+        "title: software engineer",
+        "skill: git"
+      ]
+    },
+    {
       "id": "arbeitnow-senior-frontend-engineer-technical-lead-amsterdam-192036",
       "source": "Arbeitnow",
       "title": "Senior Frontend Engineer / Technical Lead",
@@ -511,25 +699,6 @@
       "score": 9,
       "reasons": [
         "title: frontend",
-        "skill: git"
-      ]
-    },
-    {
-      "id": "arbeitnow-software-engineer-net-woerden-54303",
-      "source": "Arbeitnow",
-      "title": "Software Engineer (.NET)",
-      "company": "CCS Connects",
-      "location": "Woerden, Utrecht, Nederland",
-      "url": "https://www.arbeitnow.nl/jobs/companies/ccs-connects/software-engineer-net-woerden-54303",
-      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/ccs-connects/software-engineer-net-woerden-54303",
-      "tags": [
-        "Development"
-      ],
-      "description": "  Your Mission    As a Software Engineer at CCS, you'll play a key role in our modernization journey—bridging legacy systems with future-ready solutions. You’ll help deliver innovative, high-quality software that transforms how our clients operate. Modernization is not just about adopting new technologies—it’s about continuously improving how we build, learn, and grow. You love experimenting, learning by doing, and inspiring others to raise the bar.     What You’ll Do     You’ll join a team focused on modernizing our insurance back-office systems—critical components in our clients' ecosystems. Your main focus will be on  SureCore , our next-gen solution that works in tandem with  Level , our trusted legacy platform. This hybrid approach lets us evolve system functionality domain by domain. You enjoy working at the intersection of old and new tech, and you thrive on technical challenges that require creativity and collaboration.        Your Skills &amp; Experience    &nbsp;    Must-have:   &nbsp;    Strong experience with .NET    Hands-on knowledge of Domain-Driven Design (DDD)    Comfortable with Docker and container orchestration    Proficient in GitHub for version control and col",
-      "postedAt": 1798180293,
-      "score": 9,
-      "reasons": [
-        "title: software engineer",
         "skill: git"
       ]
     }

@@ -1,8 +1,8 @@
 {
-  "scannedAt": "2026-12-27T11:36:58.301Z",
+  "scannedAt": "2026-12-28T13:56:01.592Z",
   "profileHeadline": "Software developer open to remote and Kenya-based roles",
   "sourceErrors": [],
-  "count": 28,
+  "count": 20,
   "jobs": [
     {
       "id": "remoteok-1139530",
@@ -148,62 +148,6 @@
       ]
     },
     {
-      "id": "remotive-2091138",
-      "source": "Remotive",
-      "title": "Senior React Full-stack Developer",
-      "company": "Lemon.io",
-      "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
-      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
-      "applyUrl": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
-      "tags": [
-        ".Net",
-        "android",
-        "AWS",
-        "C++",
-        "fullstack",
-        "golang",
-        "ios",
-        "java",
-        "magento",
-        "node.js",
-        "php",
-        "python",
-        "react",
-        "react js",
-        "ruby/rails",
-        "scala",
-        "security",
-        "shopify",
-        "UI/UX",
-        "wordpress",
-        "blockchain",
-        "AI/ML",
-        "automation",
-        "project management",
-        "react native",
-        "rust",
-        "product management",
-        "electron",
-        "solidity",
-        "Typescript ",
-        "angular ",
-        "Site Reliability",
-        "infrastructure security",
-        "next.js",
-        "infrastructure"
-      ],
-      "description": "  Lemon.io  helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. \n     \n  What you get  \n \n Competitive rate, based on your seniority and skills \n We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences. \n Flexible schedule. Work async or with a small overlap with the team’s hours. \n No micromanagement, no screen trackers \n Direct work with clients, most of them with technical backgrounds \n Ongoing support from your application through every project, plus a community of engineers from 75+ countries \n \n     \n  Who we’re looking for   Senior Node &amp; React Developers with:  \n \n 5+ years of software development experience \n Relevant commercial experience, meeting one of these combinations: React.js: 3+ years, Node.js: 5+ years React.js: 5+ years, Node.js: 3+ years \n 2+ years of commercial experience with Next.js \n Expertise in TypeScript, AWS and AI-assisted coding is a must. \n \n   \n  Other requirements:  \n \n You own problems end-to-end: you ident",
-      "postedAt": "2026-12-18T17:17:18",
-      "score": 22,
-      "reasons": [
-        "title: react",
-        "title: node",
-        "skill: react",
-        "skill: node",
-        "location: Africa"
-      ]
-    },
-    {
       "id": "remotive-1680495",
       "source": "Remotive",
       "title": "Remote Office Assistant",
@@ -244,47 +188,6 @@
       ]
     },
     {
-      "id": "arbeitnow-remote-senior-staff-product-engineer-full-stack-koln-26050",
-      "source": "Arbeitnow",
-      "title": "Senior/Staff Product Engineer (Full Stack) (m/f/d)",
-      "company": "epilot GmbH",
-      "location": "Remote job · Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/remote-senior-staff-product-engineer-full-stack-koln-26050",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/remote-senior-staff-product-engineer-full-stack-koln-26050",
-      "tags": [
-        "Tech",
-        "Remote"
-      ],
-      "description": "   Are you ready to be a technology leader in the SaaS space? Join epilot!     We are looking for product minded engineers not only coders. We're seeking builders who bridge technical expertise with product strategy. If you're passionate about impactful software, apply now! (Learn more about our understanding of being a product engineer  here )     epilot is building a SaaS product to sell complex products online, focusing on solving ecommerce in the rapidly transforming energy market. Our mission: Make selling complex energy products as easy as selling a pair of shoes online.    As Software Engineer at epilot you will be a driving force in shaping this mission. What makes working as a Software Engineer at epilot so special? Our unique engineering culture is defined by a few core engineering principles.   We \"epilots\" are a team of experts from the fields of software development, energy management, product management and sales. In order to bring our solution even faster to the top in the energy world, we are looking for you as a&nbsp; Senior Product Engineer (Full Stack). &nbsp;        What awaits you     As a  Product Engineer  at epilot, you’ll go beyond just coding. You’ll play ",
-      "postedAt": 1798267918,
-      "score": 16,
-      "reasons": [
-        "title: software engineer",
-        "title: full stack",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-frontend-engineer-react-berlin-145815",
-      "source": "Arbeitnow",
-      "title": "Senior Frontend Engineer - React",
-      "company": "Researchgate",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/researchgate/senior-frontend-engineer-react-berlin-145815",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/researchgate/senior-frontend-engineer-react-berlin-145815",
-      "tags": [
-        "Engineering"
-      ],
-      "description": " \n ResearchGate is the professional network for scientists and researchers. From climate change and emerging diseases to food security and the responsible development of AI, the challenges facing our world are complex. Still, we’re optimistic about the power of millions of scientists working together to tackle them. We provide scientists with the help and support they need by connecting them to the world’s most active scientific community. \n We've built a platform that gives the world's scientists the tools and services they need to connect, collaborate, and advance their research. Over 25 million members from 193 countries use ResearchGate to share, discover, and discuss research. \n   Objective of the role   \n We're looking for an enthusiastic frontend engineer with the skills and ability to turn great ideas into reality. You should have an in-depth understanding of current web technologies and front-end development, and be passionate about creating a great user experience. Your input will help us grow and maintain our React front-end. \n Join a team that encourages you to explore, learn, and go beyond, while seeing your work lead to actionable results. Put your creative problem-so",
-      "postedAt": 1798342052,
-      "score": 15,
-      "reasons": [
-        "title: frontend",
-        "title: react",
-        "skill: react"
-      ]
-    },
-    {
       "id": "arbeitnow-senior-net-developer-luzern-308479",
       "source": "Arbeitnow",
       "title": "Senior .NET Developer",
@@ -305,79 +208,18 @@
       ]
     },
     {
-      "id": "arbeitnow-remote-senior-cloud-software-engineer-bonn-115614",
+      "id": "arbeitnow-staff-software-engineer-security-london-479062",
       "source": "Arbeitnow",
-      "title": "Senior Cloud Software Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice · Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-115614",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-115614",
-      "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "description": " Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden einen Senior Cloud Software Engineer (m/w/d).      Projektstandort: Bonn/Nürnberg    Zeitraum:    8.Februar 2027 bis 30.Juni 2027    Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort    Wichtig: Remote-Arbeit nur in Deutschland möglich    Wichtig: Projektsprache in deutsch    Wichtig: Bereitschaft zur  SÜ2 nach § 9 SÜG Geheim/Sabotageschutz        DEINE MISSION   Bei unserem Kunden werden Anwendungen und Applikationen im Cloud Umfeld bearbeitet. Dazu gehört das Testing, Dokumentation und Erstellen von Schulungsmaterial.    Die Aufgaben im Detail:    Applikationen auf die ODC Cloud überführen und bereitstellen bzw. ausrollen    Erstellung von Test-Cases zum Überprüfen des automatischen Deployments und Validierung bestimmter Software-Features    Integration von Testcases in CI/CD-Pipelines in deklarativen Deployments mit Git und Helm Charts    Erprobung und Verbesserung von Open und Closed Sourc",
-      "postedAt": 1798332704,
-      "score": 13,
-      "reasons": [
-        "title: software engineer",
-        "skill: git",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-project-manager-data-science-integrations-munich-459438",
-      "source": "Arbeitnow",
-      "title": "Project Manager - Data Science Integrations",
-      "company": "Constructor",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/constructor/project-manager-data-science-integrations-munich-459438",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/constructor/project-manager-data-science-integrations-munich-459438",
-      "tags": [
-        "Product"
-      ],
-      "description": "   Project Manager - Data Science Integrations - Remote     About You  We are looking for a Project Manager to help coordinate and scale our Data Science Integrations organization — a critical part of how Constructor continuously improves customer outcomes through experimentation, optimization, and machine learning–driven improvements. You are comfortable working in technical, data-driven environments and enjoy coordinating complex workflows across data science, machine learning, and customer-facing teams. You care about operational reliability, clear processes, and reducing friction in how teams collaborate and deliver value to customers. You thrive in environments with growing teams, many stakeholders, and evolving priorities. Rather than reacting to requests one by one, you focus on building scalable processes and operational clarity that allow teams to deliver consistent results while maintaining flexibility.      About Us     Constructor   powers product search and discovery for some of the largest retailers in the world. We serve billions of requests every week, and you’ve probably seen our results somewhere and used our product without knowing it. We differentiate ourselves ",
-      "postedAt": 1798267212,
-      "score": 13,
-      "reasons": [
-        "title: react",
-        "skill: react",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-sales-engineer-france-372443",
-      "source": "Arbeitnow",
-      "title": "Senior Sales Engineer, France",
-      "company": "Horizon3Ai",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/horizon3ai/senior-sales-engineer-france-372443",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/horizon3ai/senior-sales-engineer-france-372443",
-      "tags": [
-        "Sales"
-      ],
-      "description": "  Get to Know Us   Horizon3 is a fast-growing, remote cybersecurity company dedicated to the mission of enabling organizations to proactively find and fix and verify exploitable attack vectors before criminals exploit them. Our flagship product, the NodeZeroTM platform, delivers production-safe autonomous pentests and other key assessment operations that scale across the largest internal, external, cloud, and hybrid cloud environments. NodeZero has been adopted by organizations of all sizes, from small educational institutions to government agencies and Global 100 enterprises. It is used by ITOps/SecOps teams, consulting pentesters, and MSSPs and MSPs.   We are a fusion of former U.S. Special Operations cyber operators, startup engineers, and formerly frustrated cybersecurity practitioners. We're committed to helping solve our common security problems: ineffective security tools, false positives resulting in alert fatigue, blind spots, \"checkbox” security culture, cybersecurity skills shortage, and the long lead time and expense of hiring outside consultants. Collectively, we are a team of learn it alls, committed to a culture of respect, collaboration, ownership, and results.     ",
-      "postedAt": 1798288812,
-      "score": 13,
-      "reasons": [
-        "title: node",
-        "skill: node",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-full-stack-software-engineer-paris-289487",
-      "source": "Arbeitnow",
-      "title": "Full Stack Software Engineer",
-      "company": "Infinit",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/infinit/full-stack-software-engineer-paris-289487",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/infinit/full-stack-software-engineer-paris-289487",
+      "title": "Staff Software Engineer - Security",
+      "company": "Flow Engineering",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/flow-engineering/staff-software-engineer-security-london-479062",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/flow-engineering/staff-software-engineer-security-london-479062",
       "tags": [
         "Engineering"
       ],
-      "description": "  Job Title:  &nbsp;Full Stack Software Engineer  \n  Type:   Full-time   \n  Location:   Paris  \n &nbsp; \n  What about us?  \n &nbsp; \n  Launched in 2023, INFINIT is a fast-growing fintech scale-up operating in multiple countries across Europe and Americas.  \n &nbsp; \n  At INFINIT we are on a mission to reshape the future of SMEs with AI at the forefront. Our all-in-one operating system has banking at its core, and empowers small business owners and their teams to seamlessly manage and optimize every aspect of their business with AI agents.  \n &nbsp; \n  By focussing on specific industries, INFINIT delivers tailored, high-value solutions, while building innovative AI products to further unlock significant growth opportunities for our customers. INFINIT operates globally, with ambitions to further expand its footprint to redefine the fintech landscape for SMEs worldwide.  \n &nbsp; \n  Join us on the INFINIT journey as we revolutionise the SME economy and drive meaningful impact through innovation 🚀&nbsp;   \n &nbsp; \n  The Role  \n &nbsp; \n  We are hiring a   Full Stack Software Engineer   to drive our product development cycle. This role is built on the philosophy that the best engineer",
-      "postedAt": 1798286849,
+      "description": "  About Flow   Flow Engineering is an AI-native requirements platform for modern engineering organizations, enabling hardware teams to collaborate with AI agents to design, validate, and evolve complex systems with speed and rigor.   About the role   Our customers in defense, aerospace and more trust us with sensitive systems requirements. That means security is a first-order part of the product, so we’re looking for a Staff Software Engineer to own it.  This is our first dedicated security hire, so you'll define the security architecture, harden the platform, and build out the compliance posture. Since LLMs and agentic workflows sit at the center of what we do, you'll also lead how we secure them.   What you'll do     Own security architecture across the platform: threat modeling, secure design reviews, and the standards we build against.    Harden the full stack, from application security to cloud infrastructure (identity, network, secrets), tenant isolation, and data protection.    Drive SOC 2 and get us ready for the certifications defense and aerospace customers ask about, including export control and ITAR.    Secure our AI and agentic systems: prompt injection, data leaking t",
+      "postedAt": 1798407618,
       "score": 12,
       "reasons": [
         "title: software engineer",
@@ -423,21 +265,21 @@
       ]
     },
     {
-      "id": "arbeitnow-remote-software-engineer-operations-research-212898",
+      "id": "arbeitnow-senior-full-stack-engineer-ai-security-paris-149816",
       "source": "Arbeitnow",
-      "title": "Software Engineer, Operations Research",
-      "company": "Circuithub",
-      "location": "Remote · Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898",
+      "title": "Senior Full Stack Engineer | AI & Security",
+      "company": "Escape",
+      "location": "Paris Office",
+      "url": "https://www.arbeitnow.fr/jobs/companies/escape/senior-full-stack-engineer-ai-security-paris-149816",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/escape/senior-full-stack-engineer-ai-security-paris-149816",
       "tags": [
-        "Software Engineering"
+        "Tech"
       ],
-      "description": " About CircuitHub  CircuitHub is reshaping electronics manufacturing with The Grid, a factory-scale robotics platform that makes small-batch, high-mix electronics assembly radically more efficient. Think semiconductor-fab precision applied to the chaotic world of prototyping and low-volume production: a 10x throughput improvement in one of the world's most foundational industries.  We've raised $45M from top-tier investors including Plural, Y Combinator and Google Ventures, and we're already profitable. Our customers include a major EV maker, a top AI lab and many of the worlds largest companies.  The Grid isn't a prototype. It's live, scaling fast and delivering real revenue, and we're building the team that will scale it further.  What you'll do  CircuitHub builds circuit boards on demand, every order different. Each day thousands of decisions are made: which orders run on which machines, which parts to buy and when, what to promise a customer and what to charge. You'll build the models behind those decisions.     Plan the factory.  Schedule orders, panels and machines across our factories for throughput and on-time delivery, and know days ahead when we will run out of work or ca",
-      "postedAt": 1798321212,
+      "description": " Senior Full-Stack Engineer (Product &amp; Platform) • Paris Office    Location: Paris (75002), 2 days remote per week    Company: Escape : Leading AI Cybersecurity    Compensation: €75–90k base + 0.05% BSPCE depending on seniority and scope     Total Engineering Team at Escape: 21 Engineers, 4 Technical Leads, 4 Squads        About Escape    Escape is offensive security for the teams that are 100x outnumbered. We build AI agents that find and exploit vulnerabilities in modern applications, APIs, and microservices: the way a real attacker would, but at the speed of a CI pipeline.  We're a Y Combinator W23 company. We just closed an $18M Series A in March 2026 led by Balderton Capital (with Uncorrelated Ventures, IRIS, and YC following on). Our customers and partners include Zoom, Schibsted, Wiz, Pandadoc, and a growing list of teams who've stopped pretending annual pen tests are enough. We're 40 people split between Paris and NYC, scaling to 80 in the next 12 months.  The product surface is real: ASM, business-logic-aware DAST, and AI Pentesting GA-ing this year. The competitive thesis is that LLMs collapsed the cost of offensive engineering by 1000x, and the companies that ship th",
+      "postedAt": 1798375215,
       "score": 10,
       "reasons": [
-        "title: software engineer",
+        "title: full stack",
         "location: Remote"
       ]
     },
@@ -497,6 +339,36 @@
       "reasons": [
         "title: software engineer",
         "location: Remote"
+      ]
+    },
+    {
+      "id": "remoteok-1139538",
+      "source": "RemoteOK",
+      "title": "Content Orchestrator",
+      "company": "Mission Inbox",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-content-orchestrator-mission-inbox-1139538",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-content-orchestrator-mission-inbox-1139538",
+      "tags": [
+        "design",
+        "saas",
+        "customer support",
+        "marketing",
+        "speech",
+        "video",
+        "exec",
+        "content writing",
+        "sales",
+        "full time",
+        "digital nomad"
+      ],
+      "description": " The Opportunity  Mission Inbox gives companies their own dedicated email infrastructure, so their emails land in the inbox instead of spam. We check 50M+ emails every month, and our leadership team has plenty to say about it. We need someone to turn that knowledge into content people follow, share, and buy from.  You'll run all content for the company and for each member of our leadership team. You'll build a distinct professional persona for every leader, run their LinkedIn and X accounts, and turn attention into customers.  What You'll Own  Leadership personas   Build a clear voice, point of view, and set of topics for each leader, including our CEOs, CRO, and heads of customer success and marketing.  Tie each person's content to the work they do:   CEOs: building the company, decisions, and lessons learned  CRO: sales, outbound, and what is working in the market  Customer success: customer wins, common mistakes, and practical fixes  Marketing: campaigns, experiments, and growth, using what we do at Mission Inbox as the material   Interview leaders regularly to capture real stories and opinions. Every post should sound like the person whose name is on it.   Content creation   Pl",
+      "postedAt": "2026-12-27T00:00:09+00:00",
+      "score": 9,
+      "reasons": [
+        "skill: git",
+        "location: Remote",
+        "posted this week"
       ]
     },
     {
@@ -570,18 +442,18 @@
       ]
     },
     {
-      "id": "arbeitnow-people-ops-specialist-stuttgart-323111",
+      "id": "arbeitnow-finance-accounting-manager-stuttgart-392795",
       "source": "Arbeitnow",
-      "title": "People Ops Specialist (m/f/d)",
+      "title": "Finance & Accounting Manager (m/f/d)",
       "company": "Sereact GmbH",
       "location": "Stuttgart Schockenriedstr. 17",
-      "url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/people-ops-specialist-stuttgart-323111",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/people-ops-specialist-stuttgart-323111",
+      "url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/finance-accounting-manager-stuttgart-392795",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/finance-accounting-manager-stuttgart-392795",
       "tags": [
         "Business Operations"
       ],
-      "description": "  People Operations Specialist (m/f/d)    Who We Are:  We build the intelligence that lets robots sense, reason, and act in the real world. We are moving it beyond the lab and into everyday industrial settings like warehouses and factories. Our technology closes the automation gaps that traditional systems can't solve. We are on a mission to redefine how physical work gets done, and we're looking for curious, bold thinkers to help shape the future of robotics with us.   Overview:  We are looking for a People Operations Specialist to run the day-to-day of our people processes as we scale across Europe and the US. You will own the employee lifecycle from contract to offboarding. You will keep our HR operations accurate and compliant, and make sure every employee and manager gets fast, reliable answers. This is a hands-on role with a lot of room to improve how things work.   Your Responsibilities:   Onboarding &amp; Offboarding    Run onboarding end to end: contracts, documentation, system access, equipment coordination and first-week schedules.    Manage offboarding, including notice and contract handling, exit interviews and final documentation.    Keep onboarding and offboarding ch",
-      "postedAt": 1798267223,
+      "description": "  Finance &amp; Accounting Manager (m/f/d)   Building a finance function from zero is rare — doing it at a fast-growing robotics AI company is rarer. Sereact is scaling internationally (Germany, US, Switzerland), and our Director Accounting is looking for a smart early hire to build our finance function together: processes, systems, and standards, from day one. You'll work directly with leadership and help take the group through its first statutory audit. Based on-site at our Stuttgart headquarters.   Who We Are   Sereact builds AI that lets robots sense, reason, and act in the real world — in warehouses and factories. Our mission is to redefine how physical work gets done, and we're looking for curious, bold people who want to make a real difference.   Overview   Working side by side with our Director Accounting, you'll help bring bookkeeping in-house, help shape our finance systems setup (including how we use Odoo alongside DATEV), and get us ready for our first statutory audit — working closely with the founders and our external tax and audit partners. We value people who work independently, take initiative, and build rather than wait for the perfect setup.   Your Responsibiliti",
+      "postedAt": 1798429212,
       "score": 9,
       "reasons": [
         "title: react",
@@ -589,98 +461,39 @@
       ]
     },
     {
-      "id": "arbeitnow-director-solutions-stuttgart-5303",
+      "id": "arbeitnow-staff-software-engineer-cloud-platform-bolton-352683",
       "source": "Arbeitnow",
-      "title": "Director Solutions (m/f/d)",
-      "company": "Sereact GmbH",
-      "location": "Stuttgart Schockenriedstr. 17",
-      "url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/director-solutions-stuttgart-5303",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/director-solutions-stuttgart-5303",
-      "tags": [
-        "Leadership"
-      ],
-      "description": " Director Solutions (m/f/d) · Stuttgart, with frequent travel to customer sites in Europe and the US · Reports to the CEO · Full-time    Who we are  Sereact builds the robot brain for physical work. Cortex, our vision-language-action foundation model, is hardware-agnostic: the same model runs single-arm and dual-arm systems and mobile manipulators that pick, sort and handle returns in live production across Europe and the US. Customers include Zalando, IKEA, BMW, Rohlik and DHL.  Founded in 2021 in Stuttgart, with an R&amp;D hub in Zurich and a US office in Boston. We have raised more than $145 million, most recently a Series B led by Headline, with Zalando as a strategic investor. We work in small, senior teams with a flat structure; execution counts more than titles.    Why this role, why now  A robot deal is won twice: once when the contract is signed, and once when the cell runs the customer’s orders at the throughput we promised. The distance between the two is decided before anyone unpacks a crate: by the site survey, the item spectrum, the cell concept, the integration with the customer’s warehouse systems, and by the number we write into the contract.  We are moving from si",
-      "postedAt": 1798267223,
-      "score": 9,
-      "reasons": [
-        "title: react",
-        "skill: react"
-      ]
-    },
-    {
-      "id": "arbeitnow-lead-software-engineerjava-london-469715",
-      "source": "Arbeitnow",
-      "title": "Lead Software Engineer(Java)",
-      "company": "Arq",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/arq/lead-software-engineerjava-london-469715",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/arq/lead-software-engineerjava-london-469715",
-      "tags": [
-        "Engineering"
-      ],
-      "description": "  About ARQ   ARQ is one of the fastest-growing fintechs in the world. Our mission is to redefine how people interact with money across borders, building the infrastructure to move value seamlessly. We’re still early in our journey, which means every person who joins shapes the future of our product, culture, and growth. If you’re excited by big challenges, global impact, and the chance to grow fast with a world-class team, ARQ is the place to do it.    What we're looking for  As a Backend Engineer, you’ll design, develop, and maintain scalable, secure, and high-performing backend systems that power our innovative products. You’ll collaborate with a talented team to create solutions that drive financial inclusion and transform the way people manage their money.   What you'll be doing    The work will focus on greenfield development and improvement of existing systems    Projects will include building REST APIs, engineering microservices and evolving a number of systems that our business depends on (e.g. card payments, treasury management, transactions booking, crypto liquidity)    Our technology stack is based predominantly on Java 25 on the backend with Postgres database    We rel",
-      "postedAt": 1798364420,
-      "score": 9,
-      "reasons": [
-        "title: software engineer",
-        "skill: rest api"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-software-engineer-java-london-270490",
-      "source": "Arbeitnow",
-      "title": "Senior Software Engineer  (Java)",
-      "company": "Arq",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/arq/senior-software-engineer-java-london-270490",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/arq/senior-software-engineer-java-london-270490",
-      "tags": [
-        "Engineering"
-      ],
-      "description": "  About ARQ   ARQ is one of the fastest-growing fintechs in the world. Our mission is to redefine how people interact with money across borders, building the infrastructure to move value seamlessly. We’re still early in our journey, which means every person who joins shapes the future of our product, culture, and growth. If you’re excited by big challenges, global impact, and the chance to grow fast with a world-class team, ARQ is the place to do it.    What we're looking for  As a Backend Engineer, you’ll design, develop, and maintain scalable, secure, and high-performing backend systems that power our innovative products. You’ll collaborate with a talented team to create solutions that drive financial inclusion and transform the way people manage their money.   What you'll be doing    The work will focus on greenfield development and improvement of existing systems    Projects will include building REST APIs, engineering microservices and evolving a number of systems that our business depends on (e.g. card payments, treasury management, transactions booking, crypto liquidity)    Our technology stack is based predominantly on Java 25 on the backend with Postgres database    We rel",
-      "postedAt": 1798364420,
-      "score": 9,
-      "reasons": [
-        "title: software engineer",
-        "skill: rest api"
-      ]
-    },
-    {
-      "id": "arbeitnow-software-engineer-java-london-385307",
-      "source": "Arbeitnow",
-      "title": "Software Engineer  (Java)",
-      "company": "Arq",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/arq/software-engineer-java-london-385307",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/arq/software-engineer-java-london-385307",
-      "tags": [
-        "Engineering"
-      ],
-      "description": "  About ARQ   ARQ is one of the fastest-growing fintechs in the world. Our mission is to redefine how people interact with money across borders, building the infrastructure to move value seamlessly. We’re still early in our journey, which means every person who joins shapes the future of our product, culture, and growth. If you’re excited by big challenges, global impact, and the chance to grow fast with a world-class team, ARQ is the place to do it.    What we're looking for  As a Backend Engineer, you’ll design, develop, and maintain scalable, secure, and high-performing backend systems that power our innovative products. You’ll collaborate with a talented team to create solutions that drive financial inclusion and transform the way people manage their money.   What you'll be doing    The work will focus on greenfield development and improvement of existing systems    Projects will include building REST APIs, engineering microservices and evolving a number of systems that our business depends on (e.g. card payments, treasury management, transactions booking, crypto liquidity)    Our technology stack is based predominantly on Java 25 on the backend with Postgres database    We rel",
-      "postedAt": 1798364420,
-      "score": 9,
-      "reasons": [
-        "title: software engineer",
-        "skill: rest api"
-      ]
-    },
-    {
-      "id": "arbeitnow-product-manager-cdi-paris-theodo-retailtech-163109",
-      "source": "Arbeitnow",
-      "title": "Product Manager - CDI Paris - Theodo RetailTech",
-      "company": "Theodo",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/product-manager-cdi-paris-theodo-retailtech-163109",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/theodo/product-manager-cdi-paris-theodo-retailtech-163109",
-      "tags": [
-        "Product Management"
-      ],
-      "description": "  L’histoire du groupe Theodo et son succès  \n  Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le développement et le déploiement de produits digitaux ingénieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identité Numérique - en tirant parti du meilleur de la technologie et de l’approche Lean.  \n &nbsp; \n  Theodo connait une croissance exceptionnelle depuis 15 ans : nos équipes rassemblent plus de 750 Theodoers, principalement des Software Engineers, passionnés de technologie et d’amélioration continue. En 2025, le groupe Theodo génère 100M€ de CA.  \n &nbsp; \n  La practice RetailTech regroupe nos clients du retail et de l'e-commerce : des acteurs qui transforment l'expérience d'achat de millions d'utilisateurs, en magasin comme en ligne. Elle rassemble les équipes produit, tech et design qui les accompagnent au quotidien sur des programmes à fort enjeu business.&nbsp;  \n &nbsp; \n  C'est un domaine en pleine structuration : on y construit la communauté produit, on outille le staffing, on anime les rituels collectifs (all-hands, dojos) et on contribue aux avant-ventes pour faire grandie le portefeuille.&nbsp;       Tes fu",
-      "postedAt": 1798286849,
+      "title": "Staff Software Engineer, Cloud Platform",
+      "company": "Samsara",
+      "location": "Bolton, England, United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/samsara/staff-software-engineer-cloud-platform-bolton-352683",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/samsara/staff-software-engineer-cloud-platform-bolton-352683",
+      "tags": [],
+      "description": "    Who we are   \n  Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing — and we are excited to help digitally transform their operations at scale.  \n  Working at Samsara means you'll help define the future of physical operations and be on a team that's shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you'll have the autonomy and support to make an impact as we build for the long term.    As a  Staff Engineer  in the Infrastructure org, you will help evolve the cloud foundations behind every Samsara product. Your goal will be to red",
+      "postedAt": 1798447529,
       "score": 9,
       "reasons": [
         "title: software engineer",
         "skill: git"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-data-scientist-london-29301",
+      "source": "Arbeitnow",
+      "title": "Senior Data Scientist",
+      "company": "ocadogroup",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ocadogroup/senior-data-scientist-london-29301",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/ocadogroup/senior-data-scientist-london-29301",
+      "tags": [
+        "Data - Logistics and Supply Chain"
+      ],
+      "description": "&lt;p&gt;&lt;iframe src=&quot;https://www.youtube.com/embed/bY0nNPT75xY&quot; width=&quot;560&quot; height=&quot;314&quot;&gt;&lt;/iframe&gt;&lt;/p&gt;\n&lt;p data-path-to-node=&quot;0&quot;&gt;&lt;strong data-path-to-node=&quot;0&quot; data-index-in-node=&quot;0&quot;&gt;Senior Data Scientist | Autoplanner, Logistics &amp;amp; Supply Chain | Hybrid Working | London, Old Street&lt;/strong&gt;&lt;/p&gt;\n&lt;p data-path-to-node=&quot;1&quot;&gt;&lt;strong data-path-to-node=&quot;1&quot; data-index-in-node=&quot;0&quot;&gt;Introduction:&lt;/strong&gt;&lt;/p&gt;\n&lt;p data-path-to-node=&quot;1&quot;&gt;We are Ocado Group, and we&#39;re bringing world-class automation to online grocery. Our Ocado Smart Platform (OSP) combines cutting-edge robotics, AI, and IoT within our advanced CFCs (Customer Fulfilment Centres). We&#39;ve mastered the single pick, transforming online delivery for our global partners. Join us and be part of a team pushing the boundaries of retail technology.&lt;/p&gt;\n&lt;p id=&quot;p-rc_a6998b251f688b67-29&quot; data-path-to-node=&quot;2&quot;&gt;&lt;span data-path-to-node=&quot;2,0&quot;&gt;&lt;strong data-path-to-node=&quot;2,0&quot; data-index-in-node=&quot;0&quot;",
+      "postedAt": 1798397740,
+      "score": 9,
+      "reasons": [
+        "title: node",
+        "skill: node"
       ]
     },
     {

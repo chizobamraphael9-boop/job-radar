@@ -1,8 +1,8 @@
 {
-  "scannedAt": "2026-12-28T13:56:01.592Z",
+  "scannedAt": "2026-12-29T13:19:16.833Z",
   "profileHeadline": "Software developer open to remote and Kenya-based roles",
   "sourceErrors": [],
-  "count": 20,
+  "count": 23,
   "jobs": [
     {
       "id": "remoteok-1139530",
@@ -39,7 +39,7 @@
       ],
       "description": " Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely around the world, to ULD tracking for airlines. You'll own features from refinement to production, across backend and frontend, in a regulated environment where quality and reliability matter.    ð  Location:  We are open to candidates based anywhere within Poland, Spain and Romania, with  remote full working available within these countries .     Founded in Switzerland in 2012, SkyCell is transforming global pharmaceutical supply chains through a combination of advanced temperature-controlled containers, IoT connectivity, and digital solutions.  Our integrated product ecosystem helps leading pharmaceutical companies reduce risk, improve operational efficiency, and ensure the safe delivery of life-saving medicines worldwide.  Today, SkyCell operates at the intersection of hardware, software, data, and logistics - combining Swiss engineering excellence with a growing digital platform to shape the future of c",
       "postedAt": "2026-12-26T00:00:04+00:00",
-      "score": 36,
+      "score": 34,
       "reasons": [
         "title: frontend",
         "title: react",
@@ -47,8 +47,7 @@
         "title: full stack",
         "skill: react",
         "skill: git",
-        "location: Remote",
-        "posted this week"
+        "location: Remote"
       ]
     },
     {
@@ -148,6 +147,94 @@
       ]
     },
     {
+      "id": "arbeitnow-senior-software-engineer-berlin-52726",
+      "source": "Arbeitnow",
+      "title": "Senior Software Engineer (d/f/m)",
+      "company": "samedi GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/samedi-gmbh/senior-software-engineer-berlin-52726",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/samedi-gmbh/senior-software-engineer-berlin-52726",
+      "tags": [
+        "Software Development"
+      ],
+      "description": " Was machst du bei uns als... \n …Senior Software Engineer? You are responsible for writing high-quality code following solid engineering principles and best practices. By reviewing the code of engineers at various seniority levels, you ensure that only top-notch code makes it to production. You actively contribute to improving the quality and health of our codebase, processes, and teams. Collaborating closely with product and customer experience teams, you gain a deep understanding of the features you're building or the bugs you're fixing. \n Wir geben alles - Deine Vorteile \n \n Balance work and personal life with a trust-based work schedule \n 30 days of vacation per calendar year \n Sabbatical (depending on length of service) \n Commission-free company pension plan \n Subsidy for the Deutschlandticket or Jobrad \n Subsidy for Urban Sports membership \n 40 days of workation per year in other European countries \n Hybrid work: dog-friendly office with flexible remote work policies \n \n Gemeinsam verbessern wir das Gesundheitssystem - Deine Aufgaben \n \n Build and maintain full-stack features with Vue 3 and Vite on the frontend and Node.js (Hapi, TypeORM, MySQL) on the backend \n Integrate ext",
+      "postedAt": 1798540238,
+      "score": 25,
+      "reasons": [
+        "title: frontend",
+        "title: software engineer",
+        "title: node",
+        "skill: node",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-full-stack-developer-php-symfony-berlin-195904",
+      "source": "Arbeitnow",
+      "title": "Senior Full-Stack Developer (m/w/d) – PHP/Symfony – Berlin",
+      "company": "MRP My Recruitment Partners Ltd.",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/mrp-my-recruitment-partners-ltd/senior-full-stack-developer-php-symfony-berlin-195904",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/mrp-my-recruitment-partners-ltd/senior-full-stack-developer-php-symfony-berlin-195904",
+      "tags": [
+        "Technical",
+        "vocational"
+      ],
+      "description": "  Senior Full-Stack Developer (m/w/d) – PHP/Symfony – Berlin     Der Plan steht: Jetzt     fehlst du. Bring unsere Software von Legacy-PHP auf Symfony und React.        Auf einen Blick        Stack:   PHP 8.1 (Legacy) → Symfony · jQuery/Vanilla-JS → React · MySQL/MariaDB, SingleStore · Git, CI/CD      Deutsch:   mindestens C1 (Voraussetzung)      Gehalt:   52.000–62.000 € brutto/Jahr, für außergewöhnliche Profile auch mehr · unbefristet, Vollzeit      Arbeitsmodell:   hybrid, 3 Tage Büro / 2 Tage remote      Standort:   Berlin-Zehlendorf, direkt am S-Bahnhof Zehlendorf (S1)        Die Rolle    Unser Produkt Konsentas läuft täglich in Bürgerämtern in ganz Deutschland, und es ist über viele Jahre gewachsen: Das Backend läuft auf PHP 8.x ohne Framework, das Frontend auf jQuery und Vanilla-JS, Tests gibt es bisher wenige. Bis Ende 2027 stellen wir schrittweise auf Symfony um, das Frontend wird auf React vereinheitlicht. Der Plan steht, es fehlt die Kapazität.  Du entwickelst Features, pflegst und modernisierst den bestehenden Code, führst Code-Reviews durch und baust die Testabdeckung aus. Dabei triffst du eigenständig technische Entscheidungen im Arbeitsalltag. Außerdem begleitest du ",
+      "postedAt": 1798539608,
+      "score": 22,
+      "reasons": [
+        "title: frontend",
+        "title: react",
+        "skill: react",
+        "skill: git",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-full-stack-developer-php-symfony-berlin-419864",
+      "source": "Arbeitnow",
+      "title": "Senior Full-Stack Developer (m/w/d) – PHP/Symfony",
+      "company": "Girona Softwareentwicklung GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/girona-softwareentwicklung-gmbh/senior-full-stack-developer-php-symfony-berlin-419864",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/girona-softwareentwicklung-gmbh/senior-full-stack-developer-php-symfony-berlin-419864",
+      "tags": [
+        "Software Development"
+      ],
+      "description": " Der Plan steht: Jetzt fehlst du. Bring unsere Software von Legacy-PHP auf Symfony und React.  Auf einen Blick  Stack: PHP 8.1 (Legacy) → Symfony · jQuery/Vanilla-JS → React · MySQL/MariaDB, SingleStore · Git, CI/CD  Deutsch: mindestens C1 (Voraussetzung)  Gehalt: 52.000–62.000 € brutto/Jahr, für außergewöhnliche Profile auch mehr · unbefristet, Vollzeit  Arbeitsmodell: hybrid, 3 Tage Büro / 2 Tage remote  Standort: Berlin-Zehlendorf, direkt am S-Bahnhof Zehlendorf (S1)  Die Rolle  Unser Produkt Konsentas läuft täglich in Bürgerämtern in ganz Deutschland, und es ist über viele Jahre gewachsen: Das Backend läuft auf PHP 8.x ohne Framework, das Frontend auf jQuery und Vanilla-JS, Tests gibt es bisher wenige. Bis Ende 2027 stellen wir schrittweise auf Symfony um, das Frontend wird auf React vereinheitlicht. Der Plan steht, es fehlt die Kapazität.  Du entwickelst Features, pflegst und modernisierst den bestehenden Code, führst Code-Reviews durch und baust die Testabdeckung aus. Dabei triffst du eigenständig technische Entscheidungen im Arbeitsalltag. Außerdem begleitest du unsere zwei Auszubildenden fachlich und nimmst gelegentlich an Kundenterminen teil.  Dein Profil   Erfahrung:  etw",
+      "postedAt": 1798536646,
+      "score": 22,
+      "reasons": [
+        "title: frontend",
+        "title: react",
+        "skill: react",
+        "skill: git",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-software-engineer-frontend-mobile-berlin-148171",
+      "source": "Arbeitnow",
+      "title": "(Senior) Software Engineer — Frontend (Mobile)",
+      "company": "Forteil GmbH - bonify",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/forteil-gmbh-bonify/senior-software-engineer-frontend-mobile-berlin-148171",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/forteil-gmbh-bonify/senior-software-engineer-frontend-mobile-berlin-148171",
+      "tags": [
+        "Software Development"
+      ],
+      "description": " About us \n Join bonify, Germany’s leading platform for credit scoring and financial management. We are on a mission to revolutionize the FinTech industry and make the credit score and financial data available and transparent for our users. \n We are looking for Frontend Software Engineers (Mid-Level and Senior) to build great products and shape the evolution of our React Native mobile apps for iOS and Android, as well as our React-based web applications. \n This role goes beyond traditional frontend development. You will deliver new features, improve our mobile experience and contribute to the ongoing evolution of our applications, while keeping user needs in mind and taking ownership of solutions from development to release and beyond. \n While mobile development is at the core of your role, you will have the opportunity to contribute across the entire TypeScript-based stack, expand your technical expertise and collaborate closely with other disciplines. \n You will be part of an engineering culture that values ownership, clear communication, technical leadership and continuous learning, where pair programming and AI-assisted development are integral parts of our everyday work. \n You",
+      "postedAt": 1798540238,
+      "score": 21,
+      "reasons": [
+        "title: frontend",
+        "title: react",
+        "title: software engineer",
+        "skill: react"
+      ]
+    },
+    {
       "id": "remotive-1680495",
       "source": "Remotive",
       "title": "Remote Office Assistant",
@@ -188,6 +275,26 @@
       ]
     },
     {
+      "id": "arbeitnow-senior-full-stack-developer-berlin-18735",
+      "source": "Arbeitnow",
+      "title": "Senior Full-Stack Developer (m/w/d)",
+      "company": "Probatix Health GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/probatix-health-gmbh/senior-full-stack-developer-berlin-18735",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/probatix-health-gmbh/senior-full-stack-developer-berlin-18735",
+      "tags": [
+        "Software Development"
+      ],
+      "description": " Du verantwortest unsere Plattform Ende-zu-Ende, von der Architektur bis zum Betrieb, mit Symfony 7 und React. Vollzeit, hybrid in Berlin.  Werde Teil der Probatix Health GmbH und baue mit uns die Zukunft der Labordiagnostik.  Wir suchen jemanden, der unsere Plattform nicht nur baut, sondern verantwortet – Ende-zu-Ende, von Architektur bis Betrieb. Wenn du Ownership lebst, in einem agilen Setup wirkst und echten Impact willst, bist du richtig.   Deine Aufgaben     Feature-Entwicklung & Plattform-Ausbau: Symfony 7 (Backend) und React (Frontend), PHP 8, saubere Architektur, klare Schnittstellen.    Skalierung & Performance: belastbare, performante Services konzipieren und produktionsreif ausrollen.    Integrationen: API Platform, Mirth Connect, HL7, FHIR – sichere, robuste Datenflüsse.    End-to-End-Ownership: von Planung über Implementierung, CI/CD, Testing und Deployment bis zum Betrieb.    DevOps & Infrastruktur: Containerisierung (Docker), Orchestrierung (z. B. Kubernetes), Cloud (AWS/GCP), Infrastructure as Code (z. B. Terraform), Observability (Logs, Metrics, Tracing), Alerting und Incident-Handling.    Security & Reliability: Least-Privilege, Secrets-Management, Hardening, Bac",
+      "postedAt": 1798543854,
+      "score": 15,
+      "reasons": [
+        "title: frontend",
+        "title: react",
+        "skill: react"
+      ]
+    },
+    {
       "id": "arbeitnow-senior-net-developer-luzern-308479",
       "source": "Arbeitnow",
       "title": "Senior .NET Developer",
@@ -208,18 +315,40 @@
       ]
     },
     {
-      "id": "arbeitnow-staff-software-engineer-security-london-479062",
+      "id": "arbeitnow-remote-senior-data-engineer-data-platform-analytics-based-in-germany-222907",
       "source": "Arbeitnow",
-      "title": "Staff Software Engineer - Security",
-      "company": "Flow Engineering",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/flow-engineering/staff-software-engineer-security-london-479062",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/flow-engineering/staff-software-engineer-security-london-479062",
+      "title": "Senior Data Engineer - Data Platform & Analytics (m/f/x) - Based in Germany",
+      "company": "Cara Care",
+      "location": "Germany · Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/cara-care/remote-senior-data-engineer-data-platform-analytics-based-in-germany-222907",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/cara-care/remote-senior-data-engineer-data-platform-analytics-based-in-germany-222907",
       "tags": [
-        "Engineering"
+        "Health",
+        "Wellness and Fitness",
+        "Remote"
       ],
-      "description": "  About Flow   Flow Engineering is an AI-native requirements platform for modern engineering organizations, enabling hardware teams to collaborate with AI agents to design, validate, and evolve complex systems with speed and rigor.   About the role   Our customers in defense, aerospace and more trust us with sensitive systems requirements. That means security is a first-order part of the product, so we’re looking for a Staff Software Engineer to own it.  This is our first dedicated security hire, so you'll define the security architecture, harden the platform, and build out the compliance posture. Since LLMs and agentic workflows sit at the center of what we do, you'll also lead how we secure them.   What you'll do     Own security architecture across the platform: threat modeling, secure design reviews, and the standards we build against.    Harden the full stack, from application security to cloud infrastructure (identity, network, secrets), tenant isolation, and data protection.    Drive SOC 2 and get us ready for the certifications defense and aerospace customers ask about, including export control and ITAR.    Secure our AI and agentic systems: prompt injection, data leaking t",
-      "postedAt": 1798407618,
+      "description": " Cara Care, a digital health company backed by Bayer AG, is on a mission to improve people’s digestive health through technology. As we expand our product portfolio and modernize our platform, we’re looking for a versatile, pragmatic, and forward-thinking  Senior Data Engineer - Data Platform &amp; Analytics (m/w/x)  who is excited about leveraging AI and emerging technologies to shape the future of digital health.    Your Role  As a Data Engineer, you will take  ownership of building and continuously evolving our central data platform .  You will   create the technical foundation to better understand our products, optimize business processes, evaluate marketing performance, and identify sustainable growth opportunities.   This role combines Data Engineering, Software Engineering, and Business Analytics. Beyond processing existing data, you will actively shape how data is collected, integrated, and utilized across our technical ecosystem.    Your Responsibilities  Data Platform &amp; Architecture   Take ownership of  building, operating, and continuously evolving our central data platform.    Design and implement a scalable, secure,  and maintainable data architecture.   Develop an",
+      "postedAt": 1798525219,
+      "score": 13,
+      "reasons": [
+        "title: software engineer",
+        "skill: git",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-staff-software-engineer-full-stack-london-248900",
+      "source": "Arbeitnow",
+      "title": "Staff Software Engineer - Full-Stack",
+      "company": "Deliveroo",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/staff-software-engineer-full-stack-london-248900",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/staff-software-engineer-full-stack-london-248900",
+      "tags": [
+        "Engineering (Ads)"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;Our Global Structure&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;br&gt;Deliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt. Together, we’re unlocking new possibilities as one global team.&lt;/p&gt;&lt;/div&gt;&lt;h1&gt;Staff Software Engineer - Full Stack&lt;/h1&gt;&lt;p&gt;Join us in our mission to transform the way people shop and eat, where impact, innovation and growth drive everything we do. Our Engineering teams tackle complex technical challenges across a global, three-sided marketplace, building and scaling systems that serve millions of customers, riders and partners every day.&lt;/p&gt;&lt;p&gt;From real-time logistics to resilient infrastructure and marketplace optimisation, we design, build and operate technology that powers Deliveroo’s growth at scale.&lt;/p&gt;&lt;p&gt;We’re looking for a &lt;strong&gt;Staff Software Engineer - Full Stack&lt;/strong&gt; to join our &lt;strong&gt;London&lt;/strong&gt; team&lt;strong&gt; (hybrid, 3 days from the office)&l",
+      "postedAt": 1798538122,
       "score": 12,
       "reasons": [
         "title: software engineer",
@@ -265,21 +394,61 @@
       ]
     },
     {
-      "id": "arbeitnow-senior-full-stack-engineer-ai-security-paris-149816",
+      "id": "arbeitnow-remote-product-engineer-germany-275520",
       "source": "Arbeitnow",
-      "title": "Senior Full Stack Engineer | AI & Security",
-      "company": "Escape",
-      "location": "Paris Office",
-      "url": "https://www.arbeitnow.fr/jobs/companies/escape/senior-full-stack-engineer-ai-security-paris-149816",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/escape/senior-full-stack-engineer-ai-security-paris-149816",
+      "title": "Product Engineer",
+      "company": "Reversinglabs",
+      "location": "Germany · Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/reversinglabs/remote-product-engineer-germany-275520",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/reversinglabs/remote-product-engineer-germany-275520",
       "tags": [
-        "Tech"
+        "Research",
+        "Computer Software",
+        "Remote"
       ],
-      "description": " Senior Full-Stack Engineer (Product &amp; Platform) • Paris Office    Location: Paris (75002), 2 days remote per week    Company: Escape : Leading AI Cybersecurity    Compensation: €75–90k base + 0.05% BSPCE depending on seniority and scope     Total Engineering Team at Escape: 21 Engineers, 4 Technical Leads, 4 Squads        About Escape    Escape is offensive security for the teams that are 100x outnumbered. We build AI agents that find and exploit vulnerabilities in modern applications, APIs, and microservices: the way a real attacker would, but at the speed of a CI pipeline.  We're a Y Combinator W23 company. We just closed an $18M Series A in March 2026 led by Balderton Capital (with Uncorrelated Ventures, IRIS, and YC following on). Our customers and partners include Zoom, Schibsted, Wiz, Pandadoc, and a growing list of teams who've stopped pretending annual pen tests are enough. We're 40 people split between Paris and NYC, scaling to 80 in the next 12 months.  The product surface is real: ASM, business-logic-aware DAST, and AI Pentesting GA-ing this year. The competitive thesis is that LLMs collapsed the cost of offensive engineering by 1000x, and the companies that ship th",
-      "postedAt": 1798375215,
+      "description": "   At ReversingLabs, we provide the world’s largest threat intelligence repository to protect software development and power advanced security solutions, keeping leading cybersecurity organizations and Fortune 500 enterprises informed and ahead of threats. Only ReversingLabs delivers the software package analysis speed and depth needed to protect against software supply chain risk.  Our vision: arm every company with end-to-end insights so development releases securely, IT purchases safely, and the SOC can detect, isolate, and respond.  Your future role as a Senior Software Engineer is extremely important for the success of our solution – a  spectra.assure  platform for software assurance. This is a game-changing opportunity.  Our company is at the forefront of innovation, with many aspects built from scratch, fostering an engineering-driven approach. We prioritize developer experience and the development of high-quality, well-documented, and tested code within our Research organization.&nbsp; We use AI coding tools every day, and we expect you to use them well.  You and your teammates will work on developing a scalable and resilient SaaS platform. You will also be able to directly",
+      "postedAt": 1798514414,
       "score": 10,
       "reasons": [
-        "title: full stack",
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-remote-senior-software-engineer-database-query-performance-smithdb-261772",
+      "source": "Arbeitnow",
+      "title": "Senior Software Engineer,  Database Query Performance (SmithDB)",
+      "company": "LangChain",
+      "location": "Remote · Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/langchain/remote-senior-software-engineer-database-query-performance-smithdb-261772",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/langchain/remote-senior-software-engineer-database-query-performance-smithdb-261772",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "  About Us   At LangChain, our mission is to enable every company to own its intelligence. We believe agents will transform how companies operate, and we're building the foundation to make that future possible. Our open-source harnesses and LangSmith platform give developers and enterprises the infrastructure to run, improve, and govern agents at scale.  We've raised $460M to date, with our most recent funding round valuing the company at $3B, backed by leading investors including Sequoia, Benchmark, IVP, and CapitalG. As we continue to expand our platform and tackle some of the hardest challenges in agent engineering, every team member has the opportunity to make a meaningful impact and help shape both our technology and the future of the industry.  More than 7,000 organizations rely on LangSmith, from fast-growing startups to Fortune 500 enterprises, including NVIDIA, Bridgewater, LinkedIn, Workday, and Rippling. We're just getting started on making high-performing agents easier to build and manage at scale.     About the Role   SmithDB is LangChain's database team. Only a handful of companies build their own database, and we're one of them.  We build the storage and query layer ",
+      "postedAt": 1798494014,
+      "score": 10,
+      "reasons": [
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-staff-software-engineer-464559",
+      "source": "Arbeitnow",
+      "title": "Staff Software Engineer",
+      "company": "Tenableinc",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.fr/jobs/companies/tenableinc/staff-software-engineer-464559",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/tenableinc/staff-software-engineer-464559",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;Who is Tenable?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Tenable® is the exposure management company, helping organizations understand and reduce cyber risk across an increasingly complex, AI-driven attack surface. The Tenable One platform combines exposure intelligence with agentic AI designed to uncover what matters, prioritize real risk and close critical exposures at machine speed. Learn more at&lt;a href=&quot;http://tenable.com/&quot;&gt; tenable.com&lt;/a&gt;.&amp;nbsp;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What makes Tenable such a great place to work?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Ask a member of our team and they’ll answer, “Our people!” We work together to build and innovate best-in-class cybersecurity solutions for our customers; all while creating a culture of belonging, respect, and excellence where we can be our best selves. When you’re part of our #OneTenable team, you can expect to partner with some of the most talented and passionate people in the industry, and have the support and resources you need to do work that truly matters. We deliver results that exceed expectations and we win together!&lt",
+      "postedAt": 1798494919,
+      "score": 10,
+      "reasons": [
+        "title: software engineer",
         "location: Remote"
       ]
     },
@@ -297,44 +466,6 @@
       ],
       "description": " Wir rekrutieren einen Software Test Engineer (m/w/d) für ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt.  Du testest im Sprint mit und verantwortest gleichzeitig die Teststrategie, das Testkonzept und die Testplanung. Du koordinierst die UAT mit dem Fachbereich und bringst Qualitätsstandards in ein Team, das seine Testing-Reife gerade aufbaut. Der Fokus liegt überwiegend auf manuellem Testing, mit der Möglichkeit, später in die Automatisierung hineinzuwachsen.     Must-have Anforderungen     Mehrjährige Erfahrung im Software-Testing in agilen Umgebungen, sicher im Testfalldesign und in der Erstellung von Testkonzepten    Erfahrung mit Azure DevOps (Boards, Test Plans) oder Jira Xray    Erfahrung im Testing konfigurierter Business-Plattformen, idealerweise Dynamics 365 (CE/CRM) oder Power Platform    Sehr gutes Deutsch und fliessendes Englisch       Nice-to-have Anforderungen     ISTQB Zertifizierung    Kenntnisse in Power Platform oder Azure       Das erwartet dich     Flexibler Homeoffice-Anteil, du entscheidest frei, ob du von zu Hause oder im Büro arbeites",
       "postedAt": 1798363890,
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-software-engineer-281146",
-      "source": "Arbeitnow",
-      "title": "Senior Software Engineer",
-      "company": "Redwoodsoftware",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.nl/jobs/companies/redwoodsoftware/senior-software-engineer-281146",
-      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/redwoodsoftware/senior-software-engineer-281146",
-      "tags": [
-        "Engineering"
-      ],
-      "description": "&lt;p&gt;&lt;strong&gt;&lt;em&gt;OUR MISSION&lt;/em&gt;&lt;/strong&gt;&lt;strong&gt;&lt;em&gt;&lt;br&gt;&lt;/em&gt;&lt;/strong&gt;&lt;strong&gt;At Redwood, we empower our customers with lights-out automation for their mission-critical business processes with industry leading products and platforms developed through an AI-Driven Software Development Life Cycle.&lt;/strong&gt;&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;strong&gt;&lt;em&gt;ABOUT US&lt;/em&gt;&lt;/strong&gt;&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;Redwood Software is the leading orchestration platform for the autonomous enterprise, driving business transformation at the lowest total cost of ownership. Redwood empowers organizations to intelligently automate and orchestrate mission-critical business and IT processes across complex ERP, hybrid cloud, data and emerging agentic AI systems. Through its SaaS-first automation fabric—with AI embedded across the automation lifecycle—Redwood accelerates the path to autonomous operations. Backed by 30 years of experience and trusted by more than 50% of the Fortune 50, Redwood helps organizations unlock human potential to focus on innovation, gr",
-      "postedAt": 1798268122,
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-principal-software-engineer-110780",
-      "source": "Arbeitnow",
-      "title": "Principal Software Engineer",
-      "company": "Redwoodsoftware",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.nl/jobs/companies/redwoodsoftware/principal-software-engineer-110780",
-      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/redwoodsoftware/principal-software-engineer-110780",
-      "tags": [
-        "Engineering"
-      ],
-      "description": "&lt;p&gt;&lt;strong&gt;&lt;em&gt;OUR MISSION&lt;/em&gt;&lt;/strong&gt;&lt;strong&gt;&lt;em&gt;&lt;br&gt;&lt;/em&gt;&lt;/strong&gt;&lt;strong&gt;At Redwood, we empower our customers with lights-out automation for their mission-critical business processes with industry leading products and platforms developed through an AI-Driven Software Development Life Cycle.&lt;/strong&gt;&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;strong&gt;&lt;em&gt;ABOUT US&lt;/em&gt;&lt;/strong&gt;&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;Redwood Software is the leading orchestration platform for the autonomous enterprise, driving business transformation at the lowest total cost of ownership. Redwood empowers organizations to intelligently automate and orchestrate mission-critical business and IT processes across complex ERP, hybrid cloud, data and emerging agentic AI systems. Through its SaaS-first automation fabric—with AI embedded across the automation lifecycle—Redwood accelerates the path to autonomous operations. Backed by 30 years of experience and trusted by more than 50% of the Fortune 50, Redwood helps organizations unlock human potential to focus on innovation, gr",
-      "postedAt": 1798268122,
       "score": 10,
       "reasons": [
         "title: software engineer",
@@ -442,77 +573,22 @@
       ]
     },
     {
-      "id": "arbeitnow-finance-accounting-manager-stuttgart-392795",
+      "id": "arbeitnow-founding-engineer-london-160822",
       "source": "Arbeitnow",
-      "title": "Finance & Accounting Manager (m/f/d)",
-      "company": "Sereact GmbH",
-      "location": "Stuttgart Schockenriedstr. 17",
-      "url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/finance-accounting-manager-stuttgart-392795",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/finance-accounting-manager-stuttgart-392795",
+      "title": "Founding Engineer",
+      "company": "True Talent Solutions Partners",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/founding-engineer-london-160822",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/founding-engineer-london-160822",
       "tags": [
-        "Business Operations"
+        "Client Roles"
       ],
-      "description": "  Finance &amp; Accounting Manager (m/f/d)   Building a finance function from zero is rare — doing it at a fast-growing robotics AI company is rarer. Sereact is scaling internationally (Germany, US, Switzerland), and our Director Accounting is looking for a smart early hire to build our finance function together: processes, systems, and standards, from day one. You'll work directly with leadership and help take the group through its first statutory audit. Based on-site at our Stuttgart headquarters.   Who We Are   Sereact builds AI that lets robots sense, reason, and act in the real world — in warehouses and factories. Our mission is to redefine how physical work gets done, and we're looking for curious, bold people who want to make a real difference.   Overview   Working side by side with our Director Accounting, you'll help bring bookkeeping in-house, help shape our finance systems setup (including how we use Odoo alongside DATEV), and get us ready for our first statutory audit — working closely with the founders and our external tax and audit partners. We value people who work independently, take initiative, and build rather than wait for the perfect setup.   Your Responsibiliti",
-      "postedAt": 1798429212,
+      "description": " About the Role  Join an engineering team building AI solutions for commercial insurance. This full-stack, client-facing role combines deploying AI agents with improving the core platform based on what you learn in the field.  What You'll Do    Work alongside client teams to understand their workflows, conduct user interviews, and identify product needs.    Own client deployments end to end, building AI agents, data models, and user interfaces.    Develop account roadmaps and help extend deployments across client organisations.    Move between client work and platform engineering, shipping core features to address gaps found during deployments.    Improve deployment efficiency, including by building agents with MCP.    What We're Looking For    At least 2 years of full-stack engineering experience, with experience at an early-stage or high-growth startup.    Experience taking products from idea to delivery, gathering client input, and iterating on changes.    Comfort working directly with clients as well as doing deep platform engineering.    Experience with Python, AWS, SQL, and React.    Background in AI, machine learning, backend engineering, or commercial insurance is useful.  ",
+      "postedAt": 1798494015,
       "score": 9,
       "reasons": [
         "title: react",
         "skill: react"
-      ]
-    },
-    {
-      "id": "arbeitnow-staff-software-engineer-cloud-platform-bolton-352683",
-      "source": "Arbeitnow",
-      "title": "Staff Software Engineer, Cloud Platform",
-      "company": "Samsara",
-      "location": "Bolton, England, United Kingdom",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/samsara/staff-software-engineer-cloud-platform-bolton-352683",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/samsara/staff-software-engineer-cloud-platform-bolton-352683",
-      "tags": [],
-      "description": "    Who we are   \n  Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing — and we are excited to help digitally transform their operations at scale.  \n  Working at Samsara means you'll help define the future of physical operations and be on a team that's shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you'll have the autonomy and support to make an impact as we build for the long term.    As a  Staff Engineer  in the Infrastructure org, you will help evolve the cloud foundations behind every Samsara product. Your goal will be to red",
-      "postedAt": 1798447529,
-      "score": 9,
-      "reasons": [
-        "title: software engineer",
-        "skill: git"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-data-scientist-london-29301",
-      "source": "Arbeitnow",
-      "title": "Senior Data Scientist",
-      "company": "ocadogroup",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ocadogroup/senior-data-scientist-london-29301",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/ocadogroup/senior-data-scientist-london-29301",
-      "tags": [
-        "Data - Logistics and Supply Chain"
-      ],
-      "description": "&lt;p&gt;&lt;iframe src=&quot;https://www.youtube.com/embed/bY0nNPT75xY&quot; width=&quot;560&quot; height=&quot;314&quot;&gt;&lt;/iframe&gt;&lt;/p&gt;\n&lt;p data-path-to-node=&quot;0&quot;&gt;&lt;strong data-path-to-node=&quot;0&quot; data-index-in-node=&quot;0&quot;&gt;Senior Data Scientist | Autoplanner, Logistics &amp;amp; Supply Chain | Hybrid Working | London, Old Street&lt;/strong&gt;&lt;/p&gt;\n&lt;p data-path-to-node=&quot;1&quot;&gt;&lt;strong data-path-to-node=&quot;1&quot; data-index-in-node=&quot;0&quot;&gt;Introduction:&lt;/strong&gt;&lt;/p&gt;\n&lt;p data-path-to-node=&quot;1&quot;&gt;We are Ocado Group, and we&#39;re bringing world-class automation to online grocery. Our Ocado Smart Platform (OSP) combines cutting-edge robotics, AI, and IoT within our advanced CFCs (Customer Fulfilment Centres). We&#39;ve mastered the single pick, transforming online delivery for our global partners. Join us and be part of a team pushing the boundaries of retail technology.&lt;/p&gt;\n&lt;p id=&quot;p-rc_a6998b251f688b67-29&quot; data-path-to-node=&quot;2&quot;&gt;&lt;span data-path-to-node=&quot;2,0&quot;&gt;&lt;strong data-path-to-node=&quot;2,0&quot; data-index-in-node=&quot;0&quot;",
-      "postedAt": 1798397740,
-      "score": 9,
-      "reasons": [
-        "title: node",
-        "skill: node"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-frontend-engineer-technical-lead-amsterdam-192036",
-      "source": "Arbeitnow",
-      "title": "Senior Frontend Engineer / Technical Lead",
-      "company": "Athora Netherlands",
-      "location": "Amsterdam, Noord-Holland, Nederland",
-      "url": "https://www.arbeitnow.nl/jobs/companies/athora-netherlands/senior-frontend-engineer-technical-lead-amsterdam-192036",
-      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/athora-netherlands/senior-frontend-engineer-technical-lead-amsterdam-192036",
-      "tags": [
-        "Technology"
-      ],
-      "description": " Wil jij niet alleen bouwen aan frontendoplossingen, maar ook richting geven aan hoe we onze websites en digitale platformen de komende jaren ontwikkelen?  Wat je over ons moet weten?  Wij zijn Athora Netherlands, een verzekeringsbedrijf met de bekende merken Zwitserleven en Reaal. Wij houden ons voornamelijk bezig met pensioenen en levensverzekeringen op de Nederlandse markt. Dat doen wij als onderdeel van een Europese groep met vestigingen in Ierland, het Verenigd Koninkrijk, België, Duitsland en Italië. Wij zijn een sterk bedrijf met ruim één miljoen klanten en wij willen de komende jaren doorgroeien tot een van de belangrijkste spelers in de snel veranderende pensioenmarkt. Daarom zoeken wij mensen die niet terugdeinzen voor verandering, die van aanpakken weten, die de ambitie hebben om resultaten neer te zetten en die daarom het beste uit zichzelf en hun team weten te halen. Slimmer samen, noemen wij dat.  Wat ga je doen?  Voor ons Websites &amp; Portals Platform team zoeken we een ervaren frontend engineer die technisch leiderschap combineert met sterke hands-on kennis van Angular. Iemand die vooruitkijkt, een frontend visie en roadmap kan neerzetten en andere teams kan meene",
-      "postedAt": 1798277493,
-      "score": 9,
-      "reasons": [
-        "title: frontend",
-        "skill: git"
       ]
     }
   ]

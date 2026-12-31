@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-30T12:34:20.421Z",
+  "scannedAt": "2026-12-31T12:53:23.945Z",
   "profileHeadline": "Software developer open to remote and Kenya-based roles",
   "sourceErrors": [],
   "count": 23,
@@ -51,6 +51,72 @@
       ]
     },
     {
+      "id": "remoteok-1139578",
+      "source": "RemoteOK",
+      "title": "Founding Software Engineer",
+      "company": "Neuroscale AI",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+      "tags": [
+        "dev",
+        "design",
+        "saas",
+        "react",
+        "redis",
+        "hr",
+        "sys admin",
+        "infosec",
+        "exec",
+        "technical",
+        "recruiter",
+        "customer support",
+        "marketing",
+        "web dev",
+        "javascript",
+        "typescript",
+        "api",
+        "engineer",
+        "digital nomad"
+      ],
+      "description": " About Neuroscale  Neuroscale is building Arbi, the AI recruiting platform: one system for an entire talent organization, from first touch to hired. Jobs and career pages, applications, sourcing and contact enrichment, sequences, interviews and AI interviews, meetings and a notetaker, all run by AI agents that work across every step. Teams run Arbi as their ATS or CRM, or sync the ATS they already have and use Arbi alongside it.  We're backed by top operators and investors, and we're growing fast. Our momentum is helped by blue-chip partners and programs, including our active DoD SBIR Phase II award and contract.  We're hiring Founding Software Engineers to build the agentic infrastructure that will re-write the laws of recruiting as we know it today.    The Role  You'll work on things that sit at the center of Arbi.  AI Matching. Arbi captures a huge amount of signal: candidate profiles, jobs, applications, interviews, outreach, and how recruiters and hiring managers actually decide. You'll turn that into agentic recruiting systems that surface strong matches between candidates, companies and recruiters, across hundreds of millions of profiles, and that get better with every hire.",
+      "postedAt": "2026-12-29T16:01:06+00:00",
+      "score": 33,
+      "reasons": [
+        "title: react",
+        "title: javascript",
+        "title: software engineer",
+        "skill: javascript",
+        "skill: react",
+        "skill: git",
+        "location: Remote",
+        "posted this week"
+      ]
+    },
+    {
+      "id": "arbeitnow-applikationsentwickler-zurich-151634",
+      "source": "Arbeitnow",
+      "title": "Applikationsentwickler",
+      "company": "Callista Group AG",
+      "location": "Zürich, Zürich, Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/callista-group-ag/applikationsentwickler-zurich-151634",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/callista-group-ag/applikationsentwickler-zurich-151634",
+      "tags": [
+        "Software Engineering"
+      ],
+      "description": " Für die Weiterentwicklung der Research-Landschaft bei einer Schweizer Bank suchen wir einen erfahrenen Java-Full-Stack-Entwickler. Das Investment Research liefert fundamentale Erkenntnisse für die Kundschaft und ist ein wesentlicher Teil der Wertschöpfungskette in Brokerage und Kapitalmarkt. Als Teil eines DevOps-Teams entwickelst du die Webapplikationen rund um Erstellung, Verwaltung und Verteilung von Research-Publikationen weiter und stellst deren Betrieb sicher. Dabei arbeitest du in einer agilen Organisation nach SAFe eng mit Research-Analysten, Product Ownern, SaaS-Anbietern und weiteren IT-Teams zusammen.     Aufgaben       Neu- und Weiterentwicklung sowie Wartung von Webapplikationen im Frontend mit TypeScript, Angular, Node.js, HTML5 und CSS3    Entwicklung im Backend mit Java, Spring Boot, Hibernate/JPA, Oracle, SQL und XPath    Analyse, Spezifikation und Umsetzung von Anforderungen, von der Idee bis zum Lösungsvorschlag    Testing inkl. Testautomatisierung und Einführung neuer Funktionalitäten im agilen Vorgehen (Scrum/SAFe), gemeinsam mit Product Owner, Projektleitung und Fachbereich    Betriebs- und Anwendersupport für Research-Analysten sowie für Redaktionsplattform,",
+      "postedAt": 1798677094,
+      "score": 27,
+      "reasons": [
+        "title: frontend",
+        "title: software engineer",
+        "title: node",
+        "skill: html",
+        "skill: css",
+        "skill: node"
+      ]
+    },
+    {
       "id": "remotive-2069746",
       "source": "Remotive",
       "title": "Tech Lead Full-Stack Rails Engineer",
@@ -98,77 +164,6 @@
       ]
     },
     {
-      "id": "remotive-2091165",
-      "source": "Remotive",
-      "title": "Full-Stack Developer",
-      "company": "Fluence International, Inc.",
-      "location": "Worldwide",
-      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
-      "applyUrl": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
-      "tags": [
-        "admin",
-        "api",
-        "AWS",
-        "backend",
-        "cloud",
-        "docker",
-        "frontend",
-        "fullstack",
-        "javascript",
-        "react",
-        "security",
-        "UI/UX",
-        "AI/ML",
-        "automation",
-        "documentation",
-        "healthcare",
-        "Typescript ",
-        "web applications",
-        "SOLID",
-        "JSON",
-        "serverless",
-        "next.js",
-        "github",
-        "REST",
-        "mental health",
-        "BaaS",
-        "datadog"
-      ],
-      "description": "  We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You’ll work closely with and report to our Senior AI &amp; Design Lead to turn product requirements into robust, secure, and well-documented applications, as well as maintain existing ones.  \n  What you’ll do  \n \n \n  Build and maintain full-stack web applications using   React   and   Next.js  .  \n \n \n  Architect reliable, performant backends and APIs; familiarity with   AWS   (Lambda, ECS/Fargate, API Gateway, RDS/DynamoDB, S3, CloudFront, Cognito, etc.) is important. AWS Bedrock and AWS CloudTrail experience is a plus.  \n \n \n  Implement secure authentication, authorization, and role-based access for clinician, admin, and other user workflows.  \n \n \n  Design data models and flows with privacy, auditability, and regulatory considerations in mind.  \n \n \n  Integrate with internal and external APIs and third-party services used in our B2B stack.  \n \n \n  Experience with LLM/AI features in production (guardrails, logging, security considerations).  \n \n \n  Implement loggin",
-      "postedAt": "2026-11-29T18:56:57",
-      "score": 27,
-      "reasons": [
-        "title: frontend",
-        "title: react",
-        "title: javascript",
-        "skill: javascript",
-        "skill: react",
-        "skill: git"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-full-stack-developer-php-symfony-berlin-172357",
-      "source": "Arbeitnow",
-      "title": "Senior Full-Stack Developer (m/w/d) – PHP/Symfony – Berlin",
-      "company": "MRP My Recruitment Partners Ltd.",
-      "location": "Berlin, Brandenburg, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/mrp-my-recruitment-partners-ltd/senior-full-stack-developer-php-symfony-berlin-172357",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/mrp-my-recruitment-partners-ltd/senior-full-stack-developer-php-symfony-berlin-172357",
-      "tags": [
-        "Girona"
-      ],
-      "description": "  Senior Full-Stack Developer (m/w/d) – PHP/Symfony – Berlin     Der Plan steht: Jetzt     fehlst du. Bring unsere Software von Legacy-PHP auf Symfony und React.        Auf einen Blick        Stack:   PHP 8.1 (Legacy) → Symfony · jQuery/Vanilla-JS → React · MySQL/MariaDB, SingleStore · Git, CI/CD      Deutsch:   mindestens C1 (Voraussetzung)      Gehalt:   52.000–62.000 € brutto/Jahr, für außergewöhnliche Profile auch mehr · unbefristet, Vollzeit      Arbeitsmodell:   hybrid, 3 Tage Büro / 2 Tage remote      Standort:   Berlin-Zehlendorf, direkt am S-Bahnhof Zehlendorf (S1)        Die Rolle    Unser Produkt Konsentas läuft täglich in Bürgerämtern in ganz Deutschland, und es ist über viele Jahre gewachsen: Das Backend läuft auf PHP 8.x ohne Framework, das Frontend auf jQuery und Vanilla-JS, Tests gibt es bisher wenige. Bis Ende 2027 stellen wir schrittweise auf Symfony um, das Frontend wird auf React vereinheitlicht. Der Plan steht, es fehlt die Kapazität.  Du entwickelst Features, pflegst und modernisierst den bestehenden Code, führst Code-Reviews durch und baust die Testabdeckung aus. Dabei triffst du eigenständig technische Entscheidungen im Arbeitsalltag. Außerdem begleitest du ",
-      "postedAt": 1798624311,
-      "score": 22,
-      "reasons": [
-        "title: frontend",
-        "title: react",
-        "skill: react",
-        "skill: git",
-        "location: Remote"
-      ]
-    },
-    {
       "id": "remotive-1680495",
       "source": "Remotive",
       "title": "Remote Office Assistant",
@@ -209,58 +204,19 @@
       ]
     },
     {
-      "id": "arbeitnow-full-stack-software-engineer-ai-finance-agent-germany-38935",
+      "id": "arbeitnow-remote-senior-cloud-software-engineer-bonn-122405",
       "source": "Arbeitnow",
-      "title": "Full Stack Software Engineer - AI Finance Agent",
-      "company": "Bjak",
-      "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/bjak/full-stack-software-engineer-ai-finance-agent-germany-38935",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/bjak/full-stack-software-engineer-ai-finance-agent-germany-38935",
+      "title": "Senior Cloud Software Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice · Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-122405",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-122405",
       "tags": [
-        "Engineering"
+        "Customer Cluster Defense & Public Security",
+        "Remote"
       ],
-      "description": "  About BJAK   The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.  Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.  Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.  We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few.  If you're this person, we'd love to talk to you.      The Role   We are looking for full stack engineers to build fast across BJAK's AI Finance Agent.  This role is for product-minded eng",
-      "postedAt": 1798612811,
-      "score": 16,
-      "reasons": [
-        "title: software engineer",
-        "title: full stack",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-account-executive-296480",
-      "source": "Arbeitnow",
-      "title": "Account Executive",
-      "company": "Zone & Co",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/zone-co/account-executive-296480",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/zone-co/account-executive-296480",
-      "tags": [
-        "Direct Sales"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Zone &amp;amp; Company Software Consulting LLC (“Zone”) is the ERP-native AI platform for financial operations, purpose-built for organizations running on Oracle NetSuite. We are redefining how finance teams operate by delivering an AI-powered system that automates, connects, and scales financial workflows directly within the ERP.&lt;/p&gt;\n&lt;p&gt;As the AI operating system for finance teams in NetSuite, Zone enables more than 4,500 customers worldwide to run smarter, faster, and with greater accuracy. Our platform spans the full financial lifecycle, including Quote-to-Cash, Procure-to-Pay, Treasury, Payroll Management, and Record-to-Report, eliminating manual processes and unlocking real-time financial intelligence.&lt;/p&gt;\n&lt;p&gt;By embedding intelligence directly into NetSuite, Zone helps finance teams move beyond reactive work to proactive, strategic impact. Learn more at&lt;a href=&quot;http://www.zoneandco.com&quot;&gt; www.zoneandco.com&lt;/a&gt; or follow us on LinkedIn:&lt;a href=&quot;http://linkedin.com/company/zoneandco&quot;&gt; linkedin.com/company/zoneandco&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;&lt;h4&gt;&lt;strong&",
-      "postedAt": 1798570537,
-      "score": 13,
-      "reasons": [
-        "title: react",
-        "skill: react",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-software-engineer-c-net-jona-st-gallen-413492",
-      "source": "Arbeitnow",
-      "title": "Software Engineer (m/w/d) - C# & .Net",
-      "company": "Sitsgroup",
-      "location": "Jona, St. Gallen",
-      "url": "https://www.arbeitnow.ch/jobs/companies/sitsgroup/software-engineer-c-net-jona-st-gallen-413492",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/sitsgroup/software-engineer-c-net-jona-st-gallen-413492",
-      "tags": [
-        "Software Development"
-      ],
-      "description": "&lt;p&gt;Willst Du, dass Deine Arbeit eine echte Bedeutung &amp;amp; spürbare Auswirkung für uns als Gesellschaft hat? Hast Du Lust mit einem grossartigen Team eine sichere, digitale Zukunft aufzubauen? Das ist noch nicht alles – b&lt;span data-olk-copy-source=&quot;MessageBody&quot;&gt;ei uns erwarten Dich 40 Wochenarbeitsstunden mit flexiblen Arbeitszeiten und der Möglichkeit von Remote zu arbeiten.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;Du fühlst Dich angesprochen? Unser Team wächst stetig und wir suchen Dich als &lt;strong&gt;Software Engineer&lt;/strong&gt;&lt;strong&gt;&amp;nbsp;(m/w/d)&lt;/strong&gt; bevorzugt an unserem Standort&amp;nbsp;&lt;strong&gt;Jona &lt;/strong&gt;oder&lt;strong&gt; &lt;/strong&gt;alternativ &lt;strong&gt;Basel&lt;/strong&gt; mit der Option zum mobilen Arbeiten, um unsere Kunden gemeinsam bestmöglich zu beraten und zu unterstützen.&lt;/p&gt;\n&lt;h3&gt;&lt;span style=&quot;color: #dedc00;&quot;&gt;&lt;strong&gt;WAS DU BEI UNS MACHST&lt;/strong&gt;&lt;/span&gt;&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Konzeption, Entwicklung und Integration von Applikationen mit C# und .NET&lt;/li&gt;\n&lt;li&gt;Anforderungsaufnahme in enger Zusammenarbeit mit dem Product Manager&lt;/l",
-      "postedAt": 1798559750,
+      "description": " Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden einen Senior Cloud Software Engineer (m/w/d).      Projektstandort: Bonn/Nürnberg    Zeitraum:    8.Februar 2027 bis 30.Juni 2027    Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort    Wichtig: Remote-Arbeit nur in Deutschland möglich    Wichtig: Projektsprache in deutsch    Wichtig: Bereitschaft zur  SÜ2 nach § 9 SÜG Geheim/Sabotageschutz        DEINE MISSION   Bei unserem Kunden werden Anwendungen und Applikationen im Cloud Umfeld bearbeitet. Dazu gehört das Testing, Dokumentation und Erstellen von Schulungsmaterial.    Die Aufgaben im Detail:    Applikationen auf die ODC Cloud überführen und bereitstellen bzw. ausrollen    Erstellung von Test-Cases zum Überprüfen des automatischen Deployments und Validierung bestimmter Software-Features    Integration von Testcases in CI/CD-Pipelines in deklarativen Deployments mit Git und Helm Charts    Erprobung und Verbesserung von Open und Closed Sourc",
+      "postedAt": 1798710710,
       "score": 13,
       "reasons": [
         "title: software engineer",
@@ -269,23 +225,43 @@
       ]
     },
     {
-      "id": "arbeitnow-remote-senior-software-engineer-card-authorization-54063",
+      "id": "arbeitnow-remote-sps-software-engineer-industrieautomation-80-100-lenzburg-286179",
       "source": "Arbeitnow",
-      "title": "Senior Software Engineer, Card Authorization",
-      "company": "Lithic",
-      "location": "Remote - USA, Canada (British Columbia or Ontario), or Europe (Czech Republic, or Poland)",
-      "url": "https://www.arbeitnow.nl/jobs/companies/lithic/remote-senior-software-engineer-card-authorization-54063",
-      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/lithic/remote-senior-software-engineer-card-authorization-54063",
+      "title": "SPS-Software Engineer Industrieautomation 80-100% (m/w/x)",
+      "company": "Autexis AG",
+      "location": "Homeoffice · Remote",
+      "url": "https://www.arbeitnow.ch/jobs/companies/autexis-ag/remote-sps-software-engineer-industrieautomation-80-100-lenzburg-286179",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/autexis-ag/remote-sps-software-engineer-industrieautomation-80-100-lenzburg-286179",
       "tags": [
-        "Engineering"
+        "Process",
+        "Remote"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Lithic is the modern card issuing and processing platform empowering ambitious financial companies to build the future of payments.&lt;/p&gt;\n&lt;p&gt;Our infrastructure powers card programs for 100+ innovative clients, from fintechs reimagining credit and digital banking to platforms transforming disbursements and spend management. Companies like Mercury, Flex, and Novo rely on Lithic&#39;s developer-friendly APIs, direct network connections, and flawless reconciliation to launch and scale card programs in weeks, not years.&lt;/p&gt;\n&lt;p&gt;We&#39;re building a future where access to better financial products materially improves people&#39;s lives, free from the constraints of 30-year-old mainframes and legacy processors. We&#39;re proud to be backed by world-class investors who share that vision, including Bessemer Venture Partners, Index Ventures, Spark Capital, Stripes, and Mastercard, along with many others.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;We&#39;re a team of 180+ across 27 states and 7 countries, headquartered in New York City.&amp;nbsp;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;We are hiring a &lt;strong&gt;Senior Software Engineer&lt;/",
-      "postedAt": 1798581335,
+      "description": "  AUTEXIS automatisiert und digitalisiert Produktionsbetriebe und Dienstleistungsunternehmen. Die Kernkompetenzen liegen in Planung, Hardware-Software-Engineering und Services zur Stärkung der Wettbewerbsfähigkeit. Mit der «Digitale Factory Software Suite» optimieren wir Wertschöpfungsprozesse. Mit Fokus auf die Lebensmittel- und Getränkeindustrie, Energiewirtschaft, Transport- und Anlagenbaubranche ist AUTEXIS ein führender nationaler und internationaler Lösungsanbieter. Zusammen treiben wir die Automatisierung und Digitalisierung von Produktionsfirmen und Dienstleistungsunternehmen voran - deshalb brauchen wir dich!     Als  SPS-Software Engineer Industrieautomation &nbsp;betreust Du unsere Kunden von der Konzeption, der Implementierung, übers Testen bis hin zur Inbetriebnahme der Software und darüber hinweg.&nbsp;     DEINE AUFGABEN       KUNDENFOKUS &amp; KONZEPTION : Verstehe die Anforderungen unserer Kunden und entwickle innovative und passgenaue Konzepte.     PROJECT LEAD : Betreue unsere Kunden in kleinen Projektteams von der Konzeption über die Implementierung bis hin zur Inbetriebnahme und darüber hinaus.     SOFTWARE : Entwickle und optimiere Softwareprogramme im Bereich",
+      "postedAt": 1798645889,
       "score": 13,
       "reasons": [
         "title: software engineer",
         "skill: git",
         "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-full-stack-tech-lead-den-haag-370521",
+      "source": "Arbeitnow",
+      "title": "Full Stack Tech Lead",
+      "company": "LessonUp",
+      "location": "Den Haag, Zuid-Holland, Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/lessonup/full-stack-tech-lead-den-haag-370521",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/lessonup/full-stack-tech-lead-den-haag-370521",
+      "tags": [
+        "Tech"
+      ],
+      "description": "   About LessonUp     LessonUp is a leading platform and educational software-as-a-service (SaaS) for teachers. We equip teachers with a range of innovative tools and resources that help them to create engaging and effective learning experiences. Our mission is to empower teachers to create the most engaging, joyful, and effective learning moments. Our ambition is to support 1 million teachers worldwide and to make a positive impact on the education of the next generations.     About the role    As Full Stack Tech Lead, you'll own the technical design of large parts of LessonUp. You'll lead complex technical projects, mentor engineers and work closely with product and design. We welcome engineers whose depth is in either backend or frontend: you'll own architecture across the stack, and we'll lean on your specialty.        Full Stack Development:       Write code that sets the standard for the engineering team.      Work efficiently with AI coding agents and help the team do the same: delegate well-scoped work, review the output critically and stay accountable for what ships.      Design and build features end to end, from APIs, data models and services to user interfaces.      Kee",
+      "postedAt": 1798666299,
+      "score": 12,
+      "reasons": [
+        "title: frontend",
+        "title: full stack"
       ]
     },
     {
@@ -327,18 +303,18 @@
       ]
     },
     {
-      "id": "arbeitnow-android-software-engineer-germany-43215",
+      "id": "arbeitnow-salesforce-engineering-manager-paris-262145",
       "source": "Arbeitnow",
-      "title": "Android Software Engineer",
-      "company": "Bjak",
-      "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/bjak/android-software-engineer-germany-43215",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/bjak/android-software-engineer-germany-43215",
+      "title": "Salesforce Engineering Manager",
+      "company": "Pennylane SAS",
+      "location": "All France (remote)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/salesforce-engineering-manager-paris-262145",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/salesforce-engineering-manager-paris-262145",
       "tags": [
-        "Engineering"
+        "Tech"
       ],
-      "description": "  About BJAK   The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.  Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.  Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.  We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few.  If you're this person, we'd love to talk to you.      The Role   We are looking for Android engineers to build the native Android experience for BJAK's Android Software Engineer.  This ro",
-      "postedAt": 1798612811,
+      "description": " Pennylane is building the financial OS (Operating System) for European SMEs. A single source of truth for financial data, used on one side by entrepreneurs to run their business (invoicing and getting paid, paying suppliers and expense management, piloting cash and profitability) and on the other side by their accountant for bookkeeping and fiscal declarations.  Saving time to all entrepreneurs and accountants, helping them to make the right decisions and enabling 3rd parties to offer added-value personalised financial services.    We’ve launched in France and will expand to other markets in Continental Europe in the coming years. Our commercial website is thus in French only but the code is obviously documented in English and our tech team speaks English.  We’re product-led, growing fast, backed by strong investors and are starting to hire software engineers anywhere in Europe, to join our experienced remote-first engineering team.     👪 Team and context   At Pennylane, the CRM is not just a support function—it is a strategic pillar for our €100M+ ARR business. The CRM Engineering Manager will lead a growing team responsible for the design, evolution, and operational excellence ",
+      "postedAt": 1798688420,
       "score": 10,
       "reasons": [
         "title: software engineer",
@@ -346,79 +322,101 @@
       ]
     },
     {
-      "id": "arbeitnow-android-software-engineer-ai-finance-agent-germany-158209",
-      "source": "Arbeitnow",
-      "title": "Android Software Engineer - AI Finance Agent",
-      "company": "Bjak",
-      "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/bjak/android-software-engineer-ai-finance-agent-germany-158209",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/bjak/android-software-engineer-ai-finance-agent-germany-158209",
+      "id": "remoteok-1139589",
+      "source": "RemoteOK",
+      "title": "Sales Engineering Director - Emerging Markets",
+      "company": "Zscaler",
+      "location": "EMEA",
+      "url": "https://remoteOK.com/remote-jobs/remote-sales-engineering-director-emerging-markets-zscaler-1139589",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-sales-engineering-director-emerging-markets-zscaler-1139589",
       "tags": [
-        "Engineering"
+        "programming"
       ],
-      "description": "  About BJAK   The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.  Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.  Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.  We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few.  If you're this person, we'd love to talk to you.      The Role   We are looking for Android software engineers to build the native Android experience for BJAK's AI Finance Agent.  This ro",
-      "postedAt": 1798612811,
-      "score": 10,
+      "description": "  Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the worldâs largest in-line cloud security platform. \n We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the worldâs hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.     Role   \n  We are looking for a Sales Engineering Director to join our team. This is a remote role based in the UAE (Dubai). W",
+      "postedAt": "2026-12-30T05:22:13+00:00",
+      "score": 9,
       "reasons": [
-        "title: software engineer",
-        "location: Remote"
+        "skill: git",
+        "location: Remote",
+        "posted this week"
       ]
     },
     {
-      "id": "arbeitnow-backend-software-engineer-ai-finance-agent-germany-61475",
-      "source": "Arbeitnow",
-      "title": "Backend Software Engineer - AI Finance Agent",
-      "company": "Bjak",
-      "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/bjak/backend-software-engineer-ai-finance-agent-germany-61475",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/bjak/backend-software-engineer-ai-finance-agent-germany-61475",
+      "id": "remoteok-1139586",
+      "source": "RemoteOK",
+      "title": "Lead Salesforce Developer",
+      "company": "Fundingo",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-lead-salesforce-developer-fundingo-1139586",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-lead-salesforce-developer-fundingo-1139586",
       "tags": [
-        "Engineering"
+        "salesforce",
+        "dev",
+        "design",
+        "infosec",
+        "education",
+        "consulting",
+        "technical",
+        "customer support",
+        "testing",
+        "web dev",
+        "accounting",
+        "finance",
+        "cloud",
+        "git",
+        "api",
+        "admin",
+        "exec",
+        "ops",
+        "sales",
+        "golang",
+        "engineer",
+        "full time",
+        "digital nomad"
       ],
-      "description": "  About BJAK   The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.  Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.  Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.  We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few.  If you're this person, we'd love to talk to you.      The Role   We are looking for backend engineers to build the core systems behind BJAK's AI Finance Agent.  This role is for engineers",
-      "postedAt": 1798612811,
-      "score": 10,
+      "description": "  ABOUT THE ROLE   Fundingo is a loan servicing platform built natively on Salesforce. Our customers are lenders and loan servicers who use Fundingo to run their day-to-day operations. Our delivery team works directly with those customers, building custom implementations, integrations, and data migrations that fit Fundingo to how each customer runs their business.  As a Lead Salesforce Developer, you'll set the technical direction for our delivery projects. You'll make the architecture decisions, own our Git-based development process and code standards, review the team's code, and direct the work of the Salesforce developers on each project. You'll also take part in internal strategy discussions and join sales conversations with prospective clients who need integration expertise.  This is a hands-on technical leadership role, with development in Apex and Lightning Web Components as the primary focus. Youâll also lead technical design, review code, and guide developers on assigned delivery projects. The balance will vary based on project complexity and team needs.  You'll direct the developers' work on your projects, but this isn't a people-management role: developers don't report",
+      "postedAt": "2026-12-30T00:00:23+00:00",
+      "score": 9,
       "reasons": [
-        "title: software engineer",
-        "location: Remote"
+        "skill: git",
+        "location: Remote",
+        "posted this week"
       ]
     },
     {
-      "id": "arbeitnow-full-stack-engineer-germany-139064",
-      "source": "Arbeitnow",
-      "title": "Full Stack Engineer",
-      "company": "Bjak",
-      "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/bjak/full-stack-engineer-germany-139064",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/bjak/full-stack-engineer-germany-139064",
+      "id": "remoteok-1139577",
+      "source": "RemoteOK",
+      "title": "Staff DevOps Eng",
+      "company": "Ad Hoc",
+      "location": "Mc Lean",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577",
       "tags": [
-        "Engineering"
+        "design",
+        "ansible",
+        "sys admin",
+        "infosec",
+        "technical",
+        "customer support",
+        "dev",
+        "travel",
+        "devops",
+        "education",
+        "cloud",
+        "exec",
+        "ops",
+        "medical",
+        "recruiter",
+        "engineer",
+        "digital nomad"
       ],
-      "description": "  About BJAK   The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.  Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.  Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.  We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few.  If you're this person, we'd love to talk to you.      The Role   We are looking for full stack engineers to build fast across BJAK's AI Neobank app.  This role is for product-minded engin",
-      "postedAt": 1798612811,
-      "score": 10,
+      "description": " Ad Hoc is a technology company that empowers organizations to deliver scalable, impactful digital services. Using modern, agile methods, our team creates products that meet peopleâs needs and transform their experience of government.   Work on things that matter   Our collaborations have shaped some of the defining moments in public-sector service delivery. Weâve helped build products that connect Veterans to tailored services, help millions access affordable health care, and support important programs like Head Start. As we work with agencies to deliver critical services, weâre also changing how the government approaches technology.   Built for a remote life   Our culture, communications, and tools are built for remote work, enabling us to bring together top talent nationwide. At Ad Hoc, remote life empowers our teams to design work environments that fit their lives and that foster flexibility and collaboration to achieve positive outcomes for our customers.   Committed to high expectations and a welcoming culture   Ad Hoc values acceptance, accountability, and humility. We arenât heroes. We learn from our mistakes and improve the process for the next time. We build small",
+      "postedAt": "2026-12-29T16:00:59+00:00",
+      "score": 9,
       "reasons": [
-        "title: full stack",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-founding-senior-software-engineer-europe-remote-amsterdam-424237",
-      "source": "Arbeitnow",
-      "title": "Founding Senior Software Engineer (Europe – Remote)",
-      "company": "Clipbook",
-      "location": "Europe",
-      "url": "https://www.arbeitnow.nl/jobs/companies/clipbook/founding-senior-software-engineer-europe-remote-amsterdam-424237",
-      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/clipbook/founding-senior-software-engineer-europe-remote-amsterdam-424237",
-      "tags": [
-        "Product and Engineering"
-      ],
-      "description": "  About Clipbook   Clipbook’s mission: reinvent how leaders listen to and engage with the world of information that comes out every day.  Our platform ingests, comprehends, summarizes, and surfaces insights and actions from traditional news, TV, podcast, social media, and internet data at scale—across text, audio, and video in real time.  We launched in 2023 and have grown to 200+ clients including BCG, Weber Shandwick, and dozens of government agencies. We bootstrapped to seven-figures in ARR before raising a $3.3M seed round (co-led by Mark Cuban and a host of prominent angels and VCs).   Our founding team has backgrounds at BCG, Bain, Harvard, Stanford, Oxford, the White House, and Congress, and has previously built startups backed by Sequoia, Tiger Global, Insight Partners, Coatue, and NFX.     The Role   You'd be a key contributor at Clipbook — joining a small but mighty engineering team with engineers from Meta, Stripe, and AWS. You'll have the opportunity to develop new features and capabilities, and what you build will ship to 200+ customers quickly.     What You'll Do      Architect &amp; build core systems.  Drive key decisions across our stack and own feature development",
-      "postedAt": 1798548012,
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
+        "skill: git",
+        "location: Remote",
+        "posted this week"
       ]
     },
     {
@@ -461,73 +459,98 @@
       ]
     },
     {
-      "id": "remoteok-1139406",
-      "source": "RemoteOK",
-      "title": "Business Finance Manager",
-      "company": "Lyzr Inc.",
-      "location": "Bengaluru",
-      "url": "https://remoteOK.com/remote-jobs/remote-business-finance-manager-lyzr-inc-1139406",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-business-finance-manager-lyzr-inc-1139406",
-      "tags": [
-        "exec",
-        "design",
-        "saas",
-        "infosec",
-        "full stack",
-        "customer support",
-        "marketing",
-        "finance",
-        "c",
-        "cloud",
-        "excel",
-        "recruiter",
-        "full time",
-        "digital nomad"
-      ],
-      "description": "  About Lyzr   Lyzr is a Series Aâbacked enterprise AI company building a full-stack agent infrastructure platform that helps organizations design, deploy, and govern AI agents. Our platform enables enterprises to move beyond isolated AI use cases and into reliable, production-grade agentic workflows with strong controls around security, accuracy, and compliance.  Recognized by Accenture and Harvard Business Schoolâled innovation ecosystems, Lyzr works with global enterprises to reimagine complex workflows using agentic AI. We focus on making AI agents dependable at scale - so teams can replace fragmented tool stacks with a unified, governed intelligence layer.     About the role   The Finance team gives Lyzr's leaders a clear view of how the business is performing and where to invest next.  As a Business Finance Manager, you own our business P&amp;Ls, budgeting and forecasting, and unit economics, including inference and compute costs. You work directly with department heads and turn numbers into clear recommendations they can act on.  This is a full-time role based in Bangalore.     What you'll do     Own the business P&amp;Ls together with department heads    Lead budgeting,",
-      "postedAt": "2026-12-22T08:00:40+00:00",
-      "score": 9,
-      "reasons": [
-        "title: full stack",
-        "skill: git"
-      ]
-    },
-    {
-      "id": "arbeitnow-commercial-working-student-paris-paris-129781",
+      "id": "arbeitnow-senior-android-developer-germany-232179",
       "source": "Arbeitnow",
-      "title": "Commercial Working Student",
-      "company": "Teampicnic",
-      "location": "Paris, Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/teampicnic/commercial-working-student-paris-paris-129781",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/teampicnic/commercial-working-student-paris-paris-129781",
+      "title": "(Senior) Android Developer (m/f/d)",
+      "company": "Jobgether",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/jobgether/senior-android-developer-germany-232179",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/jobgether/senior-android-developer-germany-232179",
       "tags": [
-        "Students"
+        "IT"
       ],
-      "description": "&lt;section class=&quot;section vacancy-detail-intro-section&quot;&gt;\n&lt;div class=&quot;section-inner&quot;&gt;\n&lt;div class=&quot;entry-intro&quot;&gt;\n&lt;h3 data-path-to-node=&quot;6&quot;&gt;In a nutshell&lt;/h3&gt;\n&lt;p data-path-to-node=&quot;7&quot;&gt;What’s it like to work on the fastest-growing online supermarket app in Europe alongside your studies? At Picnic, we’re redefining grocery shopping, and we’re looking for a driven&amp;nbsp;&lt;strong data-path-to-node=&quot;7&quot; data-index-in-node=&quot;180&quot;&gt;Working Student&lt;/strong&gt; to help shape the way millions of customers experience it. 🥑🥐🍎&lt;/p&gt;\n&lt;p data-path-to-node=&quot;8&quot;&gt;As a Working Student in our Consumer team, you’ll join a fast-paced environment where data-driven strategy and execution live in the same seat. We don’t just brainstorm big ideas and hand them off - you’ll analyze real customer data, support strategic initiatives, and directly help launch and optimize campaigns and features live in our app.&lt;/p&gt;\n&lt;p data-path-to-node=&quot;9&quot;&gt;You can support and gain hands-on experience across one of our exciting areas:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li data-path-to-nod",
-      "postedAt": 1798559742,
-      "score": 9,
-      "reasons": [
-        "title: node",
-        "skill: node"
-      ]
-    },
-    {
-      "id": "arbeitnow-software-engineer-net-woerden-213896",
-      "source": "Arbeitnow",
-      "title": "Software Engineer (.NET)",
-      "company": "CCS Connects",
-      "location": "Woerden, Utrecht, Nederland",
-      "url": "https://www.arbeitnow.nl/jobs/companies/ccs-connects/software-engineer-net-woerden-213896",
-      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/ccs-connects/software-engineer-net-woerden-213896",
-      "tags": [
-        "Development"
-      ],
-      "description": "  Your Mission    As a Software Engineer at CCS, you'll play a key role in our modernization journey—bridging legacy systems with future-ready solutions. You’ll help deliver innovative, high-quality software that transforms how our clients operate. Modernization is not just about adopting new technologies—it’s about continuously improving how we build, learn, and grow. You love experimenting, learning by doing, and inspiring others to raise the bar.     What You’ll Do     You’ll join a team focused on modernizing our insurance back-office systems—critical components in our clients' ecosystems. Your main focus will be on  SureCore , our next-gen solution that works in tandem with  Level , our trusted legacy platform. This hybrid approach lets us evolve system functionality domain by domain. You enjoy working at the intersection of old and new tech, and you thrive on technical challenges that require creativity and collaboration.        Your Skills &amp; Experience    &nbsp;    Must-have:   &nbsp;    Strong experience with .NET    Hands-on knowledge of Domain-Driven Design (DDD)    Comfortable with Docker and container orchestration    Proficient in GitHub for version control and col",
-      "postedAt": 1798624318,
+      "description": " \n  This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a (Senior) Android Developer (m/f/d) based in Germany.  \n As an Android Developer, you will help shape and enhance a leading digital marketplace by building intuitive, high-performance mobile experiences for millions of users. You will join a collaborative Buyer Experience team focused on improving customer loyalty and encouraging long-term engagement. Working primarily with Kotlin and Jetpack Compose, you will develop and maintain features that make discovering, managing, and purchasing products effortless. You will contribute to technical decisions, take ownership of projects from concept to production, and help establish modern development practices. The role also offers opportunities to explore AI-driven, full-stack development and influence how emerging technologies transform software engineering. You will work closely with Product, UX, Backend, and QA teams in an environment that values technical excellence, open communication, and continuous learning. \n   Accountabilities   \n\n \n \n \n Design, develop, and maintain high-quality Android features, in",
+      "postedAt": 1798709231,
       "score": 9,
       "reasons": [
         "title: software engineer",
         "skill: git"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-network-engineer-london-400594",
+      "source": "Arbeitnow",
+      "title": "Senior Network Engineer",
+      "company": "Janestreet",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/senior-network-engineer-london-400594",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/senior-network-engineer-london-400594",
+      "tags": [
+        "Network Engineering"
+      ],
+      "description": "&lt;h3&gt;About the Position&lt;/h3&gt;\n&lt;p&gt;We are looking for a Senior Network Engineer who can help us scale our networks to meet increasing business demands, drive standardisation through automation and look for opportunities to leverage AI to improve operations.&lt;/p&gt;\n&lt;p&gt;Jane Street’s numerous distributed systems run on a multi-vendor, highly available network infrastructure and handle a variety of traffic profiles – from high-speed trading to everyday internet connectivity. A typical day on the Network Engineering team includes:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Collaborating on new data centre and colocation initiatives, WAN routing optimisation and other cross-team design projects&lt;/li&gt;\n&lt;li&gt;Interfacing with stakeholders to assess business needs and develop innovative network features/capabilities&lt;/li&gt;\n&lt;li&gt;Leading both reactive support tasks and proactive infrastructure improvements, focusing on thorough documentation to reduce outages and enhance troubleshooting&lt;/li&gt;\n&lt;li&gt;Exploring AI/ML-driven enhancements to streamline operations and continuously improve service quality Using your networking expertise to help us scale our team’",
+      "postedAt": 1798710916,
+      "score": 9,
+      "reasons": [
+        "title: react",
+        "skill: react"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-security-engineer-detection-and-response-london-243801",
+      "source": "Arbeitnow",
+      "title": "Senior Security Engineer, Detection and Response",
+      "company": "Roblox",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/roblox/senior-security-engineer-detection-and-response-london-243801",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/roblox/senior-security-engineer-detection-and-response-london-243801",
+      "tags": [
+        "Software Engineering"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device.&lt;/span&gt;&lt;strong&gt; &lt;/strong&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;As a fou",
+      "postedAt": 1798710915,
+      "score": 9,
+      "reasons": [
+        "title: software engineer",
+        "skill: git"
+      ]
+    },
+    {
+      "id": "remoteok-1139576",
+      "source": "RemoteOK",
+      "title": "Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576",
+      "tags": [
+        "devops"
+      ],
+      "description": "  Sr Software Engineer - Distributed Systems Engineer, EDA Infrastructure    NVIDIA is hiring engineers to build and scale the infrastructure that supports our Electronic Design Automation (EDA) workloads. We are looking for engineers with strong programming skills, a deep understanding of distributed systems, experience operating large-scale production infrastructure, and excellent communication and planning abilities. You will help design reliable automation and platform services that manage large fleets of GPU-based and CPU-based compute systems used by engineering teams across NVIDIA.      The ideal candidate is comfortable working across software, operating systems, cluster schedulers, networking, storage, and physical hardware. You should enjoy solving complex operational problems, eliminating repetitive work through automation, and building systems that remain reliable as infrastructure grows. If you are creative, pragmatic, and motivated to improve how critical engineering workloads are delivered, we would like to hear from you.       What You Will Be Doing:       Design and build platforms that automate the provisioning, configuration, operation, and lifecycle management o",
+      "postedAt": "2026-12-29T16:00:04+00:00",
+      "score": 8,
+      "reasons": [
+        "title: software engineer",
+        "posted this week"
+      ]
+    },
+    {
+      "id": "remoteok-1139573",
+      "source": "RemoteOK",
+      "title": "System Software Engineer",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-system-software-engineer-nvidia-1139573",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-system-software-engineer-nvidia-1139573",
+      "tags": [
+        "programming"
+      ],
+      "description": " NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today, weâre tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing whatâs never been done before takes vision, innovation, and the worldâs best talent. As an NVIDIAN, youâll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world.   We are looking for a System Software Engineer to join our Linux kernel team and improve the performance, reliability, and scalability of GPU-accelerated computing. You will help develop kernel and operating system capabilities that support AI and high-performance computing workloads across large-scale infrastructure. Working alongside experienced engineers, you will gain hands-on experience with accelerated computing hardware and software and collaborate with specialists in opera",
+      "postedAt": "2026-12-29T15:15:03+00:00",
+      "score": 8,
+      "reasons": [
+        "title: software engineer",
+        "posted this week"
       ]
     },
     {

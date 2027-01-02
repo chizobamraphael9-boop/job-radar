@@ -1,8 +1,8 @@
 {
-  "scannedAt": "2027-01-01T13:25:34.509Z",
+  "scannedAt": "2027-01-02T11:57:39.325Z",
   "profileHeadline": "Software developer open to remote and Kenya-based roles",
   "sourceErrors": [],
-  "count": 29,
+  "count": 19,
   "jobs": [
     {
       "id": "remoteok-1139530",
@@ -81,7 +81,7 @@
       ],
       "description": " About Neuroscale  Neuroscale is building Arbi, the AI recruiting platform: one system for an entire talent organization, from first touch to hired. Jobs and career pages, applications, sourcing and contact enrichment, sequences, interviews and AI interviews, meetings and a notetaker, all run by AI agents that work across every step. Teams run Arbi as their ATS or CRM, or sync the ATS they already have and use Arbi alongside it.  We're backed by top operators and investors, and we're growing fast. Our momentum is helped by blue-chip partners and programs, including our active DoD SBIR Phase II award and contract.  We're hiring Founding Software Engineers to build the agentic infrastructure that will re-write the laws of recruiting as we know it today.    The Role  You'll work on things that sit at the center of Arbi.  AI Matching. Arbi captures a huge amount of signal: candidate profiles, jobs, applications, interviews, outreach, and how recruiters and hiring managers actually decide. You'll turn that into agentic recruiting systems that surface strong matches between candidates, companies and recruiters, across hundreds of millions of profiles, and that get better with every hire.",
       "postedAt": "2026-12-29T16:01:06+00:00",
-      "score": 33,
+      "score": 31,
       "reasons": [
         "title: react",
         "title: javascript",
@@ -89,79 +89,7 @@
         "skill: javascript",
         "skill: react",
         "skill: git",
-        "location: Remote",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-java-fullstack-developer-hamburg-490584",
-      "source": "Arbeitnow",
-      "title": "(Senior) Java Fullstack Developer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Hamburg, Hamburg, Deutschland",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-490584",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-490584",
-      "tags": [
-        "Customer Cluster Finance"
-      ],
-      "description": " Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Clusters Finance.     DEINE MISSION   Als ( Senior) Java Fullstack Developer (m/w/d)  gestaltest du leistungsfähige Anwendungen, vom Backend mit Java, Java EE und Spring bis zum Frontend mit React und JSF (PrimeFaces). Dabei bringst du deine Expertise in Softwarearchitektur, Datenbank-Design und -Optimierung sowie in die Qualitätssicherung der Software ein.    Deine Aufgaben     Entwicklung und Weiterentwicklung von Backend-Komponenten auf Basis von Java/Java EE und Spring, unter anderem unter Einsatz von Hibernate    Umsetzung moderner Benutzeroberflächen mit React und JSF (PrimeFaces) sowie JavaScript, HTML/CSS und XML    Konzeption und Implementierung von SOAP- und REST-Webservices zur Anbindung fachlicher Systeme    Design, Konzeption und Optimierung von ",
-      "postedAt": 1798763514,
-      "score": 33,
-      "reasons": [
-        "title: frontend",
-        "title: react",
-        "title: javascript",
-        "skill: javascript",
-        "skill: react",
-        "skill: html",
-        "skill: css",
-        "skill: git"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-java-fullstack-developer-hamburg-484621",
-      "source": "Arbeitnow",
-      "title": "Senior Java Fullstack Developer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Hamburg, Hamburg, Deutschland",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-484621",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-484621",
-      "tags": [
-        "Customer Cluster Finance"
-      ],
-      "description": " Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Clusters Finance.     DEINE MISSION   Als  Senior Java Fullstack Developer (m/w/d)  gestaltest du leistungsfähige Anwendungen, vom Backend mit Java und Spring bis zum Frontend mit React. Dabei bringst du deine Expertise in die Entwicklung, automatisierte Bereitstellung und Qualitätssicherung der Software ein.    Deine Aufgaben     Entwicklung und Weiterentwicklung von Backend-Komponenten auf Basis von Java/Java EE und Spring    Umsetzung moderner Benutzeroberflächen mit React und JavaScript/TypeScript    Implementierung von Datenbankzugriffen und Anbindung relationaler Datenbanken wie Oracle oder PostgreSQL    Containerisierung von Anwendungen mit Docker sowie Verwaltung und Bereitstellung mit Kubernetes    Einbindung und Weiterentwicklung von CI/CD-Pipelines",
-      "postedAt": 1798763514,
-      "score": 27,
-      "reasons": [
-        "title: frontend",
-        "title: react",
-        "title: javascript",
-        "skill: javascript",
-        "skill: react",
-        "skill: git"
-      ]
-    },
-    {
-      "id": "arbeitnow-applikationsentwickler-zurich-151634",
-      "source": "Arbeitnow",
-      "title": "Applikationsentwickler",
-      "company": "Callista Group AG",
-      "location": "Zürich, Zürich, Switzerland",
-      "url": "https://www.arbeitnow.ch/jobs/companies/callista-group-ag/applikationsentwickler-zurich-151634",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/callista-group-ag/applikationsentwickler-zurich-151634",
-      "tags": [
-        "Software Engineering"
-      ],
-      "description": " Für die Weiterentwicklung der Research-Landschaft bei einer Schweizer Bank suchen wir einen erfahrenen Java-Full-Stack-Entwickler. Das Investment Research liefert fundamentale Erkenntnisse für die Kundschaft und ist ein wesentlicher Teil der Wertschöpfungskette in Brokerage und Kapitalmarkt. Als Teil eines DevOps-Teams entwickelst du die Webapplikationen rund um Erstellung, Verwaltung und Verteilung von Research-Publikationen weiter und stellst deren Betrieb sicher. Dabei arbeitest du in einer agilen Organisation nach SAFe eng mit Research-Analysten, Product Ownern, SaaS-Anbietern und weiteren IT-Teams zusammen.     Aufgaben       Neu- und Weiterentwicklung sowie Wartung von Webapplikationen im Frontend mit TypeScript, Angular, Node.js, HTML5 und CSS3    Entwicklung im Backend mit Java, Spring Boot, Hibernate/JPA, Oracle, SQL und XPath    Analyse, Spezifikation und Umsetzung von Anforderungen, von der Idee bis zum Lösungsvorschlag    Testing inkl. Testautomatisierung und Einführung neuer Funktionalitäten im agilen Vorgehen (Scrum/SAFe), gemeinsam mit Product Owner, Projektleitung und Fachbereich    Betriebs- und Anwendersupport für Research-Analysten sowie für Redaktionsplattform,",
-      "postedAt": 1798677094,
-      "score": 27,
-      "reasons": [
-        "title: frontend",
-        "title: software engineer",
-        "title: node",
-        "skill: html",
-        "skill: css",
-        "skill: node"
+        "location: Remote"
       ]
     },
     {
@@ -252,23 +180,43 @@
       ]
     },
     {
-      "id": "arbeitnow-senior-frontend-engineer-berlin-79488",
+      "id": "arbeitnow-senior-software-engineer-frontend-focus-berlin-122443",
       "source": "Arbeitnow",
-      "title": "Senior Frontend Engineer",
-      "company": "Almedia",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/almedia/senior-frontend-engineer-berlin-79488",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/almedia/senior-frontend-engineer-berlin-79488",
+      "title": "Senior Software Engineer (Frontend focus)",
+      "company": "Ecosia",
+      "location": "Berlin / fully remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/ecosia/senior-software-engineer-frontend-focus-berlin-122443",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/ecosia/senior-software-engineer-frontend-focus-berlin-122443",
       "tags": [
-        "Tech"
+        "Engineering"
       ],
-      "description": " Our bar is high, and this is the best place for ambitious builders.  Bootstrapped and profitable from day one, Almedia is Germany’s fastest-growing company (FT1000). Join us as we build the global leader in rewards, at a $1bn+ revenue run rate and climbing fast.     Senior Frontend Engineer   This role is for a highly experienced and autonomous engineer who will own the frontend architecture, set a high bar for code quality, and significantly impact product direction through hands-on development and strategic collaboration.      What You'll Do 🎯      Own the Architecture:  Design, develop, and maintain a new codebase using React and TypeScript to create a scalable, clean, and efficient frontend architecture.     Drive Product Quality at Speed:  Deliver high-quality, testable code at a high pace, enabling a culture of developer productivity and smooth feature deployment through efficient processes.     Integrate Data-Driven Decisions:  Implement and manage integrations with external services for A/B testing and feature flagging to ensure the product vision is validated and guided by data.     Collaborate and Lead:  Work closely with our CTO, backend teams, and Product to translate",
-      "postedAt": 1798785609,
-      "score": 15,
+      "description": " We are looking for a  Senior Software Engineer  with  a full-stack profile and a frontend-focused  background to join us remotely or at our Berlin office  (currently, a 2-year contract is being offered) . As we grow, we need your help to build the future of green search by engaging our users.   Our cross-functional team sits where engineering meets marketing: we shape how Ecosia reaches and engages users, from their first visit to long-term loyalty.  Day-to-day, you’ll dive deep across the stack, building fast, accessible experiences for our marketing channels and the integrations that connect them to tools like Braze, HubSpot, and conversion tracking, for a product millions of people use every day.  AI agents and tools will be a natural part of your work, from exploring an idea to shipping it. You’ll give them the context they need, and verify what they produce, while staying fully accountable for everything you ship.  Do you want to join a collaborative team, shape a product used by millions, and help regenerate our planet’s ecosystem? Join us!     Your opportunity to contribute to the team    Expand and improve the user-facing experiences that support our marketing channels ins",
+      "postedAt": 1798872013,
+      "score": 16,
       "reasons": [
         "title: frontend",
-        "title: react",
-        "skill: react"
+        "title: software engineer",
+        "location: Remote"
+      ]
+    },
+    {
+      "id": "arbeitnow-senior-software-engineer-frontend-focus-parental-cover-berlin-295986",
+      "source": "Arbeitnow",
+      "title": "Senior Software Engineer (Frontend focus, Parental cover)",
+      "company": "Ecosia",
+      "location": "Berlin / fully remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/ecosia/senior-software-engineer-frontend-focus-parental-cover-berlin-295986",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/ecosia/senior-software-engineer-frontend-focus-parental-cover-berlin-295986",
+      "tags": [
+        "Engineering"
+      ],
+      "description": " We are looking for a  Senior Software Engineer  with  a full-stack profile and   a frontend focus  to join us remotely or in our Berlin office on a 12-month fixed-term contract (Parental cover). Help us bring Ecosia to more people and make more people climate-active!  As a senior engineer at Ecosia, you will work in a cross-functional team of engineers, product managers, designers and marketing experts on the products our users rely on every day to find their way into our search:  like the homepage, our browser extensions and other web applications, plus the APIs and edge services behind them.  Day-to-day, you will own features end to end, from technical design to release and monitoring, set the quality bar for frontend and full-stack work, and help others grow through pairing, code reviews and mentoring. You are proficient with AI coding agents and own the code you ship.  Do you want to be co-responsible for products used by millions of people every day, and help regenerate our ecosystem? Join us!    Your opportunity to contribute to the team    Design, build, test, and ship features end to end, across the frontend and the API / service layer, in our web applications.    Guide te",
+      "postedAt": 1798872013,
+      "score": 16,
+      "reasons": [
+        "title: frontend",
+        "title: software engineer",
+        "location: Remote"
       ]
     },
     {
@@ -292,6 +240,46 @@
       ]
     },
     {
+      "id": "arbeitnow-frontend-developer-the-hague-374461",
+      "source": "Arbeitnow",
+      "title": "FrontEnd Developer",
+      "company": "Robin Radar",
+      "location": "Delft",
+      "url": "https://www.arbeitnow.nl/jobs/companies/robin-radar/frontend-developer-the-hague-374461",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/robin-radar/frontend-developer-the-hague-374461",
+      "tags": [
+        "I&D"
+      ],
+      "description": " Your next mission   Shape how users experience our radar tech. Build fast, clear interfaces – where complex data becomes effortless to read.   As our Front-end Developer, you build the web applications that put our radar technology in users' hands. You collaborate closely with back-end developers and other departments to turn complex data into sharp, user-friendly interfaces. You join our growing, agile Innovation &amp; Development (I&amp;D) Team and report to the team lead, who is there to support and guide you. Together, you blend performance, design and meaningful user experience to keep our technology market-leading.  What you'll do     Front-end application development : Build and maintain front-end applications in React and TypeScript. Create clean, reusable components that are accessible, responsive and easy to use.     Interactive maps and visualisations : Develop features for interactive maps and data visualisations. Work with back-end developers to present complex data clearly.     Radar system interfaces : Build user interfaces for configuring and managing radar systems. Help shape how users interact with our radar technology day to day.     Performance and troubleshoot",
+      "postedAt": 1798850424,
+      "score": 15,
+      "reasons": [
+        "title: frontend",
+        "title: react",
+        "skill: react"
+      ]
+    },
+    {
+      "id": "arbeitnow-remote-senior-software-engineer-39372",
+      "source": "Arbeitnow",
+      "title": "Senior Software Engineer",
+      "company": "Hexa",
+      "location": "Remote · Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/hexa/remote-senior-software-engineer-39372",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/hexa/remote-senior-software-engineer-39372",
+      "tags": [
+        "Filiz"
+      ],
+      "description": " Filiz est une startup SaaS de 30 personnes qui digitalise aujourd'hui les contrats d'apprentissage en France et construit son deuxième produit : un ERP nouvelle génération pour transformer la façon dont les établissements d'enseignement supérieur opèrent au quotidien.  Depuis 2025, Filiz est accompagnée par Hexa, le startup studio français derrière des succès de licornes comme Spendesk, Aircall et Front.  Nous attaquons un marché immense, encore largement à réinventer. Le premier produit est en production, les clients sont là. Maintenant, nous entrons dans une nouvelle phase : construire un produit ambitieux, sortir de France et bâtir la référence européenne des outils pour l'enseignement supérieur.  Nous cherchons un(e) Senior Software Engineer capable de prendre l'ownership d'un produit, d'une architecture et d'un domaine technique, tout en restant profondément hands-on. Le poste n'a pas de management hiérarchique : ton impact passe par le code, les choix d'architecture et la montée en compétence de l'équipe.  Intégré au sein d’une équipe, tu travailleras principalement sur l'ERP, encore en construction : tu participeras à le concevoir et à l'amener jusqu'à la production. Le pro",
+      "postedAt": 1798882811,
+      "score": 13,
+      "reasons": [
+        "title: software engineer",
+        "skill: git",
+        "location: Remote"
+      ]
+    },
+    {
       "id": "remoteok-1139608",
       "source": "RemoteOK",
       "title": "Senior Technical Recruiter (Remote Opportunity)",
@@ -309,102 +297,6 @@
         "title: software engineer",
         "location: Remote",
         "posted this week"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-software-engineer-exchange-london-172467",
-      "source": "Arbeitnow",
-      "title": "Senior Software Engineer - Exchange",
-      "company": "Fanaticsfbg",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/fanaticsfbg/senior-software-engineer-exchange-london-172467",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/fanaticsfbg/senior-software-engineer-exchange-london-172467",
-      "tags": [
-        "Gaming - Markets (FMX)"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2 class=&quot;job-details__description-header text-color-secondary font-family-secondary&quot; data-bind=&quot;i18n: &#39;job-details.employer-description-title&#39;&quot;&gt;About Us&lt;/h2&gt;\n&lt;div class=&quot;job-details__description-content basic-formatter&quot; data-bind=&quot;html: pageData().job.corporateDescription&quot;&gt;\n&lt;p&gt;Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting &amp;amp; Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios — maximize the presence and reach for hundreds of partners globally and create a one-stop experience that allows fans to buy, bet, collect, and earn, while engaging with sports in deeper, more immersive ways. This includes licensed fan gear and lifestyle products, sportsbook and iGaming, physical and digital trading cards, live events, premium sports entertainment content, credit card offerings and more. Together, they form a powerful, integrated ecosystem — connected by the Fanatics ONE loyalty program and F",
-      "postedAt": 1798786521,
-      "score": 12,
-      "reasons": [
-        "title: software engineer",
-        "skill: html",
-        "skill: git"
-      ]
-    },
-    {
-      "id": "remoteok-1139450",
-      "source": "RemoteOK",
-      "title": "Principal Software Engineer Cloud Networking",
-      "company": "Vultr",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-cloud-networking-vultr-1139450",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-cloud-networking-vultr-1139450",
-      "tags": [
-        "programming"
-      ],
-      "description": " Who We Are  Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the worldâs largest privately-held cloud infrastructure company.     Vultr Cares     A 100% remote work environment + a company-wide get together    401(k) plan that matches 100% up to 4% with immediate vesting    Professional Development Reimbursement of $2,500 each year    11 Holidays + Paid Time Off Accrual + Rollover Plan + take off your birthday!    Commitment matters to Vultr! Increased PTO at 3 year anniversary + 1 month sabbatical at 5 year anniversary + Anniversary Bonus each year    $500 first year remote office setup + $400 each year following for new equipment    Monthly internet reimbursement up to",
-      "postedAt": "2026-12-23T03:40:21+00:00",
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-software-frontend-engineer-payment-lifecycle-paris-or-full-remote-france-116480",
-      "source": "Arbeitnow",
-      "title": "Software Frontend Engineer - Payment Lifecycle (Paris or Full Remote France)",
-      "company": "Alma",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/alma/software-frontend-engineer-payment-lifecycle-paris-or-full-remote-france-116480",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/alma/software-frontend-engineer-payment-lifecycle-paris-or-full-remote-france-116480",
-      "tags": [
-        "Engineering"
-      ],
-      "description": " 🧡  About Alma   At Alma, we believe sustainable commerce depends on fair, well‑balanced trade. Because finance plays a pivotal role in business, our mission is to put it back in its rightful place - serving merchants and consumers. Our installment and deferred payment solutions help merchants boost sales by 20% or more, increase customer loyalty, and deliver a seamless shopping experience - without encouraging bad debt. As the buy now pay later leader in France and active in 10 European countries, we've empowered over +25,000 merchants and 10 million consumers. With 400+ Almakers and €100M+ ARR, Alma is scaling rapidly across Europe as a member of the Next40, and we're just getting started!    👐  About the team   The Payment Lifecycle team owns the frontend experience of payment methods across Alma’s checkout and merchant portal. By bringing this ownership closer to the team, we aim to make the implementation and maintenance of payment methods smoother, more predictable and less dependent on other teams.  You will report to  Timur Girgin , and work closely with a Product Manager, backend engineers and several partner teams, including CXP and CAPP. As the team’s frontend owner, y",
-      "postedAt": 1798774816,
-      "score": 10,
-      "reasons": [
-        "title: frontend",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-staff-software-engineer-tools-systems-13922",
-      "source": "Arbeitnow",
-      "title": "Staff Software Engineer, Tools & Systems",
-      "company": "mozilla",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.fr/jobs/companies/mozilla/staff-software-engineer-tools-systems-13922",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/mozilla/staff-software-engineer-tools-systems-13922",
-      "tags": [
-        "Firefox"
-      ],
-      "description": "&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt;\n&lt;div&gt;\n&lt;p&gt;&lt;strong&gt;Why Mozilla?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology and helping to reclaim an internet built for people, not companies. Our work focuses on diverse areas including AI, social media, security and more. And we’re doing this while never losing our focus on our core mission – to make the internet better for people.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;The Mozilla Corporation is wholly owned by the non-profit 501(c) Mozilla Foundation. This means we aren’t beholden to any shareholders — only to our mission. Along with thousands of volunteer contributors and collaborators all over the world, Mozillians design, build and distribute &lt;/span&gt;&lt;st",
-      "postedAt": 1798743330,
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-software-engineer-privacy-262058",
-      "source": "Arbeitnow",
-      "title": "Senior Software Engineer, Privacy",
-      "company": "mozilla",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.fr/jobs/companies/mozilla/senior-software-engineer-privacy-262058",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/mozilla/senior-software-engineer-privacy-262058",
-      "tags": [
-        "Firefox"
-      ],
-      "description": "&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt;\n&lt;div&gt;\n&lt;p&gt;&lt;strong&gt;Why Mozilla?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology and helping to reclaim an internet built for people, not companies. Our work focuses on diverse areas including AI, social media, security and more. And we’re doing this while never losing our focus on our core mission – to make the internet better for people.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;The Mozilla Corporation is wholly owned by the non-profit 501(c) Mozilla Foundation. This means we aren’t beholden to any shareholders — only to our mission. Along with thousands of volunteer contributors and collaborators all over the world, Mozillians design, build and distribute &lt;/span&gt;&lt;st",
-      "postedAt": 1798743330,
-      "score": 10,
-      "reasons": [
-        "title: software engineer",
-        "location: Remote"
       ]
     },
     {
@@ -428,101 +320,41 @@
       ]
     },
     {
-      "id": "remoteok-1139589",
-      "source": "RemoteOK",
-      "title": "Sales Engineering Director - Emerging Markets",
-      "company": "Zscaler",
-      "location": "EMEA",
-      "url": "https://remoteOK.com/remote-jobs/remote-sales-engineering-director-emerging-markets-zscaler-1139589",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-sales-engineering-director-emerging-markets-zscaler-1139589",
-      "tags": [
-        "programming"
-      ],
-      "description": "  Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the worldâs largest in-line cloud security platform. \n We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the worldâs hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.     Role   \n  We are looking for a Sales Engineering Director to join our team. This is a remote role based in the UAE (Dubai). W",
-      "postedAt": "2026-12-30T05:22:13+00:00",
-      "score": 9,
-      "reasons": [
-        "skill: git",
-        "location: Remote",
-        "posted this week"
-      ]
-    },
-    {
-      "id": "remoteok-1139586",
-      "source": "RemoteOK",
-      "title": "Lead Salesforce Developer",
-      "company": "Fundingo",
+      "id": "arbeitnow-staff-software-engineer-tools-systems-143009",
+      "source": "Arbeitnow",
+      "title": "Staff Software Engineer, Tools & Systems",
+      "company": "mozilla",
       "location": "Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-lead-salesforce-developer-fundingo-1139586",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-lead-salesforce-developer-fundingo-1139586",
+      "url": "https://www.arbeitnow.nl/jobs/companies/mozilla/staff-software-engineer-tools-systems-143009",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/mozilla/staff-software-engineer-tools-systems-143009",
       "tags": [
-        "salesforce",
-        "dev",
-        "design",
-        "infosec",
-        "education",
-        "consulting",
-        "technical",
-        "customer support",
-        "testing",
-        "web dev",
-        "accounting",
-        "finance",
-        "cloud",
-        "git",
-        "api",
-        "admin",
-        "exec",
-        "ops",
-        "sales",
-        "golang",
-        "engineer",
-        "full time",
-        "digital nomad"
+        "Firefox"
       ],
-      "description": "  ABOUT THE ROLE   Fundingo is a loan servicing platform built natively on Salesforce. Our customers are lenders and loan servicers who use Fundingo to run their day-to-day operations. Our delivery team works directly with those customers, building custom implementations, integrations, and data migrations that fit Fundingo to how each customer runs their business.  As a Lead Salesforce Developer, you'll set the technical direction for our delivery projects. You'll make the architecture decisions, own our Git-based development process and code standards, review the team's code, and direct the work of the Salesforce developers on each project. You'll also take part in internal strategy discussions and join sales conversations with prospective clients who need integration expertise.  This is a hands-on technical leadership role, with development in Apex and Lightning Web Components as the primary focus. Youâll also lead technical design, review code, and guide developers on assigned delivery projects. The balance will vary based on project complexity and team needs.  You'll direct the developers' work on your projects, but this isn't a people-management role: developers don't report",
-      "postedAt": "2026-12-30T00:00:23+00:00",
-      "score": 9,
+      "description": "&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt;\n&lt;div&gt;\n&lt;p&gt;&lt;strong&gt;Why Mozilla?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology and helping to reclaim an internet built for people, not companies. Our work focuses on diverse areas including AI, social media, security and more. And we’re doing this while never losing our focus on our core mission – to make the internet better for people.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;The Mozilla Corporation is wholly owned by the non-profit 501(c) Mozilla Foundation. This means we aren’t beholden to any shareholders — only to our mission. Along with thousands of volunteer contributors and collaborators all over the world, Mozillians design, build and distribute &lt;/span&gt;&lt;st",
+      "postedAt": 1798743330,
+      "score": 10,
       "reasons": [
-        "skill: git",
-        "location: Remote",
-        "posted this week"
+        "title: software engineer",
+        "location: Remote"
       ]
     },
     {
-      "id": "remoteok-1139577",
-      "source": "RemoteOK",
-      "title": "Staff DevOps Eng",
-      "company": "Ad Hoc",
-      "location": "Mc Lean",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577",
+      "id": "arbeitnow-senior-software-engineer-privacy-265840",
+      "source": "Arbeitnow",
+      "title": "Senior Software Engineer, Privacy",
+      "company": "mozilla",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.nl/jobs/companies/mozilla/senior-software-engineer-privacy-265840",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/mozilla/senior-software-engineer-privacy-265840",
       "tags": [
-        "design",
-        "ansible",
-        "sys admin",
-        "infosec",
-        "technical",
-        "customer support",
-        "dev",
-        "travel",
-        "devops",
-        "education",
-        "cloud",
-        "exec",
-        "ops",
-        "medical",
-        "recruiter",
-        "engineer",
-        "digital nomad"
+        "Firefox"
       ],
-      "description": " Ad Hoc is a technology company that empowers organizations to deliver scalable, impactful digital services. Using modern, agile methods, our team creates products that meet peopleâs needs and transform their experience of government.   Work on things that matter   Our collaborations have shaped some of the defining moments in public-sector service delivery. Weâve helped build products that connect Veterans to tailored services, help millions access affordable health care, and support important programs like Head Start. As we work with agencies to deliver critical services, weâre also changing how the government approaches technology.   Built for a remote life   Our culture, communications, and tools are built for remote work, enabling us to bring together top talent nationwide. At Ad Hoc, remote life empowers our teams to design work environments that fit their lives and that foster flexibility and collaboration to achieve positive outcomes for our customers.   Committed to high expectations and a welcoming culture   Ad Hoc values acceptance, accountability, and humility. We arenât heroes. We learn from our mistakes and improve the process for the next time. We build small",
-      "postedAt": "2026-12-29T16:00:59+00:00",
-      "score": 9,
+      "description": "&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt;\n&lt;div&gt;\n&lt;p&gt;&lt;strong&gt;Why Mozilla?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology and helping to reclaim an internet built for people, not companies. Our work focuses on diverse areas including AI, social media, security and more. And we’re doing this while never losing our focus on our core mission – to make the internet better for people.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;The Mozilla Corporation is wholly owned by the non-profit 501(c) Mozilla Foundation. This means we aren’t beholden to any shareholders — only to our mission. Along with thousands of volunteer contributors and collaborators all over the world, Mozillians design, build and distribute &lt;/span&gt;&lt;st",
+      "postedAt": 1798743330,
+      "score": 10,
       "reasons": [
-        "skill: git",
-        "location: Remote",
-        "posted this week"
+        "title: software engineer",
+        "location: Remote"
       ]
     },
     {
@@ -545,128 +377,41 @@
       ]
     },
     {
-      "id": "arbeitnow-software-engineering-data-and-ai-engineering-it-management-consultant-2026-27-graduate-hamburg-304537",
+      "id": "arbeitnow-robotics-project-manager-stuttgart-399692",
       "source": "Arbeitnow",
-      "title": "Software Engineering /Data and AI Engineering/ IT-Management Consultant (2026/27 Graduate) (m/f/d)",
-      "company": "Netlight",
-      "location": "Hamburg",
-      "url": "https://www.arbeitnow.com/jobs/companies/netlight/software-engineering-data-and-ai-engineering-it-management-consultant-2026-27-graduate-hamburg-304537",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/netlight/software-engineering-data-and-ai-engineering-it-management-consultant-2026-27-graduate-hamburg-304537",
+      "title": "Robotics Project Manager (m/f/d)",
+      "company": "Sereact GmbH",
+      "location": "Stuttgart Schockenriedstr. 17",
+      "url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/robotics-project-manager-stuttgart-399692",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/robotics-project-manager-stuttgart-399692",
       "tags": [
-        "Hamburg"
+        "Operations"
       ],
-      "description": "  About us  \n  Netlight is an international digital consulting firm, helping leading companies to succeed in the digital landscape, from advice to implementation. Our service contains the collective intelligence of more than 2000 consultants offering a comprehensive range of digital services, from strategy to technology. Co-creating the future today, since 1999.  \n &nbsp; \n  Netlight has been awarded several times for profitable growth and management, as a top employer, and for our engagement in Diversity, Equity, and Inclusion. Located in Stockholm, Gothenburg, Oslo, Helsinki, Copenhagen, Munich, Hamburg, Berlin, Frankfurt, Zurich, Cologne, Amsterdam, Madrid, Toronto and London.  \n &nbsp; \n  What does it mean to be a consultant at Netlight?&nbsp;  \n  Join the Netlight Hamburg team as a consultant and be a part of shaping the software products and technical solutions of today and tomorrow alongside your colleagues and clients. Our focus is not just on the digital product, but also on the team and the business. You'll have the ownership to carve your own career path, choosing from a range of clients and roles based on your personal experience, strengths, interests, and market demand",
-      "postedAt": 1798762168,
+      "description": "  Who We Are   We build the intelligence that lets robots sense, reason, and act in the real world—moving beyond the lab and into everyday industrial settings like warehouses and factories. Our technology closes the automation gaps that traditional systems can't solve. We are on a mission to redefine how physical work gets done, and we're looking for curious, bold thinkers to help shape the future of robotics with us.     Overview   We are looking for a motivated Robotics Project Manager who wants to grow into delivering robotics projects end to end. Working closely with our senior project managers, you will coordinate cross-functional teams, track timelines and budgets, and help integrate our robotic solutions at customer sites. You bring a technical background in robotics or automation, first experience in project work, and the ownership and curiosity to take on more responsibility quickly in a fast-paced environment.     Your Responsibilities     Primary point of contact between clients during the full project lifecycle of robotics deployments, from planning and feasibility through execution and post-launch support, and own work packages and smaller projects yourself.    Help de",
+      "postedAt": 1798882812,
       "score": 9,
       "reasons": [
-        "title: software engineer",
-        "skill: git"
+        "title: react",
+        "skill: react"
       ]
     },
     {
-      "id": "arbeitnow-engineering-manager-for-government-solutions-liveeo-gmbh-berlin-office-hybrid-112303",
+      "id": "arbeitnow-lagerist-lagermitarbeiter-stuttgart-401733",
       "source": "Arbeitnow",
-      "title": "Engineering Manager for Government Solutions (f/m/x)",
-      "company": "LiveEO GmbH",
-      "location": "LiveEO GmbH Berlin Office (Hybrid)",
-      "url": "https://www.arbeitnow.com/jobs/companies/liveeo-gmbh/engineering-manager-for-government-solutions-liveeo-gmbh-berlin-office-hybrid-112303",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/liveeo-gmbh/engineering-manager-for-government-solutions-liveeo-gmbh-berlin-office-hybrid-112303",
+      "title": "Lagerist / Lagermitarbeiter (m/f/d)",
+      "company": "Sereact GmbH",
+      "location": "Stuttgart Schockenriedstr. 17",
+      "url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/lagerist-lagermitarbeiter-stuttgart-401733",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/lagerist-lagermitarbeiter-stuttgart-401733",
       "tags": [
-        "TypeScript",
-        "People management",
-        "Python",
-        "AWS",
-        "Kubernetes"
+        "Engineering"
       ],
-      "description": "  Build the Market Leader in Satellite Analytics with us at LiveEO  We are looking for an Engineering Manager, Platform &amp; Delivery (f/m/x) to lead how Sektion 4, LiveEO's government-solutions team, builds software and AI services for mission-critical applications. We build AI and geospatial software for governmental and armed-forces customers.  Our project portfolio is growing faster than expected. Much of the demand is about operationalizing our applications and AI software, which have to integrate with systems our customers already run. You will own two things: the development of our platform and applications, and the delivery of several customer projects in parallel.  You will also lead people. Sektion 4 is organised as a matrix: engineers report by function and are assigned to projects as needs change. You will take over line management for part of the team and work as the right hand of the Sektion 4 lead.  Tech stack &amp; tools, which potential candidate will work with:  Languages: TypeScript (backend and frontend), Python  Cloud &amp; Infrastructure as Code: AWS, Terraform  Containers &amp; orchestration: Docker, Kubernetes  CI/CD: GitLab  Workloads &amp; data: Prefect, ",
-      "postedAt": 1798752758,
+      "description": "  Sereact GmbH    Stuttgart / Baden-Württemberg, Deutschland    Lagerist / Lagermitarbeiter (m/w/d)    Vollzeit · Ausschließlich vor Ort · Kein Homeoffice      Über Sereact   Die Sereact GmbH entwickelt KI-gestützte Robotik- und Automatisierungslösungen. Für unser Lager in der Region Stuttgart suchen wir eine zuverlässige, tatkräftige Person, die für Ordnung sorgt und einen reibungslosen Warenfluss gewährleistet.     Ihre Aufgaben     Lagerorganisation: Unser Lager ordentlich, sauber und gut strukturiert halten    Wareneingang: Eingehende Lieferungen prüfen, mit Lieferscheinen abgleichen und fachgerecht einlagern    Versand: Pakete verpacken und versenden sowie die entsprechenden Versandunterlagen vorbereiten    Vorkommissionierung: Waren und Materialien für interne Aufträge und Projekte bereitstellen    Unterstützung bei handwerklichen Tätigkeiten: Bei Bedarf einfache handwerkliche Aufgaben übernehmen (z. B. kleine Montagearbeiten, Regalaufbau, kleinere Reparaturen)    Unterstützung bei der Inventur: Bei der Bestandsaufnahme helfen und Fehlbestände oder Unstimmigkeiten melden    Ordnung &amp; Sicherheit: Für Sauberkeit, Arbeitssicherheit und die Einhaltung der Lagervorgaben sorgen",
+      "postedAt": 1798882812,
       "score": 9,
       "reasons": [
-        "title: frontend",
-        "skill: git"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-entwickler-business-central-hamburg-office-307376",
-      "source": "Arbeitnow",
-      "title": "Senior Entwickler Business Central (w/m/d)",
-      "company": "Calumet",
-      "location": "Hamburg - Office",
-      "url": "https://www.arbeitnow.com/jobs/companies/calumet/senior-entwickler-business-central-hamburg-office-307376",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/calumet/senior-entwickler-business-central-hamburg-office-307376",
-      "tags": [
-        "Microsoft Dynamics 365 Business Central",
-        "ERP",
-        "Dynamics NAV",
-        "Business Central",
-        "ERP-Entwicklung",
-        "REST API",
-        "AL Development",
-        "Software Engineer"
-      ],
-      "description": "  Deine Aufgaben  In dieser neu geschaffenen Rolle verantwortest du Konzeption, Architektur und Umsetzung von Erweiterungen in AL für unser kürzlich eingeführtes, cloudbasiertes ERP-System Microsoft Dynamics 365 Business Central. Dabei achtest du auf upgradefähige Lösungen nach den Best Practices von Microsoft.      Business Central Development:  Verantwortung für Konzeption, Architektur und Umsetzung von Erweiterungen in AL unter Berücksichtigung der Microsoft Best Practices und upgradefähiger Lösungen.   Schnittstellen &amp; Integration:  Entwicklung und Weiterentwicklung von Schnittstellen zu unserem Onlineshop, dem Second-Hand-Backend und weiteren Drittsystemen über REST-/OData-APIs und Azure-Dienste.   KI-gestützte Entwicklung:  Aufbau und Weiterentwicklung eines KI-gestützten Entwicklungsstacks für unsere Business-Central-Entwicklung, einschließlich Coding-Agents, Prompts, Kontextwissen und Guidelines. Dabei stellst du sicher, dass unsere Architektur und Entwicklungskonventionen berücksichtigt werden und ein sicherer Umgang mit Code und Daten gewährleistet ist.   Codequalität &amp; Testing:  Sicherstellung hoher Softwarequalität durch automatisierte Tests, statische Codeanaly",
-      "postedAt": 1798752752,
-      "score": 9,
-      "reasons": [
-        "title: software engineer",
-        "skill: rest api"
-      ]
-    },
-    {
-      "id": "arbeitnow-senior-conference-events-manager-live-events-new-opening-london-375582",
-      "source": "Arbeitnow",
-      "title": "Senior Conference & Events Manager- Live Events, New Opening!",
-      "company": "Convene",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/convene/senior-conference-events-manager-live-events-new-opening-london-375582",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/convene/senior-conference-events-manager-live-events-new-opening-london-375582",
-      "tags": [
-        "Hospitality Operations"
-      ],
-      "description": "&lt;p&gt;&lt;strong&gt;Senior Conference &amp;amp; Events Manager | Convene Rathbone - London, UK&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Located in the heart of London’s iconic West End, Convene Rathbone is set to open in Spring 2027 as one of the city’s most anticipated new Meetings &amp;amp; Events destinations. The 54,000-square-foot venue at One Rathbone Square will combine Convene’s signature hospitality with industry-leading production capabilities to create a new standard for experiential events. Purpose-built for immersive experiences, the venue will support everything from high-profile conferences and brand showcases to luxury receptions and bespoke gatherings, bringing together advanced production technology with exceptional event delivery and meaningful human connection.&lt;/p&gt;\n&lt;p&gt;As a member of our opening team, you will play a key role in shaping the culture, guest experience, and long-term success of one of London’s most exciting new event venues!&lt;/p&gt;\n&lt;p data-path-to-node=&quot;1&quot;&gt;We are looking for the master of the &quot;big picture&quot; who also happens to have the eye for detail. As our &lt;strong data-path-to-node=&quot;1&quot; data-index-in",
-      "postedAt": 1798797315,
-      "score": 9,
-      "reasons": [
-        "title: node",
-        "skill: node"
-      ]
-    },
-    {
-      "id": "arbeitnow-staff-hardware-system-test-engineer-bristol-cambridge-315165",
-      "source": "Arbeitnow",
-      "title": "Staff Hardware System Test Engineer",
-      "company": "Graphcore",
-      "location": "Bristol; Cambridge",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/staff-hardware-system-test-engineer-bristol-cambridge-315165",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/staff-hardware-system-test-engineer-bristol-cambridge-315165",
-      "tags": [
-        "PTD"
-      ],
-      "description": "&lt;h1 class=&quot;PDq2pG_selectionAnchorContainer&quot; data-section-id=&quot;cxqrzp&quot; data-start=&quot;206&quot; data-end=&quot;221&quot;&gt;About the job&lt;/h1&gt;\n&lt;p data-start=&quot;223&quot; data-end=&quot;296&quot;&gt;Build the test systems that help deliver AI hardware at production scale.&lt;/p&gt;\n&lt;p data-start=&quot;298&quot; data-end=&quot;522&quot;&gt;As a Staff Hardware System Test Engineer, you&#39;ll develop manufacturing test solutions for complex compute systems. Your work will help ensure products reach customers with the quality and reliability expected from Graphcore.&lt;/p&gt;\n&lt;p data-start=&quot;524&quot; data-end=&quot;749&quot;&gt;You&#39;ll shape how hardware is tested across Host Processor Modules, server blades, and multi-node racks. The tools, test content, and diagnostics you create will directly influence manufacturing efficiency and product quality.&lt;/p&gt;\n&lt;p data-start=&quot;751&quot; data-end=&quot;978&quot;&gt;You&#39;ll develop test software, design test approaches, and solve challenging hardware issues. You&#39;ll work closely with hardware, firmware, software, and manufacturing teams to improve test coverage and diagnose pro",
-      "postedAt": 1798786519,
-      "score": 9,
-      "reasons": [
-        "title: node",
-        "skill: node"
-      ]
-    },
-    {
-      "id": "arbeitnow-staff-analytics-data-analytics-solutions-paris-paris-villeneuve-dascq-nord-446255",
-      "source": "Arbeitnow",
-      "title": "Staff Analytics - Data Analytics Solutions",
-      "company": "Decathlontechnology",
-      "location": "Paris, Paris; Villeneuve-d'Ascq, Nord",
-      "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/staff-analytics-data-analytics-solutions-paris-paris-villeneuve-dascq-nord-446255",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/staff-analytics-data-analytics-solutions-paris-paris-villeneuve-dascq-nord-446255",
-      "tags": [
-        "Data"
-      ],
-      "description": "&lt;h3&gt;&lt;strong&gt;Notre Analytics Solutions recherche un·e Staff Analytics&lt;/strong&gt;&lt;/h3&gt;\n&lt;h2 class=&quot;&quot; data-path-to-node=&quot;3&quot;&gt;L’équipe Analytics Solutions au sein de Decathlon&lt;/h2&gt;\n&lt;p id=&quot;p-rc_010b954f527f017f-20&quot; data-path-to-node=&quot;4&quot;&gt;&lt;span class=&quot;&quot; data-path-to-node=&quot;4,0&quot;&gt;Au cœur de la réussite de Decathlon se trouve la capacité de nos 100 000 collaborateurs, répartis dans plus de 70 pays, à prendre des décisions éclairées au quotidien&lt;/span&gt;&lt;span data-path-to-node=&quot;4,2&quot;&gt;. Notre ambition est de passer du dashboarding systématique à la &lt;strong data-path-to-node=&quot;4,2&quot; data-index-in-node=&quot;68&quot;&gt;Decision Intelligence&lt;/strong&gt; (&lt;em data-path-to-node=&quot;4,2&quot; data-index-in-node=&quot;91&quot;&gt;« Less searching, more deciding »&lt;/em&gt;), afin d&#39;accélérer la performance durable de l&#39;entreprise&lt;/span&gt;&lt;span data-path-to-node=&quot;4,4&quot;&gt;.&lt;/span&gt;&lt;/p&gt;\n&lt;p id=&quot;p-rc_010b954f527f017f-21&quot; data-path-to-node=&quot;5&quot;&gt;&lt;span class=&quot;&quot; data-path-to-node=&quot;5,0&quot;&",
-      "postedAt": 1798743338,
-      "score": 9,
-      "reasons": [
-        "title: node",
-        "skill: node"
+        "title: react",
+        "skill: react"
       ]
     },
     {
@@ -689,18 +434,18 @@
       ]
     },
     {
-      "id": "remoteok-1139576",
+      "id": "remoteok-1139622",
       "source": "RemoteOK",
-      "title": "Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure",
+      "title": "Cybersecurity AI Product Engineer, Software Enterprise Products",
       "company": "NVIDIA",
       "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576",
+      "url": "https://remoteOK.com/remote-jobs/remote-cybersecurity-ai-product-engineer-software-enterprise-products-nvidia-1139622",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-cybersecurity-ai-product-engineer-software-enterprise-products-nvidia-1139622",
       "tags": [
         "devops"
       ],
-      "description": "  Sr Software Engineer - Distributed Systems Engineer, EDA Infrastructure    NVIDIA is hiring engineers to build and scale the infrastructure that supports our Electronic Design Automation (EDA) workloads. We are looking for engineers with strong programming skills, a deep understanding of distributed systems, experience operating large-scale production infrastructure, and excellent communication and planning abilities. You will help design reliable automation and platform services that manage large fleets of GPU-based and CPU-based compute systems used by engineering teams across NVIDIA.      The ideal candidate is comfortable working across software, operating systems, cluster schedulers, networking, storage, and physical hardware. You should enjoy solving complex operational problems, eliminating repetitive work through automation, and building systems that remain reliable as infrastructure grows. If you are creative, pragmatic, and motivated to improve how critical engineering workloads are delivered, we would like to hear from you.       What You Will Be Doing:       Design and build platforms that automate the provisioning, configuration, operation, and lifecycle management o",
-      "postedAt": "2026-12-29T16:00:04+00:00",
+      "description": "  NVIDIAâs Enterprise Products Group (EPG) is looking for a Cybersecurity AI Product Software Engineer to turn advances in AI into valuable new cybersecurity products, research, and field initiatives. You will combine hands-on software engineering, deep cybersecurity expertise, and product judgment to identify important security problems, build new approaches, kickstart new efforts, and discover which ideas deserve further investment.     You will help create an innovation hub for AI-powered cybersecurity, incubating ideas jointly with partners in industry, academia, government, and open-source communities. Working closely with NVIDIAâs applied research, engineering, field operations, and developer relations teams, you will connect emerging capabilities to real security needs. This role spans discovery, experimentation, product definition, and early delivery, turning promising concepts into validated efforts that can grow into long-term products.      What Youâll Be Doing:      Identify where AI agents and models can improve cybersecurity outcomes, enable new capabilities, change the economics of existing approaches, or improve the effectiveness of cybersecurity operations.Â ",
+      "postedAt": "2026-12-31T15:00:04+00:00",
       "score": 8,
       "reasons": [
         "title: software engineer",
@@ -708,18 +453,18 @@
       ]
     },
     {
-      "id": "remoteok-1139573",
+      "id": "remoteok-1139621",
       "source": "RemoteOK",
-      "title": "System Software Engineer",
+      "title": "Senior Perception Software Engineer",
       "company": "NVIDIA",
       "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-system-software-engineer-nvidia-1139573",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-system-software-engineer-nvidia-1139573",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-perception-software-engineer-nvidia-1139621",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-perception-software-engineer-nvidia-1139621",
       "tags": [
         "programming"
       ],
-      "description": " NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today, weâre tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing whatâs never been done before takes vision, innovation, and the worldâs best talent. As an NVIDIAN, youâll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world.   We are looking for a System Software Engineer to join our Linux kernel team and improve the performance, reliability, and scalability of GPU-accelerated computing. You will help develop kernel and operating system capabilities that support AI and high-performance computing workloads across large-scale infrastructure. Working alongside experienced engineers, you will gain hands-on experience with accelerated computing hardware and software and collaborate with specialists in opera",
-      "postedAt": "2026-12-29T15:15:03+00:00",
+      "description": " NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today, weâre tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing whatâs never been done before takes vision, innovation, and the worldâs best talent. As an NVIDIAN, youâll be immersed in a diverse, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world.  Intelligent machines powered by Artificial Intelligence computers that can learn, reason and interact with people are no longer science fiction. GPU Deep Learning has provided the foundation for machines to learn, perceive, reason and solve problems. Now, NVIDIAâs GPU runs Deep Learning algorithms, simulating human intelligence, and acts as the brain of computers, robots and self-driving cars that can perceive and understand the world.   We are now looking for a passionate Software",
+      "postedAt": "2026-12-31T14:45:03+00:00",
       "score": 8,
       "reasons": [
         "title: software engineer",
